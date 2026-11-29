@@ -1,5 +1,6 @@
 import type { AvailabilityStatus } from '../types'
-import { AMENITIES, type AmenityKey, EMPTY_FILTERS, type Filters, SORTS, type SortKey, STATUS_ORDER } from './format'
+import { AMENITIES, ARRIVAL_DATES, type AmenityKey, EMPTY_FILTERS, type Filters, SORTS, type SortKey, STATUS_ORDER } from './format'
+import { CATEGORY_KEYS, type CategoryKey } from './categories'
 
 // Explorer state <-> hash query, e.g. #/?q=lake&status=available&sort=cost&view=table
 // Kept in the hash (not location.search) so GitHub Pages needs no config and links stay shareable.
@@ -12,9 +13,11 @@ export interface ExplorerState {
   sort: SortKey
   view: View
   pane: Pane
+  /** category row selection; 'all' = none */
+  cat: CategoryKey
 }
 
-export const DEFAULT_STATE: ExplorerState = { filters: EMPTY_FILTERS, sort: 'drive', view: 'explore', pane: 'list' }
+export const DEFAULT_STATE: ExplorerState = { filters: EMPTY_FILTERS, sort: 'drive', view: 'explore', pane: 'list', cat: 'all' }
 
 const list = (p: URLSearchParams, k: string) =>
   (p.get(k) ?? '')
@@ -52,10 +55,12 @@ export function stateFromHash(hash: string): ExplorerState {
       hikes: p.get('hikes') === '1',
       dogs: p.get('dogs') === '1',
       amenities: list(p, 'amenity').filter((a): a is AmenityKey => amenityKeys.includes(a as AmenityKey)),
+      arrive: ARRIVAL_DATES.includes(p.get('arrive') ?? '') ? p.get('arrive') : null,
     },
     sort: sort && SORTS.some((s) => s.key === sort) ? sort : DEFAULT_STATE.sort,
     view: view === 'table' ? 'table' : 'explore',
     pane: pane === 'map' ? 'map' : 'list',
+    cat: CATEGORY_KEYS.includes(p.get('cat') as CategoryKey) ? (p.get('cat') as CategoryKey) : 'all',
   }
 }
 
@@ -75,6 +80,8 @@ export function hashFromState(s: ExplorerState): string {
   if (f.hikes) p.set('hikes', '1')
   if (f.dogs) p.set('dogs', '1')
   if (f.amenities.length) p.set('amenity', f.amenities.join(','))
+  if (f.arrive) p.set('arrive', f.arrive)
+  if (s.cat !== 'all') p.set('cat', s.cat)
   if (s.sort !== DEFAULT_STATE.sort) p.set('sort', s.sort)
   if (s.view !== DEFAULT_STATE.view) p.set('view', s.view)
   if (s.pane !== DEFAULT_STATE.pane) p.set('pane', s.pane)

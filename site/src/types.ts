@@ -1,6 +1,14 @@
 // Mirrors data/SCHEMA.md. Every optional field may be null (or missing) in real data.
 
 export type AvailabilityStatus = 'available' | 'partial' | 'full' | 'first-come' | 'unknown'
+export type WindowStatus = 'free' | 'on-request' | 'full' | 'unknown'
+
+export interface TwoNightWindow {
+  arrive: string // YYYY-MM-DD
+  leave: string | null
+  status: WindowStatus
+}
+
 export type KidRating = 'great' | 'good' | 'ok' | 'not ideal'
 
 export interface Photo {
@@ -45,6 +53,9 @@ export interface Campsite {
   cost: {
     currency: string | null
     tent_site_per_night: string | null
+    /** NZD for one night for the whole group */
+    per_night_for_group: number | null
+    /** NZD for 2 nights for the whole group */
     estimated_total_for_trip: number | null
     estimate_basis: string | null
     notes: string | null
@@ -54,9 +65,11 @@ export interface Campsite {
     detail: string | null
     checked_at: string | null
     how_checked: string | null
+    two_night_windows: TwoNightWindow[]
   }
   site_types: string[]
   max_people_per_site: number | null
+  sites_needed: number | null
   amenities: string[]
   dogs_allowed: boolean | null
   kid_friendly: { rating: KidRating | null; why: string | null } | null
@@ -66,6 +79,7 @@ export interface Campsite {
   photos: Photo[]
   review_summary: {
     rating: string | null
+    rating_out_of_5: number | null
     pros: string[]
     cons: string[]
     considerations: string | null

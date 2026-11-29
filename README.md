@@ -13,4 +13,4 @@ Tent camping research for a South Island trip from Christchurch.
 - `data/campsites/*.json` — one file per research region (array of campsite records)
 - `data/notes/availability-*.md` — how availability was checked, per region
 - `data/check.py` — data checks; run `python3 -I data/check.py`
-- `site/` — the public website (Vite + React + Radix Themes + Leaflet), deployed to GitHub Pages
+- `site/` — the public website (Vite + React + shadcn/ui on Tailwind CSS v4 + Leaflet), deployed to GitHub Pages
