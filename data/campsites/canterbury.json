@@ -303,16 +303,16 @@
     "website": "https://www.okainsbaycamp.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": "Non-powered sites from $18.00/night (booking engine default for 1 adult); per-child rate not published on pages read",
+      "tent_site_per_night": "Non-powered site: adult $18, child $8 per night, plus about $1/night per booking (derived from booking-engine quotes: 2A $37, 3A+2C $71, 4A+1C $81, 7A+3C $151)",
       "estimated_total_for_trip": 1661,
-      "estimate_basis": "Booking engine quoted $151/night total for 7 adults + 3 children on 25–27 Dec 2026; $151 × 11 nights = $1,661. The quoted rate ends 27 Dec, so later nights may be priced differently.",
+      "estimate_basis": "7×$18 + 3×$8 = $150 + $1 = $151/night (engine quote for 25–27 Dec) × 11 nights = $1,661. Only 25–27 Dec can be booked online, so a real stay here would be 2 nights = $302.",
       "notes": "Run by Christchurch City Council. Unallocated sites (pick your own spot). Book and pay online first: the licence plate on the booking opens the gate."
     },
     "availability": {
       "status": "partial",
-      "detail": "Nights 25–27 Dec 2026 (2 nights) bookable online for 7 adults + 3 children at $151/night. For 27 Dec–5 Jan, 27 Dec–3 Jan and 2–5 Jan the engine said 'no Sites available for Online Booking' for 7 adults + 3 children. Not yet re-tested as 2–3 smaller bookings, so the 'none' result may be a party-size limit, not a full camp. Office: 03 304 8789.",
+      "detail": "Only 25–27 Dec 2026 (2 nights) can be booked online: $151/night for 7A+3C, $81 for 4A+1C, $71 for 3A+2C. From 27 Dec to 5 Jan there are no non-powered sites online for any party size: 4A+1C, 3A+2C and even 2 adults got 'no Sites available' for the whole range and for single nights 27 Dec–4 Jan. So it is full, not a party-size limit. The office (03 304 8789) may know of cancellations.",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser on the Newbook booking page with available_from/available_to/adults/children URL parameters, Non Powered Sites category. No booking made."
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the Newbook page with available_from/available_to/adults/children URL parameters, Non Powered Sites category; full range, 2–3 smaller bookings and single nights tested. No booking made."
     },
     "site_types": [
       "Non-powered tent",
@@ -428,24 +428,24 @@
     "website": "https://www.akaroatop10.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": "Camping sites (powered or unpowered) from $45.00/night (low season); peak-season and per-person rates not published",
-      "estimated_total_for_trip": null,
-      "estimate_basis": "Only a low-season 'from' price is published; the Christmas/New Year rate for 10 people is unknown.",
-      "notes": "Most sites have a view over Akaroa Harbour. Heated pool open 15 Oct – 15 Apr."
+      "tent_site_per_night": "No unpowered category offered online. Powered Grass Sites (suitable for tents, max 6): about $34.40 per site + $25 per adult + $20 per child per night over the peak period (engine quotes for 26 Dec–5 Jan: 2A $84.40, 3A+2C $149.40, 4A+1C $154.40; 25 Dec–5 Jan average for 4A+1C $154.27)",
+      "estimated_total_for_trip": 3339,
+      "estimate_basis": "Two powered grass sites: 4A+1C $154.27/night (engine, 25 Dec–5 Jan) + 3A+2C about $149.27/night (same rate structure, $5 less) = about $303.54/night × 11 nights = about $3,339.",
+      "notes": "Most sites have a view over Akaroa Harbour. Heated pool open 15 Oct – 15 Apr. Peak-season cancellation: 75% refund only outside 20 Dec – 8 Feb (Best Flexible rate allows changes up to 72 hrs prior, minus 5%)."
     },
     "availability": {
-      "status": "unknown",
-      "detail": "Not checked yet",
-      "checked_at": null,
-      "how_checked": null
+      "status": "available",
+      "detail": "Powered Grass Sites (tents allowed): 'ONLY 3 SITES AVAILABLE' for 25 Dec 2026 – 5 Jan 2027 with 4A+1C, and also from 26 Dec with 3A+2C. Two sites are needed for 10 people (max 6 per site). No separate unpowered/tent category is bookable online. A single search for 7A+3C fails because it exceeds the 6-person limit.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the embedded Newbook form at akaroatop10.co.nz/book-online/ with available_from/available_to/adults/children URL parameters. No booking made."
     },
     "site_types": [
-      "Non-powered tent",
-      "Powered",
+      "Powered grass (tents allowed)",
+      "Powered hard sites (no tents)",
       "Cabins",
       "Self-contained units"
     ],
-    "max_people_per_site": null,
+    "max_people_per_site": 6,
     "amenities": [
       "Heated swimming pool (15 Oct–15 Apr)",
       "Communal kitchen",
@@ -503,21 +503,27 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "4.1/5 (Rankers, 197 reviews)",
       "pros": [
-        "Harbour views from most sites (official site)",
-        "Heated pool and family facilities"
+        "Harbour views, even from normal powered sites",
+        "Clean facilities and nice bathrooms",
+        "Pool and family facilities",
+        "Big kitchen",
+        "5-minute walk to town"
       ],
       "cons": [
-        "Rates for peak season not published"
+        "Pricey; extras cost more",
+        "Small, cramped pitches in parts",
+        "Steep path to town",
+        "Showers limited during water restrictions"
       ],
-      "considerations": "No independent review summary collected yet. Akaroa is very busy over summer; book early. Hill road over Banks Peninsula."
+      "considerations": "Book the two powered grass sites early — only 3 were left for the Christmas range. Hill road over Banks Peninsula."
     },
     "sources": [
       "https://www.akaroatop10.co.nz/",
       "https://www.akaroatop10.co.nz/accommodation-options/camping-sites/",
       "https://www.akaroatop10.co.nz/book-online/",
-      "https://www.rankers.co.nz/search?q=akaroa"
+      "https://www.rankers.co.nz/experiences/2641-Akaroa_TOP_10_Holiday_Park"
     ],
     "tags": [
       "harbour",
@@ -549,16 +555,16 @@
     "website": "https://www.hanmerforestcamp.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": null,
-      "estimated_total_for_trip": null,
-      "estimate_basis": "Campsite rates are not published on the camp's pages. Reviews mention about $16–$20 per person per night (2019–2023), which would be roughly $1,760–$2,200 for 10 people × 11 nights, but this is not a current published rate.",
+      "tent_site_per_night": "Tent site (max 6 people): adult $25, child $15 per night (booking-engine quotes for 26 Dec–5 Jan: 2A $50, 3A+2C $105, 4A+1C $115, 6A $150)",
+      "estimated_total_for_trip": 2420,
+      "estimate_basis": "7×$25 + 3×$15 = $220/night (two sites: 4A+1C $115 + 3A+2C $105) × 11 nights = $2,420. Arrivals are not accepted on 25 Dec, so 26 Dec–5 Jan (10 nights) = $2,200. Add a 3% card surcharge.",
       "notes": "Non-profit charitable trust camp. 3% card surcharge. Cancellation with 72+ hours' notice: full refund minus $15. Camp may close to the public when booked out by a school (unlikely in summer holidays)."
     },
     "availability": {
-      "status": "unknown",
-      "detail": "Not checked yet",
-      "checked_at": null,
-      "how_checked": null
+      "status": "partial",
+      "detail": "The camp is closed to arrivals and departures on 25 Dec 2026. For 26 Dec 2026 – 5 Jan 2027 (10 nights) tent sites show as available for 4A+1C ($115/night) and for 3A+2C ($105/night). Each split was searched on its own; the engine does not show how many of the 23 tent sites are free. A single search for 10 people shows 'unavailable' because one site takes at most 6.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the ibexres booking engine (fbs926): dates 25 Dec→5 Jan and 26 Dec→5 Jan, guest mixes 7A+3C, 4A+1C, 3A+2C, 6A and 2A. No booking made."
     },
     "site_types": [
       "Non-powered tent",
@@ -568,7 +574,7 @@
       "Lodge",
       "Motel units"
     ],
-    "max_people_per_site": 8,
+    "max_people_per_site": 6,
     "amenities": [
       "Flush toilets",
       "Free hot showers (heated blocks)",
@@ -704,13 +710,13 @@
       "tent_site_per_night": "Tent/Unpowered Site (Grass), sleeps 8: from NZ$225/night per site",
       "estimated_total_for_trip": 4950,
       "estimate_basis": "Lower bound: 2 sites (10 people, max 8 per site) × $225 'from' price × 11 nights = $4,950. Peak-season price may be higher.",
-      "notes": "Run by Hampshire Holiday Parks. Pets on some sites only with prior approval and at certain times of year — phone to book."
+      "notes": "Run by Hampshire Holiday Parks. Pets on some sites only with prior approval and at certain times of year — phone to book. Arrivals are not accepted on 25 Dec 2026 (booking engine)."
     },
     "availability": {
       "status": "unknown",
-      "detail": "Not checked yet",
-      "checked_at": null,
-      "how_checked": null
+      "detail": "The booking engine (book.hampshireholidayparks.co.nz) said 'We cannot accept arrivals on December 25, 2026'. Later searches from 26 Dec were blocked by the site's Incapsula bot protection (blank page), so availability from 26 Dec was not seen. Phone +64 3 315 7113 or check in a normal browser.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the Hampshire SynXis engine with arrive/depart/adult/child URL parameters. First search loaded; the next ones were blocked. No booking made."
     },
     "site_types": [
       "Non-powered tent",
@@ -836,16 +842,16 @@
     "website": "https://www.peketacampground.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": null,
-      "estimated_total_for_trip": null,
-      "estimate_basis": "Rates are only shown inside the booking engine, which was not searched in this pass.",
+      "tent_site_per_night": "Unpowered site (max 6): adult $20, child $10 per night (booking grid: 2A $40, 3A+2C $80, 4A+1C $90, 7A+3C $170)",
+      "estimated_total_for_trip": 1870,
+      "estimate_basis": "7×$20 + 3×$10 = $170/night × 11 nights = $1,870. But every unpowered type is sold out on 31 Dec, so the real cost depends on what the group does that night.",
       "notes": "Unallocated beach and grassed unpowered sites, max 6 guests per site. The park asks large groups to contact the office. Check-in 2pm, check-out 10am."
     },
     "availability": {
-      "status": "unknown",
-      "detail": "Not checked yet",
-      "checked_at": null,
-      "how_checked": null
+      "status": "partial",
+      "detail": "Per-night grid, 25 Dec–4 Jan nights. Grassed Unpowered (unallocated): free every night except 31 Dec (SOLD). Beach Unpowered (unallocated): SOLD 28, 30, 31 Dec and 1 Jan. Unpowered Allocated: SOLD 30, 31 Dec and 1 Jan. So 10 of 11 nights are possible on grassed unpowered sites; 31 Dec is sold out for all unpowered types (Powered Site shows $191 for 31 Dec but is sold on 30 Dec). Free-site counts are not shown. The full 11-night range shows 'RESTRICTED' because of the sold nights.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on peketacampground.co.nz/book/ rate grid: start Fri 25 Dec 2026, 11 nights, 7A+3C, then 4A+1C, 3A+2C and 2A. No booking made."
     },
     "site_types": [
       "Non-powered tent",
@@ -961,16 +967,16 @@
     "website": "https://www.woodendbeachholidaypark.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": "Unpowered site: adult $24, child (2–18) $13",
+      "tent_site_per_night": "Unpowered site (up to 10 people): adult $24, child (2–18) $13. Engine shows an NZMCA-member rate 10% lower ($186.30/night for 7A+3C)",
       "estimated_total_for_trip": 2277,
-      "estimate_basis": "7×$24 + 3×$13 = $207/night × 11 nights = $2,277",
+      "estimate_basis": "7×$24 + 3×$13 = $207/night × 11 nights = $2,277. The 25 Dec night is sold out, so 26 Dec–5 Jan (10 nights) = $2,070 standard, or $1,863 at the NZMCA rate shown by the engine.",
       "notes": "Minimum 3 nights for powered or unpowered sites over New Year's Eve."
     },
     "availability": {
-      "status": "unknown",
-      "detail": "Not checked yet",
-      "checked_at": null,
-      "how_checked": null
+      "status": "partial",
+      "detail": "25 Dec 2026 is sold out for unpowered sites (sold out even for 2 adults). For 26 Dec 2026 – 5 Jan 2027 (10 nights) the engine shows 1 unpowered site available for 7A+3C (one site takes up to 10 people), $1,863 at the NZMCA rate. Minimum 3 nights over New Year. Powered sites are sold out for the full range.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the RMS booking engine (ibe12.rmscloud.com/12198/53): 25 Dec–5 Jan, 26 Dec–5 Jan and single nights, 10 guests and 2 guests. No booking made."
     },
     "site_types": [
       "Non-powered tent",
@@ -979,7 +985,7 @@
       "Motel",
       "Lodge"
     ],
-    "max_people_per_site": null,
+    "max_people_per_site": 10,
     "amenities": [
       "Toilets",
       "Free showers",
