@@ -11,9 +11,36 @@ Notes for the later availability pass. Checked 2026-11-29.
 | peel-forest-campground | available (checked) | DOC grid: 15 unpowered sites free all 11 nights |
 | lake-middleton-campsite-ohau | first-come | DOC page: no bookings |
 | parsons-rock-camping-ground-aviemore | first-come | Waitaki DC page: "Sites are not bookable" |
-| lake-ruataniwha-holiday-park-twizel | **needs check** | see below |
-| glentanner-park-mt-cook | **needs check** | Seekom engine via https://www.glentanner.co.nz/book-online/ |
-| fairlie-holiday-park | **needs check** | https://book-directonline.com/properties/fairlieholidayparkdirect |
+| lake-ruataniwha-holiday-park-twizel | unknown (checked, 2nd pass) | Online engine has no tent/non-powered type at any date; phone/email needed. 25 Dec arrival refused; 24 and 26 Dec accepted but all units unavailable except powered "On Request" $55/night |
+| glentanner-park-mt-cook | partial (checked, 2nd pass) | IBEX fbs engine: non-powered free only 25, 26, 31 Dec, 2 and 4 Jan ("On Request"); $314.50/night for 7A+3C on one site |
+| fairlie-holiday-park | partial (checked, 2nd pass) | SiteMinder: park sold out 30 Dec only; unpowered free the other 10 nights; 2 sites offered; $25 adult / $15 child |
+
+## Second pass (2026-11-29)
+
+### Glentanner (IBEX fbs engine)
+
+- Engine: https://fbs.ibexres.com/production/glentan/fbs843.html?bc=5175 (same engine type as Lakes Edge; `fill` on date textboxes works; guest picker is Adult / Child / Infant).
+- "Show Calendar" day cells are `div` elements with `id="MM/DD/YYYY"`. Class `unavailable` = blocked. A blank cell inside the selected range (no "Unavailable", no price) means the night is open; prices are only shown outside the selected range.
+- Non-powered, 3A+1C, 25 Dec → 5 Jan: blocked 27, 28, 29, 30 Dec, 1 Jan, 3 Jan. Open 25, 26, 31 Dec, 2 Jan, 4 Jan.
+- 25 → 27 Dec non-powered = "On Request": 2A $74, 3A+1C $129.50, 7A+3C $314.50 per night (no peak surcharge on the $37/$18.50 rates).
+
+### Fairlie (SiteMinder, book-directonline.com)
+
+- Search by URL: `https://book-directonline.com/properties/fairlieholidayparkdirect?checkInDate=YYYY-MM-DD&checkOutDate=YYYY-MM-DD&items[0][adults]=N&items[0][children]=N&items[0][infants]=0&currency=NZD`. Add `items[1][...]` for a second site.
+- Prices use a non-breaking space ("NZD 50.00"); normalise before parsing.
+- Whole park "sold out" on 30 Dec 2026 only. Each other night: unpowered site NZD 50 for 2 adults.
+- Rates (26 Dec): 2A $50, 2A+1C $65, 3A+2C $105, 4A+1C $115 → adult $25, child $15. Powered: 2A $60, 4A+1C $128.
+- Two sites (4A+1C and 3A+2C) offered for 25 → 30 Dec and 31 Dec → 5 Jan ($575 for 5 nights for the 4A+1C site).
+
+### Lake Ruataniwha (IBEX/Seekom front-booking)
+
+- Mouse clicks by screen position at viewport 1280×900: check-in box (196,244), month arrow (353,287); check-out box (367,244), month arrow (524,287).
+- Unit types listed (any date, incl. 17 Feb 2027): motels, cabins, lodges, houses, two "Powered Site" entries. No non-powered/tent type at all.
+- 24 Dec → 5 Jan and 26 Dec → 5 Jan: no "closed" message; everything "Unavailable" except "Powered Site — Max 10 — On Request — $55.00 per night".
+
+### Lakes Edge rates
+
+- 10 Jan 2027 (first free night after the peak), non-powered: 2A $64, 2A+1C $84, 3A+2C $136, 4A+1C $148 → adult $32, child (3–14) $20. Same as Feb. Christmas-period rate not visible (all nights unavailable).
 
 ## DOC booking system (bookings.doc.govt.nz)
 
