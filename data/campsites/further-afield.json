@@ -22,15 +22,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Christmas unpowered 'Standard Rate' from the booking engine (26 Dec – 4 Jan): NZ$98/night for a site with 3 adults + 1 child; NZ$136/night for a site with 4 adults + 2 children (incl. taxes and fees). The website shows 'From NZ$225 / night' for an unpowered site. Hot showers cost extra ($1 per 6 min, per Rankers reviews).",
-      "estimated_total_for_trip": 2574,
-      "estimate_basis": "2 sites: $98 (3 adults + 1 child) + $136 (4 adults + 2 children) = $234/night × 11 nights = $2,574. The rate was the same on every night checked. Note: no arrivals on 25 Dec and 29–31 Dec are full, so the full 11 nights cannot be booked.",
-      "notes": "No arrivals accepted on 25 Dec. Boat ramp $10/day or $15/week. Check-out 11 am for sites. No pets 20 Dec until after Waitangi Weekend."
+      "estimated_total_for_trip": 544,
+      "estimate_basis": "Upper bound: 2 sites at the 4 adults + 2 children rate, $136 + $136 = $272/night × 2 nights = $544. Engine quotes: 3A+1C $98, 4A+2C $136; an 8+3 split (4A+2C and 4A+1C) costs between $234 and $272 per night.",
+      "notes": "No arrivals accepted on 25 Dec. Boat ramp $10/day or $15/week. Check-out 11 am for sites. No pets 20 Dec until after Waitangi Weekend.",
+      "per_night_for_group": 272
     },
     "availability": {
       "status": "partial",
-      "detail": "Unpowered sites for 7 adults + 3 children on 2 sites (sleeps 6 each): 25 Dec – no arrivals accepted on Christmas Day; 26, 27, 28 Dec – free ('Only 2 rooms left'); 29, 30, 31 Dec – not available; 1, 2, 3, 4 Jan – only 1 site left (the group needs 2). Workable: 26–29 Dec on 2 sites. Not workable for the full stay.",
+      "detail": "Free for arrival 26 or 27 Dec only (2 sites on 26–28 Dec). No arrivals on 25 Dec, 29–31 Dec are full, and 1–4 Jan has only 1 site left (the group needs 2). Counts: 26–28 Dec 'Only 2 rooms left'; 29–31 Dec not available; 1–4 Jan 'Only 1 room left'.",
       "checked_at": "2026-11-29",
-      "how_checked": "Searched book.hampshireholidayparks.co.nz (SynXis) in agent-browser, one search at a time about 3 minutes apart with a fresh session each time: 25 Dec→31 Dec, 25→28 Dec, 26→29 Dec, 29 Dec→1 Jan, 29→30 Dec and 1→5 Jan, 7 adults + 3 children in 2 rooms. No booking made. Notes in data/notes/availability-further-afield.md"
+      "how_checked": "Searched book.hampshireholidayparks.co.nz (SynXis) in agent-browser, one search at a time about 3 minutes apart with a fresh session each time: 25 Dec→31 Dec, 25→28 Dec, 26→29 Dec, 29 Dec→1 Jan, 29→30 Dec and 1→5 Jan, 7 adults + 3 children in 2 rooms. No booking made. Notes in data/notes/availability-further-afield.md",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Unpowered sites (lake view grass and standard)",
@@ -134,7 +187,8 @@
         "Very large and busy; facilities can be a long walk",
         "Some reviewers found it pricey or the kitchen not clean"
       ],
-      "considerations": "Rankers reviewers say it is huge (hundreds of sites) and packed on holiday weekends with lots of families. Choose a site near a toilet block if you have young children. Bring coins for showers. No arrivals on 25 Dec."
+      "considerations": "Rankers reviewers say it is huge (hundreds of sites) and packed on holiday weekends with lots of families. Choose a site near a toilet block if you have young children. Bring coins for showers. No arrivals on 25 Dec.",
+      "rating_out_of_5": 3.9
     },
     "sources": [
       "https://stay.hampshireholidayparks.co.nz/glendhu-bay",
@@ -152,7 +206,8 @@
       "boating",
       "mountain-biking",
       "holiday-park"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "the-camp-lake-hawea",
@@ -177,15 +232,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Peak season (20 Dec until after Waitangi Day): adult $30, child (5–15) $15, under 5 free. Booking system price matched: 7 adults + 3 children = $255/night on one site (max 10 people per site).",
-      "estimated_total_for_trip": 2805,
-      "estimate_basis": "7×$30 + 3×$15 = $255/night × 11 nights = $2,805. Assumes children are 5–15 (16–17 year olds may count as adults here).",
-      "notes": "Christmas/New Year (20 Dec – 20 Jan) bookings by email/phone only; 5-night minimum stay; no dogs in peak season. Returning guests rebook before 31 March; new guests from 1 April."
+      "estimated_total_for_trip": 570,
+      "estimate_basis": "8×$30 + 3×$15 = $285/night × 2 nights = $570 (children 5–15). 11 people now need 2 sites (max 10 each).",
+      "notes": "Christmas/New Year (20 Dec – 20 Jan) bookings by email/phone only; 5-night minimum stay; no dogs in peak season. Returning guests rebook before 31 March; new guests from 1 April.",
+      "per_night_for_group": 285
     },
     "availability": {
-      "status": "unknown",
-      "detail": "Not bookable online for these dates. For Christmas/New Year (20 Dec – 20 Jan) The Camp takes bookings by email or phone only: the group must email stay@thecamp.co.nz (or phone +64 27 226 0290) to ask for 2–3 tent sites for 25 Dec 2026 – 5 Jan 2027. 5-night minimum stay. The online engine showed 'No availability remaining for this rate' for tent sites on every range tested (25 Dec–5 Jan, 25–28 Dec, 28 Dec–2 Jan, 1–5 Jan).",
+      "status": "full",
+      "detail": "Not possible for 2 nights: Christmas/New Year (20 Dec – 20 Jan) bookings are on request by email/phone with a 5-night minimum stay, so a 2-night stay does not meet the rule; 11 people would also need 2 sites. Counts: online engine 'No availability remaining for this rate' on every range tested.",
       "checked_at": "2026-11-29",
-      "how_checked": "RMS online booking (betaibe12.rmscloud.com) via agent-browser and its GetCatAvailRatesData call, 25 Dec 2026 → 5 Jan 2027, 4 adults + 1 child and 7 adults + 3 children. Notes in data/notes/availability-further-afield.md"
+      "how_checked": "RMS online booking (betaibe12.rmscloud.com) via agent-browser and its GetCatAvailRatesData call, 25 Dec 2026 → 5 Jan 2027, 4 adults + 1 child and 7 adults + 3 children. Notes in data/notes/availability-further-afield.md",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Unpowered tent sites (about 250)",
@@ -307,7 +415,8 @@
         "Portaloos in peak season; kitchen gets full",
         "Very crowded on busy days; tent spots not allocated"
       ],
-      "considerations": "A Rankers review from 23 December describes facilities 'way too small' for the crowd and a full kitchen. Expect queues at Christmas; bring your own cooking gear (gas stove) so you do not depend on the kitchen. No own campfires; no dogs in peak season."
+      "considerations": "A Rankers review from 23 December describes facilities 'way too small' for the crowd and a full kitchen. Expect queues at Christmas; bring your own cooking gear (gas stove) so you do not depend on the kitchen. No own campfires; no dogs in peak season.",
+      "rating_out_of_5": 4.1
     },
     "sources": [
       "https://thecamp.co.nz/",
@@ -327,7 +436,8 @@
       "fishing",
       "holiday-park",
       "large-groups"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "moke-lake-doc-campsite",
@@ -352,15 +462,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Adult (18+) $18, child (5–17) $9, infant (0–4) free",
-      "estimated_total_for_trip": 1683,
-      "estimate_basis": "7×$18 + 3×$9 = $153/night × 11 nights = $1,683",
-      "notes": "Bookings required. Camp manager on site in summer. If full, DOC suggests Twelve Mile Delta Campsite (no bookings)."
+      "estimated_total_for_trip": 342,
+      "estimate_basis": "8×$18 + 3×$9 = $171/night × 2 nights = $342 (children assumed 5–17).",
+      "notes": "Bookings required. Camp manager on site in summer. If full, DOC suggests Twelve Mile Delta Campsite (no bookings).",
+      "per_night_for_group": 171
     },
     "availability": {
       "status": "partial",
-      "detail": "Free non-powered sites per night (of 77 units): 25 Dec 30, 26 Dec 30, 27 Dec 24, 28 Dec 16, 29 Dec 0, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 12, 3 Jan 35, 4 Jan 54. Full 29 Dec – 1 Jan; 2–3 sites free on all other nights.",
+      "detail": "Free for arrivals 25–27 Dec and 2–3 Jan; full 29 Dec – 1 Jan, so arrivals 28 Dec – 1 Jan do not work. Free non-powered sites per night: 25 Dec 30, 26 Dec 30, 27 Dec 24, 28 Dec 16, 29 Dec 0, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 12, 3 Jan 35, 4 Jan 54.",
       "checked_at": "2026-11-29",
-      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "free"
+        }
+      ]
     },
     "site_types": [
       "Non-powered/tent sites (75)"
@@ -483,7 +646,8 @@
         "Long-drop toilets only, no showers, no kitchen",
         "No phone signal or Wi-Fi"
       ],
-      "considerations": "Rankers reviewers warn of a washboard gravel road (about 7 km) and that it is crowded in mid-January, with some late-night parties. Book before you go: there is no signal on site. Some say the tap water is not drinkable – treat or bring water."
+      "considerations": "Rankers reviewers warn of a washboard gravel road (about 7 km) and that it is crowded in mid-January, with some late-night parties. Book before you go: there is no signal on site. Some say the tap water is not drinkable – treat or bring water.",
+      "rating_out_of_5": 4.6
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-campsite/",
@@ -501,7 +665,8 @@
       "mountains",
       "budget",
       "doc"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "hans-bay-lake-kaniere-doc-campsite",
@@ -526,15 +691,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Adult (18+) $15, child (5–17) $7.50, infant (0–4) free",
-      "estimated_total_for_trip": 1403,
-      "estimate_basis": "7×$15 + 3×$7.50 = $127.50/night × 11 nights = $1,402.50",
-      "notes": "Bookings required. DOC Campsite Pass valid. Pack in, pack out (no rubbish facilities)."
+      "estimated_total_for_trip": 285,
+      "estimate_basis": "8×$15 + 3×$7.50 = $142.50/night × 2 nights = $285 (children assumed 5–17).",
+      "notes": "Bookings required. DOC Campsite Pass valid. Pack in, pack out (no rubbish facilities).",
+      "per_night_for_group": 142.5
     },
     "availability": {
       "status": "available",
-      "detail": "Free non-powered sites per night (of 40 units): 25 Dec 35, 26 Dec 30, 27 Dec 31, 28 Dec 27, 29 Dec 25, 30 Dec 27, 31 Dec 19, 1 Jan 29, 2 Jan 31, 3 Jan 37, 4 Jan 37. At least 19 sites free every night; 19 sites free for the whole 11-night stay. Enough for 10 people on 2–3 sites.",
+      "detail": "Free for any 2 nights 25 Dec – 5 Jan: at least 19 sites free every night. Free non-powered sites per night: 25 Dec 35, 26 Dec 30, 27 Dec 31, 28 Dec 27, 29 Dec 25, 30 Dec 27, 31 Dec 19, 1 Jan 29, 2 Jan 31, 3 Jan 37, 4 Jan 37.",
       "checked_at": "2026-11-29",
-      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "free"
+        }
+      ]
     },
     "site_types": [
       "Non-powered/tent sites (40)"
@@ -662,7 +880,8 @@
         "Camping is now on the far side of the road, not on the lakeside",
         "Cheeky weka steal food"
       ],
-      "considerations": "Rankers reviewers say tent sites are across the road from the lake and some spots are muddy after rain. Bring strong insect repellent. One reviewer stayed on Christmas Eve and liked it; another found it crowded and noisy."
+      "considerations": "Rankers reviewers say tent sites are across the road from the lake and some spots are muddy after rain. Bring strong insect repellent. One reviewer stayed on Christmas Eve and liked it; another found it crowded and noisy.",
+      "rating_out_of_5": 4.3
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/campsites/hans-bay-lake-kaniere-campsite/",
@@ -681,7 +900,8 @@
       "bush",
       "budget",
       "doc"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "punakaiki-beach-camp",
@@ -706,15 +926,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Unpowered site: $26 per person per night (adult rate) as shown by the booking engine for 25 Dec 2026. The booking terms say the camp charges per person: adult rate from age 15, child rate for ages 3–14, free for ages 1–2. The child rate is not published on the website or in the booking engine's first step.",
-      "estimated_total_for_trip": 2860,
-      "estimate_basis": "Upper bound: 10 people × $26 × 11 nights = $2,860, with the 3 children charged at the adult rate (correct if they are 15–17). The true total is lower if the children are 3–14, because the child rate is lower (not published).",
-      "notes": "Per-person pricing confirmed from the booking terms. A Rankers review (Nov 2026) also quotes '$48 non powered' for a couple. Laundry $6 per load."
+      "estimated_total_for_trip": 572,
+      "estimate_basis": "Upper bound: 11 × $26 (adult rate) = $286/night × 2 nights = $572. The child rate (ages 3–14) is not published, so the true cost is lower if the children are under 15.",
+      "notes": "Per-person pricing confirmed from the booking terms. A Rankers review (Nov 2026) also quotes '$48 non powered' for a couple. Laundry $6 per load.",
+      "per_night_for_group": 286
     },
     "availability": {
-      "status": "partial",
-      "detail": "Unpowered sites, one night at a time: free on 25 Dec, 26 Dec and 2 Jan (9 sites offered in the selector on 25 Dec); sold out 27 Dec – 1 Jan and 3–4 Jan. 11-night search: sold. Powered sites sold every night.",
+      "status": "unknown",
+      "detail": "Only arrival 25 Dec (nights 25 and 26 Dec) might work: unpowered sites were free on both nights (9 sites offered on 25 Dec; 26 Dec count not shown). Every other window includes a sold-out night. Per-site maximum not published; 2 sites assumed. Counts: free 25 Dec (9 sites), 26 Dec and 2 Jan; sold 27 Dec – 1 Jan and 3–4 Jan.",
       "checked_at": "2026-11-29",
-      "how_checked": "Smartbooking page in agent-browser, 25 Dec 2026 → 5 Jan 2027 as 11 nights, then each night separately. Notes in data/notes/availability-further-afield.md"
+      "how_checked": "Smartbooking page in agent-browser, 25 Dec 2026 → 5 Jan 2027 as 11 nights, then each night separately. Notes in data/notes/availability-further-afield.md",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Non-powered sites (beach, bush or near facilities)",
@@ -829,7 +1102,8 @@
         "Some sites flood and are not level after rain",
         "A few complaints about extra charges"
       ],
-      "considerations": "Rankers reviewers mention queues in the morning for showers and a busy kitchen when the camp is full. Choose a raised, grassy site in wet weather."
+      "considerations": "Rankers reviewers mention queues in the morning for showers and a busy kitchen when the camp is full. Choose a raised, grassy site in wet weather.",
+      "rating_out_of_5": 4.3
     },
     "sources": [
       "https://www.punakaikibeachcamp.co.nz/",
@@ -848,7 +1122,8 @@
       "bush",
       "holiday-park",
       "paparoa"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "kerr-bay-doc-campsite",
@@ -873,15 +1148,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "19 Oct – 30 Apr, non-powered: adult (18+) $27, child (5–17) $13.50, infant (0–4) free. Powered: adult $30, child $15.",
-      "estimated_total_for_trip": 2525,
-      "estimate_basis": "7×$27 + 3×$13.50 = $229.50/night × 11 nights = $2,524.50",
-      "notes": "Hot showers need tokens (camp host or visitor centre). Max stay 14 nights. DOC Campsite Pass not valid 19 Oct – 30 Apr."
+      "estimated_total_for_trip": 513,
+      "estimate_basis": "8×$27 + 3×$13.50 = $256.50/night × 2 nights = $513 (children assumed 5–17).",
+      "notes": "Hot showers need tokens (camp host or visitor centre). Max stay 14 nights. DOC Campsite Pass not valid 19 Oct – 30 Apr.",
+      "per_night_for_group": 256.5
     },
     "availability": {
       "status": "partial",
-      "detail": "Free non-powered sites per night (Kaka zone tents-only 8 units + Kiwi zone 5 units): 25 Dec 4, 26 Dec 1, 27 Dec 0, 28 Dec 0, 29 Dec 3, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 0, 3 Jan 3, 4 Jan 4. Effectively full for the group; only 25 Dec, 29 Dec, 3 Jan and 4 Jan have 3+ sites.",
+      "detail": "Free only for arrival 3 Jan (nights 3 and 4 Jan); every earlier window includes a night with fewer than 2 free sites. Free non-powered sites per night: 25 Dec 4, 26 Dec 1, 27 Dec 0, 28 Dec 0, 29 Dec 3, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 0, 3 Jan 3, 4 Jan 4.",
       "checked_at": "2026-11-29",
-      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "free"
+        }
+      ]
     },
     "site_types": [
       "Non-powered/tent sites (15; Kaka zone is grassy, tents only)",
@@ -1018,7 +1346,8 @@
         "Mostly booked out at busy times",
         "Some find it expensive for a DOC site"
       ],
-      "considerations": "Rankers reviewers say check in at the visitor centre before 4:30 pm and buy shower tokens there. The DOC Campsite Pass is not valid 26 Dec – 8 Feb."
+      "considerations": "Rankers reviewers say check in at the visitor centre before 4:30 pm and buy shower tokens there. The DOC Campsite Pass is not valid 26 Dec – 8 Feb.",
+      "rating_out_of_5": 4.4
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/campsites/kerr-bay-campsite/",
@@ -1037,7 +1366,8 @@
       "bush",
       "walks",
       "doc"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "totaranui-doc-campground",
@@ -1062,15 +1392,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "9 Feb – 25 Dec: adult (18+) $18, child (5–17) $9. 26 Dec – 8 Feb: adult $20, child $10, infant (0–4) free; minimum $40 per site per night.",
-      "estimated_total_for_trip": 1853,
-      "estimate_basis": "25 Dec: 7×$18 + 3×$9 = $153. 26 Dec – 4 Jan: 7×$20 + 3×$10 = $170 × 10 = $1,700. Total $1,853 on 2 sites (each above the $40 minimum).",
-      "notes": "Each booking is one site, max 6 people with names and ages. Max stay 14 nights from 26 Dec. No refunds. Campfires only in fireplaces, not in fire bans."
+      "estimated_total_for_trip": 361,
+      "estimate_basis": "Cheapest free window, arrive 25 Dec: 25 Dec 8×$18 + 3×$9 = $171, 26 Dec 8×$20 + 3×$10 = $190 → $361 for 2 nights ($180.50/night average). Windows from 28 Dec cost $190/night × 2 = $380.",
+      "notes": "Each booking is one site, max 6 people with names and ages. Max stay 14 nights from 26 Dec. No refunds. Campfires only in fireplaces, not in fire bans.",
+      "per_night_for_group": 180.5
     },
     "availability": {
       "status": "partial",
-      "detail": "Free sites per night (of 310 units): 25 Dec 40, 26 Dec 43, 27 Dec 0, 28 Dec 5, 29 Dec 3, 30 Dec 7, 31 Dec 10, 1 Jan 9, 2 Jan 13, 3 Jan 0, 4 Jan 5. Full on 27 Dec and 3 Jan; 2–3 sites free on all other nights, but not as one unbroken stay.",
+      "detail": "Free for arrival 25 Dec and for arrivals 28 Dec – 1 Jan; full on 27 Dec and 3 Jan, so arrivals 26, 27 Dec and 2, 3 Jan do not work. Free sites per night: 25 Dec 40, 26 Dec 43, 27 Dec 0, 28 Dec 5, 29 Dec 3, 30 Dec 7, 31 Dec 10, 1 Jan 9, 2 Jan 13, 3 Jan 0, 4 Jan 5.",
       "checked_at": "2026-11-29",
-      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Non-powered/tent sites (269) in 23 zones"
@@ -1193,7 +1576,8 @@
         "Steep, winding unsealed road in",
         "Very busy in summer holidays"
       ],
-      "considerations": "Rankers reviewers say: guard your food from weka, bring sandfly repellent, and expect it to be busy and less quiet in summer. Big vans find the road hard."
+      "considerations": "Rankers reviewers say: guard your food from weka, bring sandfly repellent, and expect it to be busy and less quiet in summer. Big vans find the road hard.",
+      "rating_out_of_5": 4.5
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/campsites/totaranui-campground/",
@@ -1212,7 +1596,8 @@
       "walks",
       "doc",
       "large-groups"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "momorangi-bay-campground",
@@ -1237,15 +1622,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Off-peak (to 25 Dec) non-powered: adult $25, child (5–17) $12.50. Peak (26 Dec – 8 Feb) non-powered: adult $27, child $13.50, infant free. Powered peak: adult $30, child $15.",
-      "estimated_total_for_trip": 2508,
-      "estimate_basis": "25 Dec: 7×$25 + 3×$12.50 = $212.50. 26 Dec – 4 Jan: 7×$27 + 3×$13.50 = $229.50 × 10 = $2,295. Total $2,507.50.",
-      "notes": "26 Dec – 11 Jan: minimum fee per site is 2 adults. Showers $1 per 5 min; laundry coin-operated. No cash out; nearest ATM 25 min away."
+      "estimated_total_for_trip": 494,
+      "estimate_basis": "Cheapest free window, arrive 25 Dec: 25 Dec off-peak 8×$25 + 3×$12.50 = $237.50, 26 Dec peak 8×$27 + 3×$13.50 = $256.50 → $494 for 2 nights ($247/night average). Windows from 26 Dec cost $256.50/night × 2 = $513.",
+      "notes": "26 Dec – 11 Jan: minimum fee per site is 2 adults. Showers $1 per 5 min; laundry coin-operated. No cash out; nearest ATM 25 min away.",
+      "per_night_for_group": 247
     },
     "availability": {
       "status": "partial",
-      "detail": "Free non-powered sites per night (inland unpowered + smaller non-powered; foreshore sites 0 every night): 25 Dec 14, 26 Dec 13, 27 Dec 5, 28 Dec 2, 29 Dec 3, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 0, 3 Jan 0, 4 Jan 0. Inland powered sites also free 25–29 Dec only. Workable for 25–29 Dec; full 30 Dec – 4 Jan.",
+      "detail": "Free for arrivals 25–28 Dec; full from 30 Dec, so arrivals 29 Dec – 3 Jan do not work. Free non-powered sites per night: 25 Dec 14, 26 Dec 13, 27 Dec 5, 28 Dec 2, 29 Dec 3, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 0, 3 Jan 0, 4 Jan 0.",
       "checked_at": "2026-11-29",
-      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Non-powered/tent sites (36)",
@@ -1362,7 +1800,8 @@
         "Pricey for a DOC site, and showers cost $1 on top",
         "Public parking in front of some beach sites"
       ],
-      "considerations": "Rankers reviewers say you choose your exact site when you book online, and sites 10+ get the evening sun. Bring $1 coins for showers and $2 coins for laundry."
+      "considerations": "Rankers reviewers say you choose your exact site when you book online, and sites 10+ get the evening sun. Bring $1 coins for showers and $2 coins for laundry.",
+      "rating_out_of_5": 4.6
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/campsites/momorangi-campsite/",
@@ -1378,6 +1817,7 @@
       "boating",
       "sounds",
       "doc"
-    ]
+    ],
+    "sites_needed": 2
   }
 ]

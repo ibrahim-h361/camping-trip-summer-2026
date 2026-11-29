@@ -22,15 +22,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Adult (18+) $15, child (5–17) $7.50, infant (0–4) free",
-      "estimated_total_for_trip": 1403,
-      "estimate_basis": "7×$15 + 3×$7.50 = $127.50/night × 11 nights = $1,402.50 (children assumed 5–17)",
-      "notes": "Standard DOC campsite. Bookings required, pay online at booking; no spaces kept for walk-ins. Phone/visitor-centre bookings add a $10 fee. DOC Campsite Pass valid. No peak surcharge or minimum stay published."
+      "estimated_total_for_trip": 285,
+      "estimate_basis": "8×$15 + 3×$7.50 = $142.50/night × 2 nights = $285 (children assumed 5–17). Same rate on every night.",
+      "notes": "Standard DOC campsite. Bookings required, pay online at booking; no spaces kept for walk-ins. Phone/visitor-centre bookings add a $10 fee. DOC Campsite Pass valid. No peak surcharge or minimum stay published.",
+      "per_night_for_group": 142.5
     },
     "availability": {
       "status": "available",
-      "detail": "DOC booking search for Fri 25 Dec 2026 – Tue 5 Jan 2027 (11 nights) showed Lake Pearson with 13 sites available (of 20) and nearby Mistletoe Flats with 6. Enough for 2–3 sites for 10 people, if booked soon.",
+      "detail": "Free for any 2 nights 25 Dec – 5 Jan: the DOC search showed 13 of 20 sites free for the whole 11-night range, so every 2-night window has room for the 2 sites needed. Per-site maximum is not published; 2 sites assumed (DOC sites usually take 6). Counts: 13 sites free for all of 25 Dec – 4 Jan (Mistletoe Flats nearby: 6).",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser on bookings.doc.govt.nz: Huts, Campsites and Lodges search, dates 25 Dec 2026 → 5 Jan 2027, place 'Lake Pearson' (resolves to Craigieburn Forest Park campsites). Party size was not entered (the search counts sites, not people). No booking made."
+      "how_checked": "agent-browser on bookings.doc.govt.nz: Huts, Campsites and Lodges search, dates 25 Dec 2026 → 5 Jan 2027, place 'Lake Pearson' (resolves to Craigieburn Forest Park campsites). Party size was not entered (the search counts sites, not people). No booking made.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "free"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -123,7 +176,8 @@
         "Sandflies",
         "Basic — no showers, water must be boiled"
       ],
-      "considerations": "High-country site: pack warm gear and strong tent pegs for wind even in summer. Fires never allowed. No dogs. Take care turning off SH73 (fast traffic, no turning lane). Gravel access."
+      "considerations": "High-country site: pack warm gear and strong tent pegs for wind even in summer. Fires never allowed. No dogs. Take care turning off SH73 (fast traffic, no turning lane). Gravel access.",
+      "rating_out_of_5": 4.3
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/craigieburn-forest-park/things-to-do/campsites/lake-pearson-moana-rua-campsite/",
@@ -139,7 +193,8 @@
       "stargazing",
       "budget",
       "basic"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "wooded-gully-campsite-mt-thomas",
@@ -164,15 +219,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Adult (18+) $10, child (5–17) $5, infant (0–4) free",
-      "estimated_total_for_trip": 935,
-      "estimate_basis": "7×$10 + 3×$5 = $85/night × 11 nights = $935 (children assumed 5–17)",
-      "notes": "Standard DOC campsite, 50 non-powered sites. Bookings required, pay online. DOC Campsite Pass valid. No peak surcharge or minimum stay published."
+      "estimated_total_for_trip": 190,
+      "estimate_basis": "8×$10 + 3×$5 = $95/night × 2 nights = $190 (children assumed 5–17). Same rate on every night.",
+      "notes": "Standard DOC campsite, 50 non-powered sites. Bookings required, pay online. DOC Campsite Pass valid. No peak surcharge or minimum stay published.",
+      "per_night_for_group": 95
     },
     "availability": {
       "status": "available",
-      "detail": "DOC booking search for Fri 25 Dec 2026 – Tue 5 Jan 2027 (11 nights) listed Wooded Gully (Mt Thomas) Campsite with 40 available sites.",
+      "detail": "Free for any 2 nights 25 Dec – 5 Jan: the DOC search listed 40 sites free for the whole 11-night range. 2 sites assumed (DOC sites usually take 6). Counts: 40 sites free for all of 25 Dec – 4 Jan (whole-range figure; per-night grid not opened).",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser on bookings.doc.govt.nz: Huts, Campsites and Lodges search, dates 25 Dec 2026 → 5 Jan 2027, place 'Wooded Gully'. Count read from the results list; per-night grid not opened. No booking made."
+      "how_checked": "agent-browser on bookings.doc.govt.nz: Huts, Campsites and Lodges search, dates 25 Dec 2026 → 5 Jan 2027, place 'Wooded Gully'. Count read from the results list; per-night grid not opened. No booking made.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "free"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -261,7 +369,8 @@
         "Water supply unreliable in some reviews — bring your own",
         "Off-lead dogs reported by one reviewer"
       ],
-      "considerations": "Gravel access road. Wasps are numerous January–March (DOC warning). Fires never allowed. Commercial forestry nearby — tracks can close for operations or extreme fire danger. Bring drinking water."
+      "considerations": "Gravel access road. Wasps are numerous January–March (DOC warning). Fires never allowed. Commercial forestry nearby — tracks can close for operations or extreme fire danger. Bring drinking water.",
+      "rating_out_of_5": 4.1
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/wooded-gully-campsite/",
@@ -279,7 +388,8 @@
       "budget",
       "dog-friendly",
       "close-to-city"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "okains-bay-camping-ground",
@@ -304,15 +414,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Non-powered site: adult $18, child $8 per night, plus about $1/night per booking (derived from booking-engine quotes: 2A $37, 3A+2C $71, 4A+1C $81, 7A+3C $151)",
-      "estimated_total_for_trip": 1661,
-      "estimate_basis": "7×$18 + 3×$8 = $150 + $1 = $151/night (engine quote for 25–27 Dec) × 11 nights = $1,661. Only 25–27 Dec can be booked online, so a real stay here would be 2 nights = $302.",
-      "notes": "Run by Christchurch City Council. Unallocated sites (pick your own spot). Book and pay online first: the licence plate on the booking opens the gate."
+      "estimated_total_for_trip": 338,
+      "estimate_basis": "8×$18 + 3×$8 = $168 + about $1 booking fee = $169/night × 2 nights = $338 (rates derived from booking-engine quotes; children's age band not published).",
+      "notes": "Run by Christchurch City Council. Unallocated sites (pick your own spot). Book and pay online first: the licence plate on the booking opens the gate.",
+      "per_night_for_group": 169
     },
     "availability": {
       "status": "partial",
-      "detail": "Only 25–27 Dec 2026 (2 nights) can be booked online: $151/night for 7A+3C, $81 for 4A+1C, $71 for 3A+2C. From 27 Dec to 5 Jan there are no non-powered sites online for any party size: 4A+1C, 3A+2C and even 2 adults got 'no Sites available' for the whole range and for single nights 27 Dec–4 Jan. So it is full, not a party-size limit. The office (03 304 8789) may know of cancellations.",
+      "detail": "Only arrival 25 Dec (nights 25 and 26 Dec) works; full online from 27 Dec to 5 Jan, even for 2 adults. The engine accepted 10 people in one booking; 11 was not tested, so 2 bookings are assumed. Counts: 25–26 Dec bookable ($151/night quoted for 7A+3C); 27 Dec – 4 Jan 'no Sites available' for every party size and for single nights.",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the Newbook page with available_from/available_to/adults/children URL parameters, Non Powered Sites category; full range, 2–3 smaller bookings and single nights tested. No booking made."
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the Newbook page with available_from/available_to/adults/children URL parameters, Non Powered Sites category; full range, 2–3 smaller bookings and single nights tested. No booking made.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -389,7 +552,8 @@
         "Steep, winding hill road to get there",
         "Coin showers"
       ],
-      "considerations": "Bring drinking water (or boil). Winding Banks Peninsula road — allow extra time with trailers. Expect it to be very busy over Christmas/New Year. Dog and fire rules exist but details were not readable (official site blocked automated access)."
+      "considerations": "Bring drinking water (or boil). Winding Banks Peninsula road — allow extra time with trailers. Expect it to be very busy over Christmas/New Year. Dog and fire rules exist but details were not readable (official site blocked automated access).",
+      "rating_out_of_5": 4.7
     },
     "sources": [
       "https://www.okainsbaycamp.co.nz/",
@@ -404,7 +568,8 @@
       "swimming",
       "budget",
       "family"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "akaroa-top-10-holiday-park",
@@ -429,15 +594,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "No unpowered category offered online. Powered Grass Sites (suitable for tents, max 6): about $34.40 per site + $25 per adult + $20 per child per night over the peak period (engine quotes for 26 Dec–5 Jan: 2A $84.40, 3A+2C $149.40, 4A+1C $154.40; 25 Dec–5 Jan average for 4A+1C $154.27)",
-      "estimated_total_for_trip": 3339,
-      "estimate_basis": "Two powered grass sites: 4A+1C $154.27/night (engine, 25 Dec–5 Jan) + 3A+2C about $149.27/night (same rate structure, $5 less) = about $303.54/night × 11 nights = about $3,339.",
-      "notes": "Most sites have a view over Akaroa Harbour. Heated pool open 15 Oct – 15 Apr. Peak-season cancellation: 75% refund only outside 20 Dec – 8 Feb (Best Flexible rate allows changes up to 72 hrs prior, minus 5%)."
+      "estimated_total_for_trip": 657.6,
+      "estimate_basis": "Powered grass sites (tents allowed, max 6): 2 sites × $34.40 + 8×$25 + 3×$20 = $328.80/night × 2 nights = $657.60 (from 26 Dec–5 Jan engine quotes; a 25 Dec start averaged about 13c less per site per night).",
+      "notes": "Most sites have a view over Akaroa Harbour. Heated pool open 15 Oct – 15 Apr. Peak-season cancellation: 75% refund only outside 20 Dec – 8 Feb (Best Flexible rate allows changes up to 72 hrs prior, minus 5%).",
+      "per_night_for_group": 328.8
     },
     "availability": {
       "status": "available",
-      "detail": "Powered Grass Sites (tents allowed): 'ONLY 3 SITES AVAILABLE' for 25 Dec 2026 – 5 Jan 2027 with 4A+1C, and also from 26 Dec with 3A+2C. Two sites are needed for 10 people (max 6 per site). No separate unpowered/tent category is bookable online. A single search for 7A+3C fails because it exceeds the 6-person limit.",
+      "detail": "Free for any 2 nights 25 Dec – 5 Jan: 3 powered grass sites (tents allowed) were free for the whole range and the group needs 2. No unpowered category is bookable online. Counts: 'ONLY 3 SITES AVAILABLE' for 25 Dec – 5 Jan (4A+1C) and 26 Dec – 5 Jan (3A+2C).",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the embedded Newbook form at akaroatop10.co.nz/book-online/ with available_from/available_to/adults/children URL parameters. No booking made."
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the embedded Newbook form at akaroatop10.co.nz/book-online/ with available_from/available_to/adults/children URL parameters. No booking made.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "free"
+        }
+      ]
     },
     "site_types": [
       "Powered grass (tents allowed)",
@@ -517,7 +735,8 @@
         "Steep path to town",
         "Showers limited during water restrictions"
       ],
-      "considerations": "Book the two powered grass sites early — only 3 were left for the Christmas range. Hill road over Banks Peninsula."
+      "considerations": "Book the two powered grass sites early — only 3 were left for the Christmas range. Hill road over Banks Peninsula.",
+      "rating_out_of_5": 4.1
     },
     "sources": [
       "https://www.akaroatop10.co.nz/",
@@ -531,7 +750,8 @@
       "comfortable",
       "family",
       "dolphins"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "hanmer-springs-forest-camp",
@@ -556,15 +776,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Tent site (max 6 people): adult $25, child $15 per night (booking-engine quotes for 26 Dec–5 Jan: 2A $50, 3A+2C $105, 4A+1C $115, 6A $150)",
-      "estimated_total_for_trip": 2420,
-      "estimate_basis": "7×$25 + 3×$15 = $220/night (two sites: 4A+1C $115 + 3A+2C $105) × 11 nights = $2,420. Arrivals are not accepted on 25 Dec, so 26 Dec–5 Jan (10 nights) = $2,200. Add a 3% card surcharge.",
-      "notes": "Non-profit charitable trust camp. 3% card surcharge. Cancellation with 72+ hours' notice: full refund minus $15. Camp may close to the public when booked out by a school (unlikely in summer holidays)."
+      "estimated_total_for_trip": 490,
+      "estimate_basis": "8×$25 + 3×$15 = $245/night × 2 nights = $490 (2 tent sites, max 6 each), plus a 3% card surcharge. Same rate on every night from 26 Dec.",
+      "notes": "Non-profit charitable trust camp. 3% card surcharge. Cancellation with 72+ hours' notice: full refund minus $15. Camp may close to the public when booked out by a school (unlikely in summer holidays).",
+      "per_night_for_group": 245
     },
     "availability": {
-      "status": "partial",
-      "detail": "The camp is closed to arrivals and departures on 25 Dec 2026. For 26 Dec 2026 – 5 Jan 2027 (10 nights) tent sites show as available for 4A+1C ($115/night) and for 3A+2C ($105/night). Each split was searched on its own; the engine does not show how many of the 23 tent sites are free. A single search for 10 people shows 'unavailable' because one site takes at most 6.",
+      "status": "unknown",
+      "detail": "Arrival 25 Dec is not possible (camp closed to arrivals and departures that day). From 26 Dec a tent site showed free for every night to 5 Jan for each 5-person group searched on its own, but the engine never showed how many of the 23 sites are free, so 2 sites at once is not confirmed. Counts: not shown; 4A+1C and 3A+2C each 'available' for 26 Dec – 5 Jan.",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the ibexres booking engine (fbs926): dates 25 Dec→5 Jan and 26 Dec→5 Jan, guest mixes 7A+3C, 4A+1C, 3A+2C, 6A and 2A. No booking made."
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the ibexres booking engine (fbs926): dates 25 Dec→5 Jan and 26 Dec→5 Jan, guest mixes 7A+3C, 4A+1C, 3A+2C, 6A and 2A. No booking made.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "unknown"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -665,7 +938,8 @@
         "Older facilities, some far from tents",
         "Wi-Fi only in common spaces"
       ],
-      "considerations": "22 unpowered sites; most fit 2–4 people (up to 8 on some) — the camp asks larger groups to contact them so they can find a suitable spot. Dogs allowed on campsites only, on leash, $4/dog. Smoke- and vape-free. Check-in 2pm, check-out 10am strictly."
+      "considerations": "22 unpowered sites; most fit 2–4 people (up to 8 on some) — the camp asks larger groups to contact them so they can find a suitable spot. Dogs allowed on campsites only, on leash, $4/dog. Smoke- and vape-free. Check-in 2pm, check-out 10am strictly.",
+      "rating_out_of_5": 4.4
     },
     "sources": [
       "https://www.hanmerforestcamp.co.nz/",
@@ -683,7 +957,8 @@
       "group-friendly",
       "dog-friendly",
       "mountain-biking"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "hanmer-springs-top-10-holiday-park",
@@ -708,15 +983,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Tent/Unpowered Site (Grass), sleeps 8: from NZ$225/night per site",
-      "estimated_total_for_trip": 4950,
-      "estimate_basis": "Lower bound: 2 sites (10 people, max 8 per site) × $225 'from' price × 11 nights = $4,950. Peak-season price may be higher.",
-      "notes": "Run by Hampshire Holiday Parks. Pets on some sites only with prior approval and at certain times of year — phone to book. Arrivals are not accepted on 25 Dec 2026 (booking engine)."
+      "estimated_total_for_trip": 900,
+      "estimate_basis": "Lower bound: 2 sites (11 people, max 8 per site) × 'from $225' per site = $450/night × 2 nights = $900. The Christmas rate was not seen and may be higher.",
+      "notes": "Run by Hampshire Holiday Parks. Pets on some sites only with prior approval and at certain times of year — phone to book. Arrivals are not accepted on 25 Dec 2026 (booking engine).",
+      "per_night_for_group": 450
     },
     "availability": {
       "status": "unknown",
-      "detail": "The booking engine (book.hampshireholidayparks.co.nz) said 'We cannot accept arrivals on December 25, 2026'. Later searches from 26 Dec were blocked by the site's Incapsula bot protection (blank page), so availability from 26 Dec was not seen. Phone +64 3 315 7113 or check in a normal browser.",
+      "detail": "Arrival 25 Dec is refused by the booking engine; the site then blocked automated searches (Incapsula), so 26 Dec onward is not known. Phone +64 3 315 7113. Counts: none seen.",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the Hampshire SynXis engine with arrive/depart/adult/child URL parameters. First search loaded; the next ones were blocked. No booking made."
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the Hampshire SynXis engine with arrive/depart/adult/child URL parameters. First search loaded; the next ones were blocked. No booking made.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "unknown"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -805,7 +1133,8 @@
         "Kitchen fairly basic for the price",
         "Hot tubs sometimes unavailable (staffing)"
       ],
-      "considerations": "Comfortable, central option — but likely the most expensive tent pitch in this list. Hanmer is busy over the New Year period."
+      "considerations": "Comfortable, central option — but likely the most expensive tent pitch in this list. Hanmer is busy over the New Year period.",
+      "rating_out_of_5": 4.3
     },
     "sources": [
       "https://stay.hampshireholidayparks.co.nz/hanmer-springs",
@@ -818,7 +1147,8 @@
       "comfortable",
       "family",
       "dog-friendly"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "peketa-campground",
@@ -843,15 +1173,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Unpowered site (max 6): adult $20, child $10 per night (booking grid: 2A $40, 3A+2C $80, 4A+1C $90, 7A+3C $170)",
-      "estimated_total_for_trip": 1870,
-      "estimate_basis": "7×$20 + 3×$10 = $170/night × 11 nights = $1,870. But every unpowered type is sold out on 31 Dec, so the real cost depends on what the group does that night.",
-      "notes": "Unallocated beach and grassed unpowered sites, max 6 guests per site. The park asks large groups to contact the office. Check-in 2pm, check-out 10am."
+      "estimated_total_for_trip": 380,
+      "estimate_basis": "8×$20 + 3×$10 = $190/night × 2 nights = $380 (2 unpowered sites, max 6 each; rates from the booking grid). Same rate on every night.",
+      "notes": "Unallocated beach and grassed unpowered sites, max 6 guests per site. The park asks large groups to contact the office. Check-in 2pm, check-out 10am.",
+      "per_night_for_group": 190
     },
     "availability": {
-      "status": "partial",
-      "detail": "Per-night grid, 25 Dec–4 Jan nights. Grassed Unpowered (unallocated): free every night except 31 Dec (SOLD). Beach Unpowered (unallocated): SOLD 28, 30, 31 Dec and 1 Jan. Unpowered Allocated: SOLD 30, 31 Dec and 1 Jan. So 10 of 11 nights are possible on grassed unpowered sites; 31 Dec is sold out for all unpowered types (Powered Site shows $191 for 31 Dec but is sold on 30 Dec). Free-site counts are not shown. The full 11-night range shows 'RESTRICTED' because of the sold nights.",
+      "status": "unknown",
+      "detail": "Grassed unpowered sites are open every night except 31 Dec, so any 2 nights that avoid 31 Dec look possible, but the grid shows only open/SOLD, not how many sites, so 2 sites at once is not confirmed. Windows touching 31 Dec are full. Counts (grassed unpowered): open 25–30 Dec and 1–4 Jan, SOLD 31 Dec; beach unpowered SOLD 28, 30, 31 Dec and 1 Jan; allocated unpowered SOLD 30, 31 Dec and 1 Jan.",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on peketacampground.co.nz/book/ rate grid: start Fri 25 Dec 2026, 11 nights, 7A+3C, then 4A+1C, 3A+2C and 2A. No booking made."
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on peketacampground.co.nz/book/ rate grid: start Fri 25 Dec 2026, 11 nights, 7A+3C, then 4A+1C, 3A+2C and 2A. No booking made.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "unknown"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -928,7 +1311,8 @@
         "Rear shared kitchen is average",
         "Deep sand — 4WD needed for front beach sites (tents can use sites about 30 m back)"
       ],
-      "considerations": "Longest drive in this list (about 2.5 hr). Exposed coast — expect wind. Book the whole group as a block by contacting the office."
+      "considerations": "Longest drive in this list (about 2.5 hr). Exposed coast — expect wind. Book the whole group as a block by contacting the office.",
+      "rating_out_of_5": 3.9
     },
     "sources": [
       "https://www.peketacampground.co.nz/",
@@ -943,7 +1327,8 @@
       "dolphins",
       "dog-friendly",
       "campfires"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "woodend-beach-holiday-park",
@@ -968,15 +1353,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Unpowered site (up to 10 people): adult $24, child (2–18) $13. Engine shows an NZMCA-member rate 10% lower ($186.30/night for 7A+3C)",
-      "estimated_total_for_trip": 2277,
-      "estimate_basis": "7×$24 + 3×$13 = $207/night × 11 nights = $2,277. The 25 Dec night is sold out, so 26 Dec–5 Jan (10 nights) = $2,070 standard, or $1,863 at the NZMCA rate shown by the engine.",
-      "notes": "Minimum 3 nights for powered or unpowered sites over New Year's Eve."
+      "estimated_total_for_trip": 462,
+      "estimate_basis": "8×$24 + 3×$13 = $231/night × 2 nights = $462 (standard rate; children 2–18). The engine also shows an NZMCA-member rate 10% lower ($207.90/night). 11 people need 2 sites (max 10 each).",
+      "notes": "Minimum 3 nights for powered or unpowered sites over New Year's Eve.",
+      "per_night_for_group": 231
     },
     "availability": {
-      "status": "partial",
-      "detail": "25 Dec 2026 is sold out for unpowered sites (sold out even for 2 adults). For 26 Dec 2026 – 5 Jan 2027 (10 nights) the engine shows 1 unpowered site available for 7A+3C (one site takes up to 10 people), $1,863 at the NZMCA rate. Minimum 3 nights over New Year. Powered sites are sold out for the full range.",
+      "status": "unknown",
+      "detail": "With 11 people the group now needs 2 unpowered sites (max 10 per site). The engine showed only 1 unpowered site free for the whole 26 Dec – 5 Jan range, and 25 Dec is sold out, so no 2-night window is confirmed for 11; a 10-person group would fit any window from 26 Dec. Counts: 25 Dec sold out; 26 Dec – 4 Jan: 1 large site free across the whole range (per-night counts not shown).",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the RMS booking engine (ibe12.rmscloud.com/12198/53): 25 Dec–5 Jan, 26 Dec–5 Jan and single nights, 10 guests and 2 guests. No booking made."
+      "how_checked": "agent-browser (session 'canterbury', desktop Chrome user agent) on the RMS booking engine (ibe12.rmscloud.com/12198/53): 25 Dec–5 Jan, 26 Dec–5 Jan and single nights, 10 guests and 2 guests. No booking made.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "unknown"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -1066,7 +1504,8 @@
         "Some marshy grass areas",
         "Long walk to amenities from some sites"
       ],
-      "considerations": "Best as a cheap, close base or first/last nights. No pets. Can be crowded in peak season."
+      "considerations": "Best as a cheap, close base or first/last nights. No pets. Can be crowded in peak season.",
+      "rating_out_of_5": 3.7
     },
     "sources": [
       "https://www.woodendbeachholidaypark.co.nz/",
@@ -1080,6 +1519,7 @@
       "close-to-city",
       "family",
       "budget"
-    ]
+    ],
+    "sites_needed": 2
   }
 ]

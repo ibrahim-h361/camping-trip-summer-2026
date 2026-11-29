@@ -22,15 +22,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Non-powered site, booking-engine quotes for 10 Jan 2027: adult (15+) $32, child (3–14) $20, infant (0–2) free (2 adults $64; 2 adults + 1 child $84; 3 adults + 2 children $136; 4 adults + 1 child $148). Same prices as Feb 2027. Christmas-period rate could not be shown because every night 20 Dec – 9 Jan is unavailable.",
-      "estimated_total_for_trip": 3124,
-      "estimate_basis": "7×$32 + 3×$20 = $284/night × 11 nights = $3,124, using the 10 Jan 2027 rate (first free night after the peak). Max 8 per site, so 2 sites. The 25 Dec – 4 Jan rate is not visible and may be higher. Assumes children are 3–14; a 15–17-year-old pays the adult rate.",
-      "notes": "2-person minimum charge on sealed front-row powered sites. Free cancellation up to 48 hours before arrival, then 100% charge."
+      "estimated_total_for_trip": 632,
+      "estimate_basis": "8×$32 + 3×$20 = $316/night × 2 nights = $632, using the 10 Jan 2027 rate (adult 15+, child 3–14); the Christmas rate was not visible because every night was unavailable. 2 sites (max 8 each).",
+      "notes": "2-person minimum charge on sealed front-row powered sites. Free cancellation up to 48 hours before arrival, then 100% charge.",
+      "per_night_for_group": 316
     },
     "availability": {
       "status": "full",
-      "detail": "Booking engine showed every unit type 'Unavailable', including 'Non-Powered Site' (max 8) and 'Small Non-Powered Site (not in main camp)' (max 6). The calendar view showed non-powered sites unavailable on every night 20 Dec 2026 – 9 Jan 2027, so no partial nights were free.",
+      "detail": "Full: non-powered sites were unavailable on every night 20 Dec 2026 – 9 Jan 2027, so no 2-night window works. Counts: 0 free every night.",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser on the IBEX booking engine: check-in 25/12/2026, check-out 05/01/2027, 3 adults + 1 child (one site's share of the group), then 'Show Calendar' per-night view."
+      "how_checked": "agent-browser on the IBEX booking engine: check-in 25/12/2026, check-out 05/01/2027, 3 adults + 1 child (one site's share of the group), then 'Show Calendar' per-night view.",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -135,7 +188,8 @@
         "Ground is dry and hard for tent pegs",
         "Busy, popular park"
       ],
-      "considerations": "The park says the grass is dry and the ground hard, so bring a good groundsheet and strong pegs. No dogs 15 Dec–15 Jan. The park warns about scam WhatsApp payment messages; it does not use WhatsApp."
+      "considerations": "The park says the grass is dry and the ground hard, so bring a good groundsheet and strong pegs. No dogs 15 Dec–15 Jan. The park warns about scam WhatsApp payment messages; it does not use WhatsApp.",
+      "rating_out_of_5": 4.1
     },
     "sources": [
       "https://lakesedgeholidaypark.co.nz/",
@@ -153,7 +207,8 @@
       "hot pools",
       "comfortable",
       "playground"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "white-horse-hill-campsite-aoraki",
@@ -178,15 +233,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Adult (18+) $20, child (5–17) $10, infant (0–4) free",
-      "estimated_total_for_trip": 1870,
-      "estimate_basis": "7×$20 + 3×$10 = $170/night × 11 nights = $1,870 (children assumed 5–17)",
-      "notes": "Bookings required; no spaces kept for walk-ins. $10 service fee for phone/visitor-centre bookings. Check-in 2–8 pm, check-out 12 noon. DOC Campsite Pass accepted (must be booked online)."
+      "estimated_total_for_trip": 380,
+      "estimate_basis": "8×$20 + 3×$10 = $190/night × 2 nights = $380 (children assumed 5–17).",
+      "notes": "Bookings required; no spaces kept for walk-ins. $10 service fee for phone/visitor-centre bookings. Check-in 2–8 pm, check-out 12 noon. DOC Campsite Pass accepted (must be booked online).",
+      "per_night_for_group": 190
     },
     "availability": {
       "status": "full",
-      "detail": "0 of 72 sites free on every night 25 Dec 2026 – 4 Jan 2027 (all 11 nights). No partial nights free.",
+      "detail": "Full: 0 of 72 sites free on every night 25 Dec – 4 Jan, so no 2-night window works. Counts: 0 free every night.",
       "checked_at": "2026-11-29",
-      "how_checked": "DOC booking system (bookings.doc.govt.nz) occupancy data for facility 2758, start 2026-12-25, 11 nights, read through agent-browser"
+      "how_checked": "DOC booking system (bookings.doc.govt.nz) occupancy data for facility 2758, start 2026-12-25, 11 nights, read through agent-browser",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent/campervan"
@@ -287,7 +395,8 @@
         "Fills up; must book",
         "Car park is busy 10 am–4 pm in summer"
       ],
-      "considerations": "Fully booked for the trip dates. Permanent fire ban (including fireworks), no dogs, no drones. Quiet hours 10 pm–7 am. Take all rubbish out of the park. Supermarket is in Twizel, about 1 hour away."
+      "considerations": "Fully booked for the trip dates. Permanent fire ban (including fireworks), no dogs, no drones. Quiet hours 10 pm–7 am. Take all rubbish out of the park. Supermarket is in Twizel, about 1 hour away.",
+      "rating_out_of_5": 4.6
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/white-horse-hill-campground/",
@@ -302,7 +411,8 @@
       "stargazing",
       "budget",
       "national park"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "lake-ruataniwha-holiday-park-twizel",
@@ -328,14 +438,67 @@
       "currency": "NZD",
       "tent_site_per_night": null,
       "estimated_total_for_trip": null,
-      "estimate_basis": "Tent/non-powered price is not shown on the website or in the online booking engine (no non-powered type is listed). The engine shows a powered site at $55 per night (guest count not shown). Ask the park for the tent rate.",
-      "notes": "Non-powered sites 'sleep up to 10' and are not individually allocated: choose any free site on arrival. In peak periods only guests with a booking may enter. Closed to arrivals and departures on 25 Dec, so arrive 24 or 26 Dec. Powered sites listed 'On Request' at $55/night for 24 Dec or 26 Dec → 5 Jan."
+      "estimate_basis": "Tent/non-powered rate not published and not shown in the booking engine, so a 2-night cost cannot be worked out. Non-powered sites sleep up to 10, so 11 people need 2 sites.",
+      "notes": "Non-powered sites 'sleep up to 10' and are not individually allocated: choose any free site on arrival. In peak periods only guests with a booking may enter. Closed to arrivals and departures on 25 Dec, so arrive 24 or 26 Dec. Powered sites listed 'On Request' at $55/night for 24 Dec or 26 Dec → 5 Jan.",
+      "per_night_for_group": null
     },
     "availability": {
       "status": "unknown",
-      "detail": "Tent sites cannot be checked online. The booking engine has no non-powered/tent site type for any date (also checked 17 Feb 2027), although the website says non-powered sites can be booked online. Arrival 25 Dec is refused ('closed to arrivals and departures on 25th December'). Arrival 24 Dec → 5 Jan and 26 Dec → 5 Jan are both accepted as dates, but every listed unit is 'Unavailable' except one 'Powered Site — Max 10, On Request, $55 per night' listing. Phone +64 3 435 0613 or email bookings@lakerua.co.nz to ask about tent sites for 24 or 26 Dec.",
+      "detail": "Arrival 25 Dec is refused (closed to arrivals and departures on Christmas Day). Tent sites cannot be checked online for any date; with 11 people the group now needs 2 sites (max 10). Phone +64 3 435 0613. Counts: none seen (only a powered site 'On Request' at $55/night).",
       "checked_at": "2026-11-29",
-      "how_checked": "IBEX/Seekom front-booking engine via agent-browser (session 'mackenzie', normal desktop user agent): check-in 25 Dec, 24 Dec and 26 Dec 2026, check-out 5 Jan 2027 (engine has no guest-count input); also 17 Feb 2027 to see which site types exist"
+      "how_checked": "IBEX/Seekom front-booking engine via agent-browser (session 'mackenzie', normal desktop user agent): check-in 25 Dec, 24 Dec and 26 Dec 2026, check-out 5 Jan 2027 (engine has no guest-count input); also 17 Feb 2027 to see which site types exist",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "unknown"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -453,7 +616,8 @@
         "Facilities could do with an upgrade",
         "Slow Wi-Fi"
       ],
-      "considerations": "Closed to arrivals and departures on 25 Dec (booking engine), so plan to arrive 24 or 26 Dec. Tent sites are not bookable in the online engine: phone or email to book. Arrive early in the day for the best tent spot. The park's booking provider (Seekom) had a data breach; ignore any message that asks for urgent payment."
+      "considerations": "Closed to arrivals and departures on 25 Dec (booking engine), so plan to arrive 24 or 26 Dec. Tent sites are not bookable in the online engine: phone or email to book. Arrive early in the day for the best tent spot. The park's booking provider (Seekom) had a data breach; ignore any message that asks for urgent payment.",
+      "rating_out_of_5": 3.9
     },
     "sources": [
       "https://www.lakerua.co.nz/",
@@ -470,7 +634,8 @@
       "family",
       "dog friendly",
       "cycling"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "lake-middleton-campsite-ohau",
@@ -495,15 +660,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "1 Oct – Easter: adult (18+) $10, child (5–17) $5, infant (0–4) free",
-      "estimated_total_for_trip": 935,
-      "estimate_basis": "7×$10 + 3×$5 = $85/night × 11 nights = $935 (children assumed 5–17)",
-      "notes": "Standard DOC campsite; no bookings. DOC Campsite Pass accepted."
+      "estimated_total_for_trip": 190,
+      "estimate_basis": "8×$10 + 3×$5 = $95/night × 2 nights = $190 (children assumed 5–17).",
+      "notes": "Standard DOC campsite; no bookings. DOC Campsite Pass accepted.",
+      "per_night_for_group": 95
     },
     "availability": {
       "status": "first-come",
-      "detail": "DOC page: 'Bookings not required - first come, first served'. No spaces can be reserved; arrive early, especially over New Year.",
+      "detail": "First come, first served: no bookings, so no window can be confirmed. Arrive early, especially near New Year. Counts: not applicable.",
       "checked_at": "2026-11-29",
-      "how_checked": "Read the official DOC campsite page"
+      "how_checked": "Read the official DOC campsite page",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "unknown"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent/campervan"
@@ -593,7 +811,8 @@
         "Vehicles can get stuck in mud near the lake",
         "Strong wind over Lake Ōhau"
       ],
-      "considerations": "First come, first served: for 10 people over New Year, arrive early to get space together. No fires at any time. Boil the water. Area was burned in the October 2020 Ōhau fire and is still recovering."
+      "considerations": "First come, first served: for 10 people over New Year, arrive early to get space together. No fires at any time. Boil the water. Area was burned in the October 2020 Ōhau fire and is still recovering.",
+      "rating_out_of_5": 4.1
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-middleton-campsite/",
@@ -608,7 +827,8 @@
       "paddleboarding",
       "dog friendly",
       "cycling"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "parsons-rock-camping-ground-aviemore",
@@ -633,15 +853,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Casual daily ticket $25.50 per site (2 adults plus children up to 15 yrs); additional adults $10 per night (2026/27 charges)",
-      "estimated_total_for_trip": 951.5,
-      "estimate_basis": "3 sites × $25.50 = $76.50 (covers 6 adults + 3 children) + 1 extra adult $10 = $86.50/night × 11 nights = $951.50. Assumes the children are 15 or under; any 16–17-year-old counts as an extra adult.",
-      "notes": "Pay on arrival at the registration booth (cash envelope) or by card via the camp supervisor. Tickets non-refundable. Max site size 60 m²; no camping within 10 m of the water."
+      "estimated_total_for_trip": 193,
+      "estimate_basis": "3 sites × $25.50 (each covers 2 adults + children up to 15) = $76.50 + 2 extra adults × $10 = $96.50/night × 2 nights = $193. Assumes children are 15 or under.",
+      "notes": "Pay on arrival at the registration booth (cash envelope) or by card via the camp supervisor. Tickets non-refundable. Max site size 60 m²; no camping within 10 m of the water.",
+      "per_night_for_group": 96.5
     },
     "availability": {
       "status": "first-come",
-      "detail": "Council page: 'Sites are not bookable. First in, first served'. Sites may not be cordoned off or claimed for other campers before they arrive.",
+      "detail": "First come, first served: sites cannot be booked or held, so no window can be confirmed. Counts: not applicable.",
       "checked_at": "2026-11-29",
-      "how_checked": "Read the official Waitaki District Council Waitaki Lakes camping page"
+      "how_checked": "Read the official Waitaki District Council Waitaki Lakes camping page",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "unknown"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "unknown"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent/caravan"
@@ -733,7 +1006,8 @@
         "Runs alongside the highway",
         "Low-lying: parts flood (read the signs)"
       ],
-      "considerations": "A classic Kiwi summer camp: expect it to be busy with boaties and season-ticket families at New Year. No open fires; dogs on lead. Limited cell reception at some Waitaki lake camps; bring cash for the honesty box."
+      "considerations": "A classic Kiwi summer camp: expect it to be busy with boaties and season-ticket families at New Year. No open fires; dogs on lead. Limited cell reception at some Waitaki lake camps; bring cash for the honesty box.",
+      "rating_out_of_5": 3.6
     },
     "sources": [
       "https://www.waitaki.govt.nz/Facilities/Parks-and-Recreation/Camping/Waitaki-lakes-camping",
@@ -747,7 +1021,8 @@
       "fishing",
       "dog friendly",
       "kiwi summer camp"
-    ]
+    ],
+    "sites_needed": 3
   },
   {
     "id": "peel-forest-campground",
@@ -772,15 +1047,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Non-powered: adult (18+) $20, child (5–17) $10, infant (0–4) free. Max 6 people per site.",
-      "estimated_total_for_trip": 1870,
-      "estimate_basis": "7×$20 + 3×$10 = $170/night × 11 nights = $1,870 (children assumed 5–17). Needs at least 2 sites (max 6 per site); 3 sites cost the same because fees are per person.",
-      "notes": "Serviced DOC campground, open 16 Oct – 30 Apr, bookings required. DOC Campsite Pass NOT valid 26 Dec – 8 Feb. $10 fee for phone/visitor-centre bookings."
+      "estimated_total_for_trip": 380,
+      "estimate_basis": "8×$20 + 3×$10 = $190/night × 2 nights = $380 (children assumed 5–17; 2 sites, max 6 each).",
+      "notes": "Serviced DOC campground, open 16 Oct – 30 Apr, bookings required. DOC Campsite Pass NOT valid 26 Dec – 8 Feb. $10 fee for phone/visitor-centre bookings.",
+      "per_night_for_group": 190
     },
     "availability": {
       "status": "available",
-      "detail": "Unpowered sites (45 in system): 15 sites were free for ALL 11 nights 25 Dec – 4 Jan. Free unpowered sites per night: 25 Dec 42, 26 Dec 40, 27 Dec 37, 28 Dec 33, 29 Dec 35, 30 Dec 26, 31 Dec 22, 1 Jan 23, 2 Jan 36, 3 Jan 42, 4 Jan 43. Enough for 2–3 sites for 10 people.",
+      "detail": "Free for any 2 nights 25 Dec – 5 Jan: at least 22 unpowered sites were free every night and the group needs 2. Free unpowered sites per night: 25 Dec 42, 26 Dec 40, 27 Dec 37, 28 Dec 33, 29 Dec 35, 30 Dec 26, 31 Dec 22, 1 Jan 23, 2 Jan 36, 3 Jan 42, 4 Jan 43.",
       "checked_at": "2026-11-29",
-      "how_checked": "DOC booking system (bookings.doc.govt.nz) site-level availability grid for facility 2773, 25 Dec 2026 – 4 Jan 2027 nights, read through agent-browser; grouped by site type"
+      "how_checked": "DOC booking system (bookings.doc.govt.nz) site-level availability grid for facility 2773, 25 Dec 2026 – 4 Jan 2027 nights, read through agent-browser; grouped by site type",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "free"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -886,7 +1214,8 @@
         "Patchy mobile coverage",
         "Only one shared fridge/freezer"
       ],
-      "considerations": "Closest option to Christchurch (about 2 hours). No dogs, no fires. Bring a chilly bin and cookware. Book online; DOC Campsite Pass not valid 26 Dec – 8 Feb."
+      "considerations": "Closest option to Christchurch (about 2 hours). No dogs, no fires. Bring a chilly bin and cookware. Book online; DOC Campsite Pass not valid 26 Dec – 8 Feb.",
+      "rating_out_of_5": 4.8
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/peel-forest-campground/",
@@ -901,7 +1230,8 @@
       "budget",
       "family",
       "close to Christchurch"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "glentanner-park-mt-cook",
@@ -926,15 +1256,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Non-powered: adult $37, child (2–14) $18.50, under 2 free. Booking engine for 25–26 Dec 2026 confirms no peak surcharge: 2 adults $74, 3 adults + 1 child $129.50, 7 adults + 3 children $314.50 per night (one site, max 10).",
-      "estimated_total_for_trip": 3459.5,
-      "estimate_basis": "7×$37 + 3×$18.50 = $314.50/night × 11 nights = $3,459.50. The engine quoted exactly $314.50/night for 7 adults + 3 children on 25–26 Dec 2026, so this is the Christmas rate. Only some nights are free (see availability). Assumes children are 2–14.",
-      "notes": "Christmas bookings show 'On Request': the park confirms them. Booking system by Seekom/IBEX. Reception 8 am–6 pm; late check-in instructions left outside."
+      "estimated_total_for_trip": 703,
+      "estimate_basis": "8×$37 + 3×$18.50 = $351.50/night × 2 nights = $703 (no peak surcharge per the 25–26 Dec engine quote; children assumed 2–14). 11 people now need 2 sites (max 10 each).",
+      "notes": "Christmas bookings show 'On Request': the park confirms them. Booking system by Seekom/IBEX. Reception 8 am–6 pm; late check-in instructions left outside.",
+      "per_night_for_group": 351.5
     },
     "availability": {
       "status": "partial",
-      "detail": "Non-powered Campground Site (max 10 per site): full range 25 Dec → 5 Jan shows 'UNAVAILABLE'. Per-night calendar: 27, 28, 29, 30 Dec, 1 Jan and 3 Jan are unavailable; 25, 26, 31 Dec, 2 Jan and 4 Jan are not blocked. A 25 → 27 Dec search returned the non-powered site as 'On Request' (the park must confirm) for 2, 4 and 10 guests. So only 25–26 Dec (2 nights) work as a block; 31 Dec, 2 Jan and 4 Jan are single free nights. Free site counts per night are not shown. Powered sites are unavailable every night.",
+      "detail": "Only arrival 25 Dec (nights 25 and 26 Dec) is possible, and it is 'On Request' (the park confirms). With 11 people the group now needs 2 sites; only one 10-person site was tested, so ask for 2. Counts (non-powered, open/blocked only): open 25, 26, 31 Dec, 2 and 4 Jan; blocked 27–30 Dec, 1 and 3 Jan.",
       "checked_at": "2026-11-29",
-      "how_checked": "IBEX fbs booking engine (https://fbs.ibexres.com/production/glentan/fbs843.html?bc=5175) via agent-browser (session 'mackenzie', normal desktop user agent): 25/12/2026 → 05/01/2027 for 3 adults + 1 child, then 'Show Calendar' per-night view; then 25/12 → 27/12 for 2 adults, 3 adults + 1 child, and 7 adults + 3 children"
+      "how_checked": "IBEX fbs booking engine (https://fbs.ibexres.com/production/glentan/fbs843.html?bc=5175) via agent-browser (session 'mackenzie', normal desktop user agent): 25/12/2026 → 05/01/2027 for 3 adults + 1 child, then 'Show Calendar' per-night view; then 25/12 → 27/12 for 2 adults, 3 adults + 1 child, and 7 adults + 3 children",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "on-request"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "full"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "full"
+        }
+      ]
     },
     "site_types": [
       "Non-powered tent",
@@ -1041,7 +1424,8 @@
         "No dump station or grocery store; nearest supermarket in Twizel or Tekapo",
         "Small things like shower hooks missing"
       ],
-      "considerations": "Best backup if White Horse Hill is full (it is, for these dates). Stock up on food in Twizel or Tekapo. Bring cash ($2 coins) for laundry. Pets only by arrangement and never in the national park."
+      "considerations": "Best backup if White Horse Hill is full (it is, for these dates). Stock up on food in Twizel or Tekapo. Bring cash ($2 coins) for laundry. Pets only by arrangement and never in the national park.",
+      "rating_out_of_5": 4.3
     },
     "sources": [
       "https://www.glentanner.co.nz/",
@@ -1057,7 +1441,8 @@
       "comfortable",
       "stargazing",
       "Mt Cook"
-    ]
+    ],
+    "sites_needed": 2
   },
   {
     "id": "fairlie-holiday-park",
@@ -1082,15 +1467,68 @@
     "cost": {
       "currency": "NZD",
       "tent_site_per_night": "Unpowered site (sleeps 8): adult $25, child $15 per night (booking-engine quotes for 26 Dec 2026: 2 adults $50, 2 adults + 1 child $65, 3 adults + 2 children $105, 4 adults + 1 child $115). Child age band not shown.",
-      "estimated_total_for_trip": 2420,
-      "estimate_basis": "7×$25 + 3×$15 = $220/night × 11 nights = $2,420 (2 unpowered sites). The engine quoted $575 for 5 nights for 4 adults + 1 child, which matches $115/night. The park is sold out on 30 Dec, so the 10 bookable nights cost $2,200.",
-      "notes": "48-hour cancellation policy. Reception 3–8 pm; checkout 10 am. Card surcharges apply. Wi-Fi is chargeable (per booking engine)."
+      "estimated_total_for_trip": 490,
+      "estimate_basis": "8×$25 + 3×$15 = $245/night × 2 nights = $490 (2 unpowered sites, max 8 each). Same rate on every night checked.",
+      "notes": "48-hour cancellation policy. Reception 3–8 pm; checkout 10 am. Card surcharges apply. Wi-Fi is chargeable (per booking engine).",
+      "per_night_for_group": 245
     },
     "availability": {
       "status": "partial",
-      "detail": "Full range 25 Dec → 5 Jan: 'Property is sold out during those dates' because the whole park is sold out on the night of 30 Dec. Every other night (25–29 Dec and 31 Dec – 4 Jan, 10 of 11 nights) the Unpowered site is bookable. Two unpowered sites together (4 adults + 1 child and 3 adults + 2 children) were offered for 25 → 30 Dec and for 31 Dec → 5 Jan. Free site counts are not shown. Unpowered sites sleep 8, so the group needs 2 sites.",
+      "detail": "Free for any 2 nights that avoid 30 Dec: arrivals 25–28 Dec and 31 Dec – 3 Jan. The whole park is sold out on 30 Dec, so arrivals 29 and 30 Dec do not work. Counts: 2 unpowered sites were offered together for 25 → 30 Dec and 31 Dec → 5 Jan; per-night counts not shown.",
       "checked_at": "2026-11-29",
-      "how_checked": "SiteMinder booking engine (book-directonline.com) via agent-browser (session 'mackenzie', normal desktop user agent): full range for 7 adults + 3 children, 3 adults + 1 child and 2 adults; then each night separately for 2 adults; then 2-site searches 25 → 30 Dec and 31 Dec → 5 Jan"
+      "how_checked": "SiteMinder booking engine (book-directonline.com) via agent-browser (session 'mackenzie', normal desktop user agent): full range for 7 adults + 3 children, 3 adults + 1 child and 2 adults; then each night separately for 2 adults; then 2-site searches 25 → 30 Dec and 31 Dec → 5 Jan",
+      "two_night_windows": [
+        {
+          "arrive": "2026-12-25",
+          "leave": "2026-12-27",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-26",
+          "leave": "2026-12-28",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-27",
+          "leave": "2026-12-29",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-28",
+          "leave": "2026-12-30",
+          "status": "free"
+        },
+        {
+          "arrive": "2026-12-29",
+          "leave": "2026-12-31",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-30",
+          "leave": "2027-01-01",
+          "status": "full"
+        },
+        {
+          "arrive": "2026-12-31",
+          "leave": "2027-01-02",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-01",
+          "leave": "2027-01-03",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-02",
+          "leave": "2027-01-04",
+          "status": "free"
+        },
+        {
+          "arrive": "2027-01-03",
+          "leave": "2027-01-05",
+          "status": "free"
+        }
+      ]
     },
     "site_types": [
       "Unpowered/tent (20 sites)",
@@ -1172,7 +1610,8 @@
         "Some road noise",
         "Some reviewers say facilities are ageing or not clean"
       ],
-      "considerations": "Cheaper, quieter 'gateway' base about 30 min from Tekapo; good if Tekapo parks are full. Hikes in this file are thin: none verified near Fairlie. Pets by arrangement only."
+      "considerations": "Cheaper, quieter 'gateway' base about 30 min from Tekapo; good if Tekapo parks are full. Hikes in this file are thin: none verified near Fairlie. Pets by arrangement only.",
+      "rating_out_of_5": 3.9
     },
     "sources": [
       "https://fairlieholidaypark.co.nz/",
@@ -1187,6 +1626,7 @@
       "budget",
       "gateway",
       "close to Christchurch"
-    ]
+    ],
+    "sites_needed": 2
   }
 ]
