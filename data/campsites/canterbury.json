@@ -1,0 +1,1079 @@
+[
+  {
+    "id": "lake-pearson-moana-rua-campsite",
+    "name": "Lake Pearson (Moana Rua) Campsite",
+    "region": "Arthur's Pass",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -43.08999,
+    "lng": 171.78389,
+    "drive_from_christchurch": {
+      "km": 115,
+      "minutes": 104,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/web/#!park/832",
+      "method": "Online booking",
+      "phone": "+64 3 318 9211",
+      "email": "arthurspassvc@doc.govt.nz"
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/craigieburn-forest-park/things-to-do/campsites/lake-pearson-moana-rua-campsite/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult (18+) $15, child (5–17) $7.50, infant (0–4) free",
+      "estimated_total_for_trip": 1403,
+      "estimate_basis": "7×$15 + 3×$7.50 = $127.50/night × 11 nights = $1,402.50 (children assumed 5–17)",
+      "notes": "Standard DOC campsite. Bookings required, pay online at booking; no spaces kept for walk-ins. Phone/visitor-centre bookings add a $10 fee. DOC Campsite Pass valid. No peak surcharge or minimum stay published."
+    },
+    "availability": {
+      "status": "available",
+      "detail": "DOC booking search for Fri 25 Dec 2026 – Tue 5 Jan 2027 (11 nights) showed Lake Pearson with 13 sites available (of 20) and nearby Mistletoe Flats with 6. Enough for 2–3 sites for 10 people, if booked soon.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser on bookings.doc.govt.nz: Huts, Campsites and Lodges search, dates 25 Dec 2026 → 5 Jan 2027, place 'Lake Pearson' (resolves to Craigieburn Forest Park campsites). Party size was not entered (the search counts sites, not people). No booking made."
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Campervan",
+      "Caravan"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Non-flush toilets",
+      "Lake water (boil before drinking, per reviews)"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "ok",
+      "why": "Lake swimming and big open views, but basic facilities (long-drop toilets only), cold alpine nights, sandflies and SH73 traffic close to the camp."
+    },
+    "attractions": [
+      {
+        "name": "Kura Tāwhiti / Castle Hill limestone boulders",
+        "distance_km": null,
+        "note": "Well-known boulder field on SH73 between Lake Pearson and Christchurch (review mentions it is very close). Distance not measured."
+      },
+      {
+        "name": "Arthur's Pass village and National Park Visitor Centre",
+        "distance_km": 35,
+        "note": "DOC page: campsite is on SH73, 35 km south of Arthur's Pass village."
+      },
+      {
+        "name": "Stargazing",
+        "distance_km": 0,
+        "note": "Reviewers praise the night sky on clear nights."
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Cave Stream Loop Walk",
+        "distance_km_from_camp": null,
+        "length": "1 km loop incl. lookouts, 35 min",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/cave-stream-scenic-reserve/things-to-do/cave-stream-loop-walk/"
+      },
+      {
+        "name": "Caving at Cave Stream (through-cave wade)",
+        "distance_km_from_camp": null,
+        "length": "Not recorded; cold water wade through a cave — needs torches and care",
+        "difficulty": "Intermediate",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/cave-stream-scenic-reserve/things-to-do/caving-at-cave-stream/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Lake Pearson, from the campsite shore",
+        "details": "Reviewers say the lake is good for swimming. Cold alpine water.",
+        "url": null
+      },
+      {
+        "activity": "Kayak/canoe (bring your own)",
+        "where": "Lake Pearson",
+        "details": "Wildlife refuge: motorised boats and jet boating are prohibited. No hire operator found on site.",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.doc.govt.nz/thumbs/hero/contentassets/e325000440584e37a689d54507616211/lake-pearson-hero.jpg",
+        "credit": "Leeann Ellis / DOC",
+        "source_page": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/craigieburn-forest-park/things-to-do/campsites/lake-pearson-moana-rua-campsite/"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Lake_Pearson_01.jpg/1280px-Lake_Pearson_01.jpg",
+        "credit": "Krzysztof Golik, CC BY-SA 4.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Pearson_01.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.3/5 (Rankers, 84 reviews)",
+      "pros": [
+        "Beautiful lake and mountain views",
+        "Clean, low-odour toilets",
+        "Lake swimming",
+        "Great stargazing",
+        "Good phone signal (per reviews)"
+      ],
+      "cons": [
+        "Windy",
+        "Road noise from SH73",
+        "Sandflies",
+        "Basic — no showers, water must be boiled"
+      ],
+      "considerations": "High-country site: pack warm gear and strong tent pegs for wind even in summer. Fires never allowed. No dogs. Take care turning off SH73 (fast traffic, no turning lane). Gravel access."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/craigieburn-forest-park/things-to-do/campsites/lake-pearson-moana-rua-campsite/",
+      "https://bookings.doc.govt.nz/web/#!park/832",
+      "https://www.rankers.co.nz/experiences/2852-Lake_Pearson_Moana_Rua_Campsite_Arthur_s_Pass",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/cave-stream-scenic-reserve/things-to-do/cave-stream-loop-walk/",
+      "https://commons.wikimedia.org/wiki/File:Lake_Pearson_01.jpg"
+    ],
+    "tags": [
+      "lake",
+      "mountain",
+      "swimming",
+      "stargazing",
+      "budget",
+      "basic"
+    ]
+  },
+  {
+    "id": "wooded-gully-campsite-mt-thomas",
+    "name": "Wooded Gully Campsite (Mt Thomas)",
+    "region": "North Canterbury",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -43.19357,
+    "lng": 172.3355,
+    "drive_from_christchurch": {
+      "km": 58,
+      "minutes": 55,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/web/#!results",
+      "method": "Online booking",
+      "phone": "+64 3 318 9211",
+      "email": "arthurspassvc@doc.govt.nz"
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/wooded-gully-campsite/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult (18+) $10, child (5–17) $5, infant (0–4) free",
+      "estimated_total_for_trip": 935,
+      "estimate_basis": "7×$10 + 3×$5 = $85/night × 11 nights = $935 (children assumed 5–17)",
+      "notes": "Standard DOC campsite, 50 non-powered sites. Bookings required, pay online. DOC Campsite Pass valid. No peak surcharge or minimum stay published."
+    },
+    "availability": {
+      "status": "available",
+      "detail": "DOC booking search for Fri 25 Dec 2026 – Tue 5 Jan 2027 (11 nights) listed Wooded Gully (Mt Thomas) Campsite with 40 available sites.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser on bookings.doc.govt.nz: Huts, Campsites and Lodges search, dates 25 Dec 2026 → 5 Jan 2027, place 'Wooded Gully'. Count read from the results list; per-night grid not opened. No booking made."
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Campervan",
+      "Caravan"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Non-flush toilets",
+      "Tap water (untreated — boil before use)",
+      "Picnic area"
+    ],
+    "dogs_allowed": true,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Stream-side forest camp with short family loop walks from the campsite and lots of space; facilities are basic."
+    },
+    "attractions": [
+      {
+        "name": "Oxford township",
+        "distance_km": null,
+        "note": "Nearest town (DOC directions: 13 km up Ashley Gorge Road to Glentui, then 6 km Birch Hill Road and 4 km Hayland Road). Shops and cafés."
+      },
+      {
+        "name": "Ashley Gorge",
+        "distance_km": null,
+        "note": "DOC lists an Ashley Gorge Loop Track in the same conservation area."
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Forest Track (loop with Wooded Gully and Summit tracks)",
+        "distance_km_from_camp": 0,
+        "length": "1.1 km one way, 1 hr (plus the linking tracks)",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/forest-track/"
+      },
+      {
+        "name": "Summit Track to Mt Thomas",
+        "distance_km_from_camp": 0,
+        "length": "3.1 km one way, 2 hr to summit",
+        "difficulty": "Advanced tramping track (steep)",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/summit-track/"
+      },
+      {
+        "name": "Ridge Track to Mt Thomas (1023 m)",
+        "distance_km_from_camp": 0,
+        "length": "7 km one way, 3 hr 30 min to summit",
+        "difficulty": "Advanced tramping track",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/ridge-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Stream paddling",
+        "where": "Stream beside the campsite",
+        "details": "Small stream only; no lake or sea swimming at the camp.",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.doc.govt.nz/thumbs/hero/contentassets/3b91782403a7433db4f020049f69d43d/wooded-gully-campsite-1920.jpg",
+        "credit": "Bev Bacon / DOC",
+        "source_page": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/wooded-gully-campsite/"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Summit_Track_to_Mt_Thomas%2C_Mount_Thomas_Forest_Conservation_Area%2C_Canterbury%2C_New_Zealand_02.jpg/1280px-Summit_Track_to_Mt_Thomas%2C_Mount_Thomas_Forest_Conservation_Area%2C_Canterbury%2C_New_Zealand_02.jpg",
+        "credit": "Michal Klajban, CC BY-SA 4.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Summit_Track_to_Mt_Thomas,_Mount_Thomas_Forest_Conservation_Area,_Canterbury,_New_Zealand_02.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.1/5 (Rankers, 16 reviews)",
+      "pros": [
+        "Quiet and peaceful",
+        "Good walks straight from camp",
+        "Lower and upper camping areas give privacy",
+        "Phone signal"
+      ],
+      "cons": [
+        "Basic or poorly maintained toilets reported",
+        "Water supply unreliable in some reviews — bring your own",
+        "Off-lead dogs reported by one reviewer"
+      ],
+      "considerations": "Gravel access road. Wasps are numerous January–March (DOC warning). Fires never allowed. Commercial forestry nearby — tracks can close for operations or extreme fire danger. Bring drinking water."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/wooded-gully-campsite/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/summit-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/ridge-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/mount-thomas-forest-conservation-area/things-to-do/forest-track/",
+      "https://bookings.doc.govt.nz/web/#!results",
+      "https://www.rankers.co.nz/experiences/2855-Wooded_Gully_Campsite_Oxford"
+    ],
+    "tags": [
+      "forest",
+      "river",
+      "hiking",
+      "budget",
+      "dog-friendly",
+      "close-to-city"
+    ]
+  },
+  {
+    "id": "okains-bay-camping-ground",
+    "name": "Okains Bay Camping Ground",
+    "region": "Banks Peninsula",
+    "operator": "Council",
+    "type": "Council campground",
+    "lat": -43.69568,
+    "lng": 173.0615,
+    "drive_from_christchurch": {
+      "km": 87,
+      "minutes": 88,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookingsap.newbook.cloud/okainsbaycamp/?force_category_id=1",
+      "method": "Online booking",
+      "phone": "03 304 8789",
+      "email": "office@okainsbaycamp.co.nz"
+    },
+    "website": "https://www.okainsbaycamp.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Non-powered sites from $18.00/night (booking engine default for 1 adult); per-child rate not published on pages read",
+      "estimated_total_for_trip": 1661,
+      "estimate_basis": "Booking engine quoted $151/night total for 7 adults + 3 children on 25–27 Dec 2026; $151 × 11 nights = $1,661. The quoted rate ends 27 Dec, so later nights may be priced differently.",
+      "notes": "Run by Christchurch City Council. Unallocated sites (pick your own spot). Book and pay online first: the licence plate on the booking opens the gate."
+    },
+    "availability": {
+      "status": "partial",
+      "detail": "Nights 25–27 Dec 2026 (2 nights) bookable online for 7 adults + 3 children at $151/night. For 27 Dec–5 Jan, 27 Dec–3 Jan and 2–5 Jan the engine said 'no Sites available for Online Booking' for 7 adults + 3 children. Not yet re-tested as 2–3 smaller bookings, so the 'none' result may be a party-size limit, not a full camp. Office: 03 304 8789.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser on the Newbook booking page with available_from/available_to/adults/children URL parameters, Non Powered Sites category. No booking made."
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Campervan",
+      "Cabins"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Toilets",
+      "Coin-operated hot showers",
+      "Shared kitchens",
+      "Laundry",
+      "Playground",
+      "BMX track",
+      "Dump station",
+      "No drinking water — boil 3 minutes or bring your own"
+    ],
+    "dogs_allowed": null,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Beach and river a minute's walk away, large playground and BMX track, spacious pick-your-own sites (per reviews and council listing)."
+    },
+    "attractions": [
+      {
+        "name": "Okains Bay beach and estuary",
+        "distance_km": 0,
+        "note": "Beach and river a few metres from the camp (reviews)."
+      },
+      {
+        "name": "Akaroa township",
+        "distance_km": 22,
+        "note": "Camp site says about 22 km to Akaroa."
+      }
+    ],
+    "hikes": [],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Okains Bay beach",
+        "details": "Surf beach next to camp; the river/estuary is calmer for small children. No lifeguard info found.",
+        "url": null
+      },
+      {
+        "activity": "Kayak/paddleboard (bring your own)",
+        "where": "Okains Bay estuary",
+        "details": "No hire operator found at the bay.",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Okains_Bay%2C_Banks_Peninsula_03.jpg/1280px-Okains_Bay%2C_Banks_Peninsula_03.jpg",
+        "credit": "Aidan, CC BY 2.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Okains_Bay,_Banks_Peninsula_03.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Okains_Bay.jpg/1280px-Okains_Bay.jpg",
+        "credit": "Egghead06, CC BY-SA 3.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Okains_Bay.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.7/5 (Rankers, 72 reviews)",
+      "pros": [
+        "Beach and river at the camp",
+        "Cheap",
+        "Great playground for kids",
+        "Spacious, choose your own spot",
+        "Clean facilities"
+      ],
+      "cons": [
+        "No drinking water",
+        "Facilities are older",
+        "Steep, winding hill road to get there",
+        "Coin showers"
+      ],
+      "considerations": "Bring drinking water (or boil). Winding Banks Peninsula road — allow extra time with trailers. Expect it to be very busy over Christmas/New Year. Dog and fire rules exist but details were not readable (official site blocked automated access)."
+    },
+    "sources": [
+      "https://www.okainsbaycamp.co.nz/",
+      "https://bookingsap.newbook.cloud/okainsbaycamp/?force_category_id=1",
+      "https://explorechristchurch.nz/okains-bay-campground/",
+      "https://www.rankers.co.nz/experiences/2642-Okains_Bay_Camping_Ground",
+      "https://campermate.com/en/location/new-zealand/can/christchurch/paid-campsites/okains-bay-camping-ground/dd6f8110-4d02-4e4d-975a-aed761abcbc2"
+    ],
+    "tags": [
+      "beach",
+      "river",
+      "swimming",
+      "budget",
+      "family"
+    ]
+  },
+  {
+    "id": "akaroa-top-10-holiday-park",
+    "name": "Akaroa TOP 10 Holiday Park",
+    "region": "Banks Peninsula",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -43.79702,
+    "lng": 172.97181,
+    "drive_from_christchurch": {
+      "km": 79,
+      "minutes": 82,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://www.akaroatop10.co.nz/book-online/",
+      "method": "Online booking",
+      "phone": "0800 727 525",
+      "email": "stay@akaroatop10.co.nz"
+    },
+    "website": "https://www.akaroatop10.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Camping sites (powered or unpowered) from $45.00/night (low season); peak-season and per-person rates not published",
+      "estimated_total_for_trip": null,
+      "estimate_basis": "Only a low-season 'from' price is published; the Christmas/New Year rate for 10 people is unknown.",
+      "notes": "Most sites have a view over Akaroa Harbour. Heated pool open 15 Oct – 15 Apr."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Not checked yet",
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered",
+      "Cabins",
+      "Self-contained units"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Heated swimming pool (15 Oct–15 Apr)",
+      "Communal kitchen",
+      "Hot showers",
+      "Laundry",
+      "Wi-Fi",
+      "Playground",
+      "BBQ",
+      "TV lounge",
+      "Games room"
+    ],
+    "dogs_allowed": null,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Heated pool, playground and games room on site; Akaroa village and harbour activities close by."
+    },
+    "attractions": [
+      {
+        "name": "Akaroa village",
+        "distance_km": null,
+        "note": "French-settler village with cafés and harbour front; park is on Morgans Road above the town."
+      },
+      {
+        "name": "Akaroa Museum",
+        "distance_km": null,
+        "note": "Listed on Rankers."
+      }
+    ],
+    "hikes": [],
+    "water_activities": [
+      {
+        "activity": "Harbour nature cruise / dolphin watching",
+        "where": "Akaroa Harbour",
+        "details": "Operators include Black Cat Cruises and Akaroa Dolphins.",
+        "url": "https://www.rankers.co.nz/experiences/1122-Akaroa_Harbour_Nature_Cruises_Black_Cat_Cruises_Save_10_percent_with_promo_code_RANKERS"
+      },
+      {
+        "activity": "Sea kayaking",
+        "where": "Akaroa Harbour",
+        "details": "Akaroa Sea Kayaks (guided trips).",
+        "url": "https://www.rankers.co.nz/experiences/1783-Akaroa_Sea_Kayaks"
+      },
+      {
+        "activity": "Sailing",
+        "where": "Akaroa Harbour",
+        "details": "Akaroa Sailing Cruises / Fox II Sailing.",
+        "url": "https://www.rankers.co.nz/experiences/10451-Akaroa_Sailing_Cruises"
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.akaroatop10.co.nz/wp-content/uploads/2021/06/The-Grounds-980x551.jpg",
+        "credit": "Akaroa TOP 10 Holiday Park",
+        "source_page": "https://www.akaroatop10.co.nz/accommodation-options/camping-sites/"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Harbour views from most sites (official site)",
+        "Heated pool and family facilities"
+      ],
+      "cons": [
+        "Rates for peak season not published"
+      ],
+      "considerations": "No independent review summary collected yet. Akaroa is very busy over summer; book early. Hill road over Banks Peninsula."
+    },
+    "sources": [
+      "https://www.akaroatop10.co.nz/",
+      "https://www.akaroatop10.co.nz/accommodation-options/camping-sites/",
+      "https://www.akaroatop10.co.nz/book-online/",
+      "https://www.rankers.co.nz/search?q=akaroa"
+    ],
+    "tags": [
+      "harbour",
+      "pool",
+      "comfortable",
+      "family",
+      "dolphins"
+    ]
+  },
+  {
+    "id": "hanmer-springs-forest-camp",
+    "name": "Hanmer Springs Forest Camp",
+    "region": "Hanmer Springs",
+    "operator": "Other",
+    "type": "Other",
+    "lat": -42.518889,
+    "lng": 172.857778,
+    "drive_from_christchurch": {
+      "km": 136,
+      "minutes": 120,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://fbs.ibexres.com/production/hanmersprings/fbs926.html?bc=12140#/",
+      "method": "Online booking",
+      "phone": "03 315 7202",
+      "email": null
+    },
+    "website": "https://www.hanmerforestcamp.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": null,
+      "estimated_total_for_trip": null,
+      "estimate_basis": "Campsite rates are not published on the camp's pages. Reviews mention about $16–$20 per person per night (2019–2023), which would be roughly $1,760–$2,200 for 10 people × 11 nights, but this is not a current published rate.",
+      "notes": "Non-profit charitable trust camp. 3% card surcharge. Cancellation with 72+ hours' notice: full refund minus $15. Camp may close to the public when booked out by a school (unlikely in summer holidays)."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Not checked yet",
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Campervan",
+      "Cabins",
+      "Bunk rooms",
+      "Lodge",
+      "Motel units"
+    ],
+    "max_people_per_site": 8,
+    "amenities": [
+      "Flush toilets",
+      "Free hot showers (heated blocks)",
+      "4 communal kitchens",
+      "BBQ",
+      "Laundry (tokens)",
+      "Wi-Fi in common spaces",
+      "Playground",
+      "Playing fields",
+      "EV charging"
+    ],
+    "dogs_allowed": true,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Built for family and school groups: playground, fields, several kitchens, direct access to Hanmer Forest trails, on-site outdoor activity provider (Activity Hanmer)."
+    },
+    "attractions": [
+      {
+        "name": "Hanmer Springs Thermal Pools & Spa",
+        "distance_km": 2,
+        "note": "22 pools (32–42°C), kids' activity pool, lazy river, water slides. Camp is about 2 km from town (reviews)."
+      },
+      {
+        "name": "Hanmer Springs Animal Park",
+        "distance_km": null,
+        "note": "10–15 min walk from the village."
+      },
+      {
+        "name": "Alpine Crazy Putt",
+        "distance_km": null,
+        "note": "Mini golf in the village."
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Hanmer Forest walking and mountain-bike trails",
+        "distance_km_from_camp": 0,
+        "length": "Many trails start at the camp; lengths vary",
+        "difficulty": "Easy to hard",
+        "kid_friendly": true,
+        "url": "https://www.hanmerforestcamp.co.nz/things-to-do/"
+      },
+      {
+        "name": "Mt Isobel tramp",
+        "distance_km_from_camp": null,
+        "length": "Not recorded",
+        "difficulty": "Hard (mountain summit)",
+        "kid_friendly": false,
+        "url": "https://www.hanmerforestcamp.co.nz/things-to-do/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Thermal pools and hydroslides",
+        "where": "Hanmer Springs Thermal Pools",
+        "details": "Child-friendly freshwater pools and play areas.",
+        "url": "https://www.rankers.co.nz/experiences/1171-Hanmer_Springs_Thermal_Pools_Spa_10_percent_Off_with_promo_code_RANKERS"
+      },
+      {
+        "activity": "Family rafting (grade 2) and jet boating",
+        "where": "Waiau River",
+        "details": "Hanmer Springs Attractions runs jet boat tours (from age 3) and grade 2 rafting with jet boat return.",
+        "url": "https://www.hanmerforestcamp.co.nz/things-to-do/"
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.hanmerforestcamp.co.nz/wp-content/uploads/sites/510/2024/12/Hanmer-Springs-Forest-Camp_Campground_1.jpg",
+        "credit": "Hanmer Springs Forest Camp",
+        "source_page": "https://www.hanmerforestcamp.co.nz/accommodation/"
+      },
+      {
+        "url": "https://www.hanmerforestcamp.co.nz/wp-content/uploads/sites/510/2024/12/Hanmer-Springs-Forest-Camp_Campground_2.jpg",
+        "credit": "Hanmer Springs Forest Camp",
+        "source_page": "https://www.hanmerforestcamp.co.nz/accommodation/"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.4/5 (Rankers, 30 reviews)",
+      "pros": [
+        "Cheapest camping in Hanmer (reviews)",
+        "Quiet forest setting 2 km from town",
+        "Clean toilets and hot showers",
+        "Several well-equipped kitchens",
+        "Trails start right outside"
+      ],
+      "cons": [
+        "Older facilities, some far from tents",
+        "Wi-Fi only in common spaces"
+      ],
+      "considerations": "22 unpowered sites; most fit 2–4 people (up to 8 on some) — the camp asks larger groups to contact them so they can find a suitable spot. Dogs allowed on campsites only, on leash, $4/dog. Smoke- and vape-free. Check-in 2pm, check-out 10am strictly."
+    },
+    "sources": [
+      "https://www.hanmerforestcamp.co.nz/",
+      "https://www.hanmerforestcamp.co.nz/accommodation/",
+      "https://www.hanmerforestcamp.co.nz/accommodation/facilities/",
+      "https://www.hanmerforestcamp.co.nz/about/frequently-asked-questions/",
+      "https://www.hanmerforestcamp.co.nz/things-to-do/",
+      "https://www.rankers.co.nz/experiences/3834-Hanmer_Springs_Forest_Camp"
+    ],
+    "tags": [
+      "forest",
+      "mountain",
+      "thermal-pools",
+      "budget",
+      "group-friendly",
+      "dog-friendly",
+      "mountain-biking"
+    ]
+  },
+  {
+    "id": "hanmer-springs-top-10-holiday-park",
+    "name": "Hanmer Springs TOP 10 Holiday Park",
+    "region": "Hanmer Springs",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -42.5281508,
+    "lng": 172.8299593,
+    "drive_from_christchurch": {
+      "km": 133,
+      "minutes": 115,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://stay.hampshireholidayparks.co.nz/hanmer-springs/accommodation/unpowered-sites",
+      "method": "Online booking",
+      "phone": "+64 3 315 7113",
+      "email": null
+    },
+    "website": "https://stay.hampshireholidayparks.co.nz/hanmer-springs",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Tent/Unpowered Site (Grass), sleeps 8: from NZ$225/night per site",
+      "estimated_total_for_trip": 4950,
+      "estimate_basis": "Lower bound: 2 sites (10 people, max 8 per site) × $225 'from' price × 11 nights = $4,950. Peak-season price may be higher.",
+      "notes": "Run by Hampshire Holiday Parks. Pets on some sites only with prior approval and at certain times of year — phone to book."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Not checked yet",
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered",
+      "Cabins",
+      "Motel",
+      "Apartments"
+    ],
+    "max_people_per_site": 8,
+    "amenities": [
+      "Heated bathrooms with double showers (reviews)",
+      "Communal kitchen",
+      "BBQ",
+      "Pizza ovens",
+      "Laundry",
+      "Playground",
+      "Jumping pillow",
+      "Pedal karts",
+      "E-bike hire",
+      "Wood-fired hot tub hire",
+      "Coffee machine"
+    ],
+    "dogs_allowed": true,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Jumping pillow, pedal karts, playground and pizza ovens on site; walking distance to the thermal pools."
+    },
+    "attractions": [
+      {
+        "name": "Hanmer Springs Thermal Pools & Spa",
+        "distance_km": null,
+        "note": "Short walk — park is in the alpine village."
+      },
+      {
+        "name": "Hanmer Springs village",
+        "distance_km": null,
+        "note": "Cafés, shops, restaurants a short walk away."
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Hanmer Forest Dog Stream walkways",
+        "distance_km_from_camp": null,
+        "length": "Not recorded",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": null
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Thermal pools and hydroslides",
+        "where": "Hanmer Springs Thermal Pools",
+        "details": "Walking distance from the park.",
+        "url": "https://www.rankers.co.nz/experiences/1171-Hanmer_Springs_Thermal_Pools_Spa_10_percent_Off_with_promo_code_RANKERS"
+      },
+      {
+        "activity": "Jet boating / rafting",
+        "where": "Waiau River",
+        "details": "Park website lists jet boating on the Waiau River among nearby activities.",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.craft.cloud/01a07eb7-3874-71eb-971d-9d1f86119768/assets/accommodationListings/tent-unpowered-site-grass/2HS-TentUnpoweredSite-001-web.jpg",
+        "credit": "Hampshire Holiday Parks",
+        "source_page": "https://stay.hampshireholidayparks.co.nz/hanmer-springs/accommodation/unpowered-sites"
+      },
+      {
+        "url": "https://cdn.craft.cloud/01a07eb7-3874-71eb-971d-9d1f86119768/assets/accommodationListings/tent-unpowered-site-grass/2HS-TentUnpoweredSite-003-web.jpg",
+        "credit": "Hampshire Holiday Parks",
+        "source_page": "https://stay.hampshireholidayparks.co.nz/hanmer-springs/accommodation/unpowered-sites"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.3/5 (Rankers, 124 reviews)",
+      "pros": [
+        "Excellent heated bathrooms",
+        "Great location near pools and bike trails",
+        "Kids love the pedal karts",
+        "Pizza ovens"
+      ],
+      "cons": [
+        "Pricey",
+        "Kitchen fairly basic for the price",
+        "Hot tubs sometimes unavailable (staffing)"
+      ],
+      "considerations": "Comfortable, central option — but likely the most expensive tent pitch in this list. Hanmer is busy over the New Year period."
+    },
+    "sources": [
+      "https://stay.hampshireholidayparks.co.nz/hanmer-springs",
+      "https://stay.hampshireholidayparks.co.nz/hanmer-springs/accommodation/unpowered-sites",
+      "https://www.rankers.co.nz/experiences/2614-Hanmer_Springs_TOP_10_Holiday_Park"
+    ],
+    "tags": [
+      "mountain",
+      "thermal-pools",
+      "comfortable",
+      "family",
+      "dog-friendly"
+    ]
+  },
+  {
+    "id": "peketa-campground",
+    "name": "Peketā Campground",
+    "region": "Kaikoura",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -42.427545,
+    "lng": 173.595047,
+    "drive_from_christchurch": {
+      "km": 172,
+      "minutes": 151,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://www.peketacampground.co.nz/book/",
+      "method": "Online booking",
+      "phone": "03 319 6299",
+      "email": null
+    },
+    "website": "https://www.peketacampground.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": null,
+      "estimated_total_for_trip": null,
+      "estimate_basis": "Rates are only shown inside the booking engine, which was not searched in this pass.",
+      "notes": "Unallocated beach and grassed unpowered sites, max 6 guests per site. The park asks large groups to contact the office. Check-in 2pm, check-out 10am."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Not checked yet",
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered",
+      "Cabins"
+    ],
+    "max_people_per_site": 6,
+    "amenities": [
+      "Flush toilets",
+      "Free hot showers",
+      "Shared kitchen",
+      "Free BBQ",
+      "TV room",
+      "Wood fire pits",
+      "Picnic tables",
+      "Clothes line",
+      "Internet access",
+      "Grey water dump point",
+      "Direct beach access"
+    ],
+    "dogs_allowed": true,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Beachfront camping with fire pits and space; but State Highway 1 runs right beside the park and the sea is open coast."
+    },
+    "attractions": [
+      {
+        "name": "Kaikōura town",
+        "distance_km": null,
+        "note": "About 5 minutes' drive (camp website)."
+      },
+      {
+        "name": "Hector's dolphins",
+        "distance_km": 0,
+        "note": "A reviewer saw them from the beach."
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Kaikōura Peninsula Walkway",
+        "distance_km_from_camp": null,
+        "length": "Whole walkway about 3 hr; shorter sections possible",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/kaikoura-area/things-to-do/tracks/kaikoura-peninsula-walkway/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Beach / sea",
+        "where": "Peketā Beach, in front of the camp",
+        "details": "Open-coast beach; swimming conditions not assessed.",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Peketa_Beach%2C_Canterbury%2C_New_Zealand.jpg/1280px-Peketa_Beach%2C_Canterbury%2C_New_Zealand.jpg",
+        "credit": "Michal Klajban, CC BY-SA 4.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Peketa_Beach,_Canterbury,_New_Zealand.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "3.9/5 (Rankers, 6 reviews)",
+      "pros": [
+        "Right on the beach",
+        "Friendly owners",
+        "Reasonable rates",
+        "Clean facilities",
+        "Unallocated tent areas"
+      ],
+      "cons": [
+        "Road and truck noise from SH1 at night",
+        "Rear shared kitchen is average",
+        "Deep sand — 4WD needed for front beach sites (tents can use sites about 30 m back)"
+      ],
+      "considerations": "Longest drive in this list (about 2.5 hr). Exposed coast — expect wind. Book the whole group as a block by contacting the office."
+    },
+    "sources": [
+      "https://www.peketacampground.co.nz/",
+      "https://www.peketacampground.co.nz/stay/beach-unpowered-site-unallocated/",
+      "https://www.peketacampground.co.nz/stay/grassed-unpowered-site-unallocated/",
+      "https://www.rankers.co.nz/experiences/12098-Peketa_Campground",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/kaikoura-area/things-to-do/tracks/kaikoura-peninsula-walkway/"
+    ],
+    "tags": [
+      "beach",
+      "coast",
+      "dolphins",
+      "dog-friendly",
+      "campfires"
+    ]
+  },
+  {
+    "id": "woodend-beach-holiday-park",
+    "name": "Woodend Beach Holiday Park",
+    "region": "North Canterbury",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -43.33591,
+    "lng": 172.70599,
+    "drive_from_christchurch": {
+      "km": 27,
+      "minutes": 30,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings.rms.com.au/obookings3/search/index/12198/53",
+      "method": "Online booking",
+      "phone": "+64 3 312 7643",
+      "email": "woodendbeachhp@xtra.co.nz"
+    },
+    "website": "https://www.woodendbeachholidaypark.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Unpowered site: adult $24, child (2–18) $13",
+      "estimated_total_for_trip": 2277,
+      "estimate_basis": "7×$24 + 3×$13 = $207/night × 11 nights = $2,277",
+      "notes": "Minimum 3 nights for powered or unpowered sites over New Year's Eve."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Not checked yet",
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered",
+      "Cabins",
+      "Motel",
+      "Lodge"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Toilets",
+      "Free showers",
+      "Communal kitchen",
+      "Free BBQ",
+      "Laundry (coin)",
+      "Wi-Fi (paid)",
+      "Playground",
+      "Bike track",
+      "Camp shop",
+      "Dump station",
+      "Bird aviaries",
+      "Gated entrance"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Big 55-acre park in forest, 2-min walk to a sandy beach, adventure bike track, playgrounds and an adjacent reserve with an adventure playground. Some reviews say facilities are ageing."
+    },
+    "attractions": [
+      {
+        "name": "Wilderness Woodend animal park",
+        "distance_km": null,
+        "note": "Aviaries, emus, ostriches, tortoises (park website)."
+      },
+      {
+        "name": "Orana Wildlife Park",
+        "distance_km": null,
+        "note": "About 30 min drive (park website)."
+      },
+      {
+        "name": "Willowbank Wildlife Reserve",
+        "distance_km": null,
+        "note": "About 19 min drive (park website)."
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Pegasus Bay Walkway past Tūtaepatu Lagoon",
+        "distance_km_from_camp": 0,
+        "length": "Not recorded",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": null
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Woodend Beach (Pegasus Bay)",
+        "details": "Sandy beach 2 minutes' walk; open-coast surf.",
+        "url": null
+      },
+      {
+        "activity": "Fishing",
+        "where": "Nearby rivers",
+        "details": "Park says it sits between two fishing rivers.",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Woodend_Beach%2C_Canterbury%2C_New_Zealand.jpg/1280px-Woodend_Beach%2C_Canterbury%2C_New_Zealand.jpg",
+        "credit": "Michal Klajban, CC BY-SA 4.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Woodend_Beach,_Canterbury,_New_Zealand.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "3.7/5 (Rankers, 21 reviews)",
+      "pros": [
+        "Close to Christchurch",
+        "Forest, beach and aviaries",
+        "Lots of space, quiet, local families"
+      ],
+      "cons": [
+        "Ageing facilities",
+        "Timed, lukewarm showers (one review)",
+        "Some marshy grass areas",
+        "Long walk to amenities from some sites"
+      ],
+      "considerations": "Best as a cheap, close base or first/last nights. No pets. Can be crowded in peak season."
+    },
+    "sources": [
+      "https://www.woodendbeachholidaypark.co.nz/",
+      "https://www.woodendbeachholidaypark.co.nz/accommodation-christchurch.html",
+      "https://www.woodendbeachholidaypark.co.nz/activities-christchurch.html",
+      "https://www.rankers.co.nz/experiences/2627-Woodend_Beach_Holiday_Park_"
+    ],
+    "tags": [
+      "beach",
+      "forest",
+      "close-to-city",
+      "family",
+      "budget"
+    ]
+  }
+]
