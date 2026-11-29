@@ -1,0 +1,130 @@
+/*
+ * Leaflet chrome + price pins, themed with the tokens in src/index.css.
+ * Imported by the lazily loaded map chunk right after leaflet.css, so these rules win.
+ */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: var(--muted);
+}
+.map-dark .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9) saturate(0.6);
+}
+.leaflet-tooltip {
+  background: var(--popover);
+  color: var(--popover-foreground);
+  border: 0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--elev-float);
+  font-weight: 600;
+}
+.leaflet-tooltip-top::before {
+  border-top-color: var(--popover);
+}
+.leaflet-bar {
+  border: 0 !important;
+  box-shadow: var(--elev-float) !important;
+  border-radius: var(--radius-lg) !important;
+  overflow: hidden;
+}
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  background: var(--popover);
+  color: var(--popover-foreground);
+  border-bottom-color: var(--border);
+}
+.leaflet-control-attribution {
+  background: var(--scrim) !important;
+  color: var(--muted-foreground);
+}
+.leaflet-control-attribution a {
+  color: var(--primary);
+}
+
+/* Touch: Leaflet's zoom buttons are 30px; make them 44px tap targets. */
+@media (pointer: coarse) {
+  .leaflet-touch .leaflet-bar a {
+    width: var(--tap);
+    height: var(--tap);
+    line-height: var(--tap);
+  }
+}
+
+/* ---- price pins ---- */
+.price-pin-wrap {
+  background: none;
+  border: 0;
+}
+.price-pin {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 9999px;
+  background: var(--background);
+  color: var(--foreground);
+  box-shadow: var(--elev-float), 0 0 0 1px var(--border);
+  font-size: 14px;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform var(--motion-duration-fast) var(--motion-ease-standard),
+    background-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+/* 44px hit area around the 28px pill */
+.price-pin::before {
+  content: '';
+  position: absolute;
+  inset: -8px -4px;
+}
+.price-pin svg {
+  width: 14px;
+  height: 14px;
+}
+.price-pin[data-hover] {
+  background: var(--inverse);
+  color: var(--inverse-foreground);
+  transform: translate(-50%, -50%) scale(1.06);
+}
+.price-pin[data-selected] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  transform: translate(-50%, -50%) scale(1.1);
+}
+/* a pin that would overlap a more important one: a small dot, still tappable */
+.price-pin[data-mini]:not([data-hover]) {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  font-size: 0;
+  gap: 0;
+  box-shadow: var(--elev-float), 0 0 0 2px var(--background);
+  background: var(--foreground);
+}
+.price-pin[data-mini]:not([data-hover]) svg {
+  display: none;
+}
+.price-pin[data-mini]::before {
+  inset: -15px;
+}
+.start-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--inverse);
+  box-shadow: 0 0 0 3px var(--background), var(--elev-float);
+}
+.leaflet-interactive.route-line {
+  stroke: var(--primary);
+  stroke-width: 3;
+  stroke-dasharray: 6 8;
+  fill: none;
+}

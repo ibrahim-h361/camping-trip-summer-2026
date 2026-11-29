@@ -1,4 +1,4 @@
-import type { Campsite, AvailabilityStatus, KidRating, Photo, Hike, Attraction, WaterActivity } from './types'
+import type { Campsite, AvailabilityStatus, KidRating, Photo, Hike, Attraction, WaterActivity, TwoNightWindow, WindowStatus } from './types'
 import sample from '../fixtures/sample.json'
 
 // Real research data: one JSON array per region in data/campsites/*.json.
@@ -17,6 +17,9 @@ const num = (v: unknown): number | null => {
 const bool = (v: unknown): boolean | null => (typeof v === 'boolean' ? v : null)
 const arr = (v: unknown): unknown[] => (Array.isArray(v) ? v : [])
 const strArr = (v: unknown): string[] => arr(v).map(str).filter((s): s is string => s !== null)
+
+const WINDOW_STATUSES: WindowStatus[] = ['free', 'on-request', 'full', 'unknown']
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
 
 const STATUSES: AvailabilityStatus[] = ['available', 'partial', 'full', 'first-come', 'unknown']
 const KID: KidRating[] = ['great', 'good', 'ok', 'not ideal']
@@ -57,6 +60,7 @@ function normalise(r: Raw, index: number): Campsite | null {
       ? {
           currency: str(cost.currency),
           tent_site_per_night: str(cost.tent_site_per_night),
+          per_night_for_group: num(cost.per_night_for_group),
           estimated_total_for_trip: num(cost.estimated_total_for_trip),
           estimate_basis: str(cost.estimate_basis),
           notes: str(cost.notes),
@@ -67,9 +71,22 @@ function normalise(r: Raw, index: number): Campsite | null {
       detail: str(av.detail),
       checked_at: str(av.checked_at),
       how_checked: str(av.how_checked),
+      two_night_windows: arr(av.two_night_windows)
+        .filter(isObj)
+        .map((w): TwoNightWindow | null => {
+          const arrive = str(w.arrive)
+          if (!arrive || !ISO_DATE.test(arrive)) return null
+          const st = str(w.status)?.toLowerCase() as WindowStatus | undefined
+          return { arrive, leave: str(w.leave), status: st && WINDOW_STATUSES.includes(st) ? st : 'unknown' }
+        })
+        .filter((w): w is TwoNightWindow => w !== null),
     },
     site_types: strArr(r.site_types),
     max_people_per_site: num(r.max_people_per_site),
+    sites_needed: (() => {
+      const n = num(r.sites_needed)
+      return n != null && n >= 1 ? Math.round(n) : null
+    })(),
     amenities: strArr(r.amenities),
     dogs_allowed: bool(r.dogs_allowed),
     kid_friendly: kid ? { rating: kidRaw && KID.includes(kidRaw) ? kidRaw : null, why: str(kid.why) } : null,
@@ -112,7 +129,7 @@ function normalise(r: Raw, index: number): Campsite | null {
       })
       .filter((p): p is Photo => p !== null),
     review_summary: rev
-      ? { rating: str(rev.rating), pros: strArr(rev.pros), cons: strArr(rev.cons), considerations: str(rev.considerations) }
+      ? { rating: str(rev.rating), rating_out_of_5: (() => { const n = num(rev.rating_out_of_5); return n != null && n >= 0 && n <= 5 ? n : null })(), pros: strArr(rev.pros), cons: strArr(rev.cons), considerations: str(rev.considerations) }
       : null,
     sources: strArr(r.sources),
     tags: strArr(r.tags),
