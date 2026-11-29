@@ -21,9 +21,9 @@
     "website": "https://lakesedgeholidaypark.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": "Not published as a per-person rate. Booking engine quotes for a non-powered site (off-peak, 17 Feb 2027): $64 for 2 adults; $148 for 4 adults + 1 child. Child band is 3–14 years, infant 0–2.",
-      "estimated_total_for_trip": null,
-      "estimate_basis": "Unknown: the per-person peak-season rate is not published, and the two off-peak quotes do not give separate adult and child rates. Re-quote in the booking engine for real dates.",
+      "tent_site_per_night": "Non-powered site, booking-engine quotes for 10 Jan 2027: adult (15+) $32, child (3–14) $20, infant (0–2) free (2 adults $64; 2 adults + 1 child $84; 3 adults + 2 children $136; 4 adults + 1 child $148). Same prices as Feb 2027. Christmas-period rate could not be shown because every night 20 Dec – 9 Jan is unavailable.",
+      "estimated_total_for_trip": 3124,
+      "estimate_basis": "7×$32 + 3×$20 = $284/night × 11 nights = $3,124, using the 10 Jan 2027 rate (first free night after the peak). Max 8 per site, so 2 sites. The 25 Dec – 4 Jan rate is not visible and may be higher. Assumes children are 3–14; a 15–17-year-old pays the adult rate.",
       "notes": "2-person minimum charge on sealed front-row powered sites. Free cancellation up to 48 hours before arrival, then 100% charge."
     },
     "availability": {
@@ -328,14 +328,14 @@
       "currency": "NZD",
       "tent_site_per_night": null,
       "estimated_total_for_trip": null,
-      "estimate_basis": "Tent rates are not published on the website; they show only in the booking engine. Not quoted yet.",
-      "notes": "Non-powered sites 'sleep up to 10' and are not individually allocated: choose any free site on arrival. In peak periods only guests with a booking may enter. The booking engine showed 'The property is closed to arrivals and departures on 25th December'."
+      "estimate_basis": "Tent/non-powered price is not shown on the website or in the online booking engine (no non-powered type is listed). The engine shows a powered site at $55 per night (guest count not shown). Ask the park for the tent rate.",
+      "notes": "Non-powered sites 'sleep up to 10' and are not individually allocated: choose any free site on arrival. In peak periods only guests with a booking may enter. Closed to arrivals and departures on 25 Dec, so arrive 24 or 26 Dec. Powered sites listed 'On Request' at $55/night for 24 Dec or 26 Dec → 5 Jan."
     },
     "availability": {
       "status": "unknown",
-      "detail": "Not checked yet",
-      "checked_at": null,
-      "how_checked": null
+      "detail": "Tent sites cannot be checked online. The booking engine has no non-powered/tent site type for any date (also checked 17 Feb 2027), although the website says non-powered sites can be booked online. Arrival 25 Dec is refused ('closed to arrivals and departures on 25th December'). Arrival 24 Dec → 5 Jan and 26 Dec → 5 Jan are both accepted as dates, but every listed unit is 'Unavailable' except one 'Powered Site — Max 10, On Request, $55 per night' listing. Phone +64 3 435 0613 or email bookings@lakerua.co.nz to ask about tent sites for 24 or 26 Dec.",
+      "checked_at": "2026-11-29",
+      "how_checked": "IBEX/Seekom front-booking engine via agent-browser (session 'mackenzie', normal desktop user agent): check-in 25 Dec, 24 Dec and 26 Dec 2026, check-out 5 Jan 2027 (engine has no guest-count input); also 17 Feb 2027 to see which site types exist"
     },
     "site_types": [
       "Non-powered tent",
@@ -453,7 +453,7 @@
         "Facilities could do with an upgrade",
         "Slow Wi-Fi"
       ],
-      "considerations": "Closed to arrivals and departures on 25 Dec (booking engine), so plan to arrive 24 or 26 Dec. Arrive early in the day for the best tent spot. The park's booking provider (Seekom) had a data breach; ignore any message that asks for urgent payment."
+      "considerations": "Closed to arrivals and departures on 25 Dec (booking engine), so plan to arrive 24 or 26 Dec. Tent sites are not bookable in the online engine: phone or email to book. Arrive early in the day for the best tent spot. The park's booking provider (Seekom) had a data breach; ignore any message that asks for urgent payment."
     },
     "sources": [
       "https://www.lakerua.co.nz/",
@@ -917,7 +917,7 @@
       "source": "OSRM (router.project-osrm.org), 2026-11-29"
     },
     "booking": {
-      "url": "https://www.glentanner.co.nz/book-online/",
+      "url": "https://fbs.ibexres.com/production/glentan/fbs843.html?bc=5175",
       "method": "Online booking",
       "phone": null,
       "email": null
@@ -925,16 +925,16 @@
     "website": "https://www.glentanner.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": "Non-powered: adult from $37, child (2–14) from $18.50, under 2 free",
+      "tent_site_per_night": "Non-powered: adult $37, child (2–14) $18.50, under 2 free. Booking engine for 25–26 Dec 2026 confirms no peak surcharge: 2 adults $74, 3 adults + 1 child $129.50, 7 adults + 3 children $314.50 per night (one site, max 10).",
       "estimated_total_for_trip": 3459.5,
-      "estimate_basis": "7×$37 + 3×$18.50 = $314.50/night × 11 nights = $3,459.50. Uses the published 'from' rates; peak-season rates may be higher. Assumes children are 2–14; a 15–17-year-old may be charged as an adult.",
-      "notes": "Booking system by Seekom. Reception 8 am–6 pm; late check-in instructions left outside."
+      "estimate_basis": "7×$37 + 3×$18.50 = $314.50/night × 11 nights = $3,459.50. The engine quoted exactly $314.50/night for 7 adults + 3 children on 25–26 Dec 2026, so this is the Christmas rate. Only some nights are free (see availability). Assumes children are 2–14.",
+      "notes": "Christmas bookings show 'On Request': the park confirms them. Booking system by Seekom/IBEX. Reception 8 am–6 pm; late check-in instructions left outside."
     },
     "availability": {
-      "status": "unknown",
-      "detail": "Not checked yet",
-      "checked_at": null,
-      "how_checked": null
+      "status": "partial",
+      "detail": "Non-powered Campground Site (max 10 per site): full range 25 Dec → 5 Jan shows 'UNAVAILABLE'. Per-night calendar: 27, 28, 29, 30 Dec, 1 Jan and 3 Jan are unavailable; 25, 26, 31 Dec, 2 Jan and 4 Jan are not blocked. A 25 → 27 Dec search returned the non-powered site as 'On Request' (the park must confirm) for 2, 4 and 10 guests. So only 25–26 Dec (2 nights) work as a block; 31 Dec, 2 Jan and 4 Jan are single free nights. Free site counts per night are not shown. Powered sites are unavailable every night.",
+      "checked_at": "2026-11-29",
+      "how_checked": "IBEX fbs booking engine (https://fbs.ibexres.com/production/glentan/fbs843.html?bc=5175) via agent-browser (session 'mackenzie', normal desktop user agent): 25/12/2026 → 05/01/2027 for 3 adults + 1 child, then 'Show Calendar' per-night view; then 25/12 → 27/12 for 2 adults, 3 adults + 1 child, and 7 adults + 3 children"
     },
     "site_types": [
       "Non-powered tent",
@@ -1081,16 +1081,16 @@
     "website": "https://fairlieholidaypark.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": null,
-      "estimated_total_for_trip": null,
-      "estimate_basis": "Rates are not published on the website; they show only in the booking engine. Not quoted yet.",
-      "notes": "48-hour cancellation policy. Reception 3–8 pm; checkout 10 am. Card surcharges apply."
+      "tent_site_per_night": "Unpowered site (sleeps 8): adult $25, child $15 per night (booking-engine quotes for 26 Dec 2026: 2 adults $50, 2 adults + 1 child $65, 3 adults + 2 children $105, 4 adults + 1 child $115). Child age band not shown.",
+      "estimated_total_for_trip": 2420,
+      "estimate_basis": "7×$25 + 3×$15 = $220/night × 11 nights = $2,420 (2 unpowered sites). The engine quoted $575 for 5 nights for 4 adults + 1 child, which matches $115/night. The park is sold out on 30 Dec, so the 10 bookable nights cost $2,200.",
+      "notes": "48-hour cancellation policy. Reception 3–8 pm; checkout 10 am. Card surcharges apply. Wi-Fi is chargeable (per booking engine)."
     },
     "availability": {
-      "status": "unknown",
-      "detail": "Not checked yet",
-      "checked_at": null,
-      "how_checked": null
+      "status": "partial",
+      "detail": "Full range 25 Dec → 5 Jan: 'Property is sold out during those dates' because the whole park is sold out on the night of 30 Dec. Every other night (25–29 Dec and 31 Dec – 4 Jan, 10 of 11 nights) the Unpowered site is bookable. Two unpowered sites together (4 adults + 1 child and 3 adults + 2 children) were offered for 25 → 30 Dec and for 31 Dec → 5 Jan. Free site counts are not shown. Unpowered sites sleep 8, so the group needs 2 sites.",
+      "checked_at": "2026-11-29",
+      "how_checked": "SiteMinder booking engine (book-directonline.com) via agent-browser (session 'mackenzie', normal desktop user agent): full range for 7 adults + 3 children, 3 adults + 1 child and 2 adults; then each night separately for 2 adults; then 2-site searches 25 → 30 Dec and 31 Dec → 5 Jan"
     },
     "site_types": [
       "Unpowered/tent (20 sites)",
@@ -1098,7 +1098,7 @@
       "Basic cabins",
       "Motel units"
     ],
-    "max_people_per_site": null,
+    "max_people_per_site": 8,
     "amenities": [
       "Toilets",
       "Showers",
