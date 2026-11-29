@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "lakes-edge-holiday-park-tekapo",
+    "name": "Lakes Edge Holiday Park (formerly Lake Tekapo Motels & Holiday Park)",
+    "region": "Mackenzie",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -43.99869,
+    "lng": 170.46258,
+    "drive_from_christchurch": {
+      "km": 227,
+      "minutes": 186,
+      "source": "OSRM (router.project-osrm.org), 2026-11-29"
+    },
+    "booking": {
+      "url": "https://fbs.ibexres.com/production/tekapo2/fbs253.html?bc=8387",
+      "method": "Online booking",
+      "phone": "+64 3 680 6825",
+      "email": null
+    },
+    "website": "https://lakesedgeholidaypark.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Not published as a per-person rate. Booking engine quotes for a non-powered site (off-peak, 17 Feb 2027): $64 for 2 adults; $148 for 4 adults + 1 child. Child band is 3–14 years, infant 0–2.",
+      "estimated_total_for_trip": null,
+      "estimate_basis": "Unknown: the per-person peak-season rate is not published, and the two off-peak quotes do not give separate adult and child rates. Re-quote in the booking engine for real dates.",
+      "notes": "2-person minimum charge on sealed front-row powered sites. Free cancellation up to 48 hours before arrival, then 100% charge."
+    },
+    "availability": {
+      "status": "full",
+      "detail": "Booking engine showed every unit type 'Unavailable', including 'Non-Powered Site' (max 8) and 'Small Non-Powered Site (not in main camp)' (max 6). The calendar view showed non-powered sites unavailable on every night 20 Dec 2026 – 9 Jan 2027, so no partial nights were free.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser on the IBEX booking engine: check-in 25/12/2026, check-out 05/01/2027, 3 adults + 1 child (one site's share of the group), then 'Show Calendar' per-night view."
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Small non-powered (dog area, not in main camp)",
+      "Powered (front row, premium, standard)",
+      "Cabins",
+      "Motels",
+      "Kiwi baches",
+      "Huts",
+      "Lodge dorms"
+    ],
+    "max_people_per_site": 8,
+    "amenities": [
+      "Flush toilets",
+      "Hot showers (free, no timer)",
+      "3 kitchens (bring own pots/plates; limited loan from reception)",
+      "Gas BBQs",
+      "Drinking water",
+      "Laundry (5 washers, 5 dryers)",
+      "Free Wi-Fi",
+      "Playground",
+      "TV lounge with Sky",
+      "Dump station",
+      "24-hour gated security"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Playground on site and a second one on the lakefront; 10-minute walk to Tekapo village shops; Tekapo Springs hot pools and ice skating close by."
+    },
+    "attractions": [
+      {
+        "name": "Church of the Good Shepherd",
+        "distance_km": 1.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Tekapo Springs (hot pools, summer tubing, stargazing)",
+        "distance_km": 0.5,
+        "note": "Lakes Edge advertises 15% off Tekapo Springs stargazing for guests; straight-line distance"
+      },
+      {
+        "name": "Mt John Observatory / Dark Sky Project tours",
+        "distance_km": 1.5,
+        "note": "straight-line distance"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Mt John Walkway (summit and lakeshore circuit)",
+        "distance_km_from_camp": 1.5,
+        "length": null,
+        "difficulty": null,
+        "kid_friendly": null,
+        "url": null
+      },
+      {
+        "name": "Cowan's Hill Track",
+        "distance_km_from_camp": null,
+        "length": "3.2 km one way, 1 hr 30 min one way",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/lake-tekapo-area/things-to-do/cowans-hill-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Lake swimming",
+        "where": "Lake Tekapo foreshore in front of the park",
+        "details": "Glacial lake; water is cold even in summer. No operator hire listed on the park website.",
+        "url": null
+      },
+      {
+        "activity": "Hot pools",
+        "where": "Tekapo Springs, Lakeside Drive",
+        "details": "Commercial hot pools next to the lakefront (entry fee).",
+        "url": "https://www.tekaposprings.co.nz/"
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://lakesedgeholidaypark.co.nz/assets/Uploads/IMG_0549-2-scaled-v2__FillMaxWzE5MjAsNzI1XQ.jpg",
+        "credit": "Lakes Edge Holiday Park",
+        "source_page": "https://lakesedgeholidaypark.co.nz/holiday-park-accommodation/powered-and-non-powered-sites/"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Lake_Tekapo_01.jpg/1280px-Lake_Tekapo_01.jpg",
+        "credit": "Krzysztof Golik, CC BY-SA 4.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Tekapo_01.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.1/5 (Rankers, 362 reviews)",
+      "pros": [
+        "Lakefront location with views",
+        "Clean, modern facilities",
+        "Short walk to Tekapo village, restaurants and supermarket",
+        "Good base for stargazing and the Mt John track"
+      ],
+      "cons": [
+        "Construction work on site from September 2026",
+        "Ground is dry and hard for tent pegs",
+        "Busy, popular park"
+      ],
+      "considerations": "The park says the grass is dry and the ground hard, so bring a good groundsheet and strong pegs. No dogs 15 Dec–15 Jan. The park warns about scam WhatsApp payment messages; it does not use WhatsApp."
+    },
+    "sources": [
+      "https://lakesedgeholidaypark.co.nz/",
+      "https://lakesedgeholidaypark.co.nz/holiday-park-accommodation/powered-and-non-powered-sites/",
+      "https://lakesedgeholidaypark.co.nz/holiday-park-accommodation/holiday-park-facilities/",
+      "https://lakesedgeholidaypark.co.nz/holiday-park-accommodation/dog-friendly-sites/",
+      "https://fbs.ibexres.com/production/tekapo2/fbs253.html?bc=8387",
+      "https://www.rankers.co.nz/experiences/2657-Lakes_Edge_Holiday_Park",
+      "https://www.openstreetmap.org/ (tourism=camp_site, website lakesedgeholidaypark.co.nz)"
+    ],
+    "tags": [
+      "lake",
+      "town",
+      "stargazing",
+      "hot pools",
+      "comfortable",
+      "playground"
+    ]
+  },
+  {
+    "id": "white-horse-hill-campsite-aoraki",
+    "name": "White Horse Hill Campsite (Aoraki/Mount Cook)",
+    "region": "Mackenzie",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -43.71964561,
+    "lng": 170.09146595,
+    "drive_from_christchurch": {
+      "km": 331,
+      "minutes": 265,
+      "source": "OSRM (router.project-osrm.org), 2026-11-29"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/Web/Default.aspx#!park/837/2758",
+      "method": "Online booking",
+      "phone": "+64 3 435 1186",
+      "email": "mtcookvc@doc.govt.nz"
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/white-horse-hill-campground/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult (18+) $20, child (5–17) $10, infant (0–4) free",
+      "estimated_total_for_trip": 1870,
+      "estimate_basis": "7×$20 + 3×$10 = $170/night × 11 nights = $1,870 (children assumed 5–17)",
+      "notes": "Bookings required; no spaces kept for walk-ins. $10 service fee for phone/visitor-centre bookings. Check-in 2–8 pm, check-out 12 noon. DOC Campsite Pass accepted (must be booked online)."
+    },
+    "availability": {
+      "status": "full",
+      "detail": "0 of 72 sites free on every night 25 Dec 2026 – 4 Jan 2027 (all 11 nights). No partial nights free.",
+      "checked_at": "2026-11-29",
+      "how_checked": "DOC booking system (bookings.doc.govt.nz) occupancy data for facility 2758, start 2026-12-25, 11 nights, read through agent-browser"
+    },
+    "site_types": [
+      "Non-powered tent/campervan"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Flush toilets (pit toilets in winter)",
+      "Treated drinking water",
+      "Cooking shelter",
+      "Rubbish/recycling",
+      "Coin/card hot showers in Aoraki/Mt Cook Village, 2.5 km away"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Easy family walks start at the campsite (Hooker Valley, Kea Point), but it is exposed, basic (no showers on site) and can be very windy and cold."
+    },
+    "attractions": [
+      {
+        "name": "Aoraki/Mount Cook National Park Visitor Centre",
+        "distance_km": 1.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Sir Edmund Hillary Alpine Centre and planetarium (The Hermitage)",
+        "distance_km": 1.5,
+        "note": "In Aoraki/Mt Cook Village; straight-line distance"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Hooker Valley Track",
+        "distance_km_from_camp": 0,
+        "length": "10 km, 3 hr return",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/hooker-valley-track/"
+      },
+      {
+        "name": "Kea Point Track",
+        "distance_km_from_camp": 0,
+        "length": "1 hr return from campground",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/kea-point-track/"
+      },
+      {
+        "name": "Sealy Tarns Track",
+        "distance_km_from_camp": null,
+        "length": "3–4 hr return",
+        "difficulty": null,
+        "kid_friendly": null,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/sealy-tarns-track/"
+      },
+      {
+        "name": "Governors Bush Walk",
+        "distance_km_from_camp": 1.5,
+        "length": "1.2 km, 1 hr return",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/governors-bush-walk/"
+      },
+      {
+        "name": "Tasman Glacier View Track",
+        "distance_km_from_camp": null,
+        "length": "1.5 km, 30 min return",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/tasman-glacier-view-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Glacier lake boat trip",
+        "where": "Tasman Lake",
+        "details": "Glacier Explorers runs boat trips among icebergs on the Tasman Glacier terminal lake (commercial, fee).",
+        "url": "https://www.glacierexplorers.com/"
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.doc.govt.nz/thumbs/hero/contentassets/3ee12816981a4b84a8e6af9ed4ab69eb/white-horse-hill-campground-hero.jpg",
+        "credit": "Colm Keating / DOC",
+        "source_page": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/white-horse-hill-campground/"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.6/5 (Rankers, 286 reviews)",
+      "pros": [
+        "Spectacular alpine views (Mt Sefton, Aoraki)",
+        "Tracks start at the campsite",
+        "Clean toilets, cooking shelter, treated water, phone signal",
+        "Excellent night sky"
+      ],
+      "cons": [
+        "Very windy at times",
+        "No showers on site",
+        "Fills up; must book",
+        "Car park is busy 10 am–4 pm in summer"
+      ],
+      "considerations": "Fully booked for the trip dates. Permanent fire ban (including fireworks), no dogs, no drones. Quiet hours 10 pm–7 am. Take all rubbish out of the park. Supermarket is in Twizel, about 1 hour away."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/white-horse-hill-campground/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/",
+      "https://bookings.doc.govt.nz/Web/Default.aspx#!park/837/2758",
+      "https://www.rankers.co.nz/experiences/2835-White_Horse_Hill_Campground_Hooker_Valley_Aoraki_Mount_Mt_Cook"
+    ],
+    "tags": [
+      "mountain",
+      "alpine",
+      "hiking",
+      "stargazing",
+      "budget",
+      "national park"
+    ]
+  },
+  {
+    "id": "lake-ruataniwha-holiday-park-twizel",
+    "name": "Lake Ruataniwha Holiday Park & Lake View Motels",
+    "region": "Mackenzie",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -44.27103,
+    "lng": 170.06677,
+    "drive_from_christchurch": {
+      "km": 288,
+      "minutes": 234,
+      "source": "OSRM (router.project-osrm.org), 2026-11-29"
+    },
+    "booking": {
+      "url": "https://book.ibexres.com/front-booking/book/ruataniwha/4210?sellerEntity=account",
+      "method": "Online booking",
+      "phone": "+64 3 435 0613",
+      "email": "bookings@lakerua.co.nz"
+    },
+    "website": "https://www.lakerua.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": null,
+      "estimated_total_for_trip": null,
+      "estimate_basis": "Tent rates are not published on the website; they show only in the booking engine. Not quoted yet.",
+      "notes": "Non-powered sites 'sleep up to 10' and are not individually allocated: choose any free site on arrival. In peak periods only guests with a booking may enter. The booking engine showed 'The property is closed to arrivals and departures on 25th December'."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Not checked yet",
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered",
+      "Cabins",
+      "Motels",
+      "Family units",
+      "Lodges"
+    ],
+    "max_people_per_site": 10,
+    "amenities": [
+      "Several amenity blocks (toilets, hot showers)",
+      "Kitchens / dining blocks",
+      "Coin-operated laundry",
+      "Free Wi-Fi (slow, rural)",
+      "Playground",
+      "Camp shop",
+      "Water bike and canoe hire",
+      "Free parking"
+    ],
+    "dogs_allowed": true,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Large flat grassy sites, playground, camp shop, canoe and water bike hire on a calm lake; 50-acre park."
+    },
+    "attractions": [
+      {
+        "name": "Twizel town centre",
+        "distance_km": 3.0,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "High Country Salmon farm (feed the salmon, cafe)",
+        "distance_km": 2.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Clay Cliffs, Omarama (entry fee, private land)",
+        "distance_km": 25.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Aoraki/Mount Cook National Park Visitor Centre",
+        "distance_km": 60.0,
+        "note": "Park says 45 min drive; straight-line distance"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Pukaki Flats Walk",
+        "distance_km_from_camp": null,
+        "length": "6 km, 2 hr one way",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/pukaki-flats-walk/"
+      },
+      {
+        "name": "Alps 2 Ocean Cycle Trail (Twizel / Lake Ruataniwha sections)",
+        "distance_km_from_camp": null,
+        "length": null,
+        "difficulty": null,
+        "kid_friendly": null,
+        "url": "https://www.alps2ocean.com/"
+      },
+      {
+        "name": "Hooker Valley Track (Aoraki/Mt Cook)",
+        "distance_km_from_camp": 61.5,
+        "length": "10 km, 3 hr return",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/hooker-valley-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Canoe and water bike hire",
+        "where": "On site, Lake Ruataniwha",
+        "details": "Hire from the holiday park (per the park website).",
+        "url": "https://www.lakerua.co.nz/"
+      },
+      {
+        "activity": "Swimming, kayaking, paddleboarding, rowing",
+        "where": "Lake Ruataniwha",
+        "details": "Calm man-made lake used for rowing regattas.",
+        "url": "https://www.lakerua.co.nz/activities-twizel.html"
+      },
+      {
+        "activity": "Fishing",
+        "where": "Twizel canals and lakes",
+        "details": "Salmon and trout; Fish & Game licence needed.",
+        "url": "https://www.lakerua.co.nz/activities-twizel.html"
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Lake_Ruataniwha_03.jpg/1280px-Lake_Ruataniwha_03.jpg",
+        "credit": "Krzysztof Golik, CC BY-SA 4.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Ruataniwha_03.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Lake_Ruataniwha_Panorama.jpg/1280px-Lake_Ruataniwha_Panorama.jpg",
+        "credit": "Gordon Wrigley, CC BY 2.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Ruataniwha_Panorama.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "3.9/5 (Rankers, 38 reviews)",
+      "pros": [
+        "Quiet, spacious lakeside park among pine trees",
+        "Friendly staff, good camp shop",
+        "Very hot showers",
+        "Good value; close to Twizel"
+      ],
+      "cons": [
+        "Facilities could do with an upgrade",
+        "Slow Wi-Fi"
+      ],
+      "considerations": "Closed to arrivals and departures on 25 Dec (booking engine), so plan to arrive 24 or 26 Dec. Arrive early in the day for the best tent spot. The park's booking provider (Seekom) had a data breach; ignore any message that asks for urgent payment."
+    },
+    "sources": [
+      "https://www.lakerua.co.nz/",
+      "https://www.lakerua.co.nz/accommodation-twizel.html",
+      "https://www.lakerua.co.nz/activities-twizel.html",
+      "https://www.lakerua.co.nz/location-twizel.html",
+      "https://book.ibexres.com/front-booking/book/ruataniwha/4210?sellerEntity=account",
+      "https://www.rankers.co.nz/experiences/2660-Lake_Ruataniwha_Holiday_Park"
+    ],
+    "tags": [
+      "lake",
+      "canoe hire",
+      "fishing",
+      "family",
+      "dog friendly",
+      "cycling"
+    ]
+  },
+  {
+    "id": "lake-middleton-campsite-ohau",
+    "name": "Lake Middleton Campsite (Lake Ōhau)",
+    "region": "Waitaki",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -44.2782,
+    "lng": 169.8509,
+    "drive_from_christchurch": {
+      "km": 313,
+      "minutes": 263,
+      "source": "OSRM (router.project-osrm.org), 2026-11-29"
+    },
+    "booking": {
+      "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-middleton-campsite/",
+      "method": "First come, first served",
+      "phone": null,
+      "email": null
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-middleton-campsite/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "1 Oct – Easter: adult (18+) $10, child (5–17) $5, infant (0–4) free",
+      "estimated_total_for_trip": 935,
+      "estimate_basis": "7×$10 + 3×$5 = $85/night × 11 nights = $935 (children assumed 5–17)",
+      "notes": "Standard DOC campsite; no bookings. DOC Campsite Pass accepted."
+    },
+    "availability": {
+      "status": "first-come",
+      "detail": "DOC page: 'Bookings not required - first come, first served'. No spaces can be reserved; arrive early, especially over New Year.",
+      "checked_at": "2026-11-29",
+      "how_checked": "Read the official DOC campsite page"
+    },
+    "site_types": [
+      "Non-powered tent/campervan"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Flush toilets (summer)",
+      "Water (boil before drinking, summer only, per reviews)",
+      "Dump station (per reviews)"
+    ],
+    "dogs_allowed": true,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Small, sheltered Lake Middleton is good for paddling and paddleboards; flat easy lakeside track. Very basic facilities (no showers)."
+    },
+    "attractions": [
+      {
+        "name": "Lake Ōhau Lodge (cafe/restaurant)",
+        "distance_km": 6.0,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Twizel town (supermarket)",
+        "distance_km": 20.0,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Clay Cliffs, Omarama",
+        "distance_km": 25.5,
+        "note": "straight-line distance"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Lake Ōhau Track (part of Te Araroa / Alps 2 Ocean)",
+        "distance_km_from_camp": null,
+        "length": "8 km, 3 hr one way",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/ruataniwha-conservation-park/things-to-do/tracks/lake-ohau-area-tracks/"
+      },
+      {
+        "name": "Alps 2 Ocean Cycle Trail (Lake Ōhau section)",
+        "distance_km_from_camp": null,
+        "length": null,
+        "difficulty": null,
+        "kid_friendly": null,
+        "url": "https://www.alps2ocean.com/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming and paddleboarding",
+        "where": "Lake Middleton (beside the camp) and Lake Ōhau (across the road)",
+        "details": "Bring your own kayak/paddleboard; no hire operator found nearby.",
+        "url": null
+      },
+      {
+        "activity": "Fishing",
+        "where": "Lake Ōhau",
+        "details": "Trout fishing; Fish & Game licence needed.",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.doc.govt.nz/thumbs/hero/contentassets/b06b9a530faf4cb0840c8b8af7e72538/lake-middleton-paddleboarder-1920.jpg",
+        "credit": "DOC",
+        "source_page": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-middleton-campsite/"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Lake_Ohau_27.jpg/1280px-Lake_Ohau_27.jpg",
+        "credit": "Wildman NZ, CC BY-SA 4.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Ohau_27.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.1/5 (Rankers, 15 reviews)",
+      "pros": [
+        "Beautiful setting among mature trees between two lakes",
+        "Quiet, away from tourist traffic",
+        "Sheltered from Lake Ōhau wind",
+        "Cheap"
+      ],
+      "cons": [
+        "Basic: no showers",
+        "Vehicles can get stuck in mud near the lake",
+        "Strong wind over Lake Ōhau"
+      ],
+      "considerations": "First come, first served: for 10 people over New Year, arrive early to get space together. No fires at any time. Boil the water. Area was burned in the October 2020 Ōhau fire and is still recovering."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/lake-middleton-campsite/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/ruataniwha-conservation-park/things-to-do/tracks/lake-ohau-area-tracks/",
+      "https://www.rankers.co.nz/experiences/3864-Lake_Middleton_Campsite_Twizel_area"
+    ],
+    "tags": [
+      "lake",
+      "budget",
+      "basic",
+      "swimming",
+      "paddleboarding",
+      "dog friendly",
+      "cycling"
+    ]
+  },
+  {
+    "id": "parsons-rock-camping-ground-aviemore",
+    "name": "Parsons Rock Camping Ground (Lake Aviemore)",
+    "region": "Waitaki",
+    "operator": "Council",
+    "type": "Council campground",
+    "lat": -44.61705,
+    "lng": 170.23485,
+    "drive_from_christchurch": {
+      "km": 295,
+      "minutes": 245,
+      "source": "OSRM (router.project-osrm.org), 2026-11-29"
+    },
+    "booking": {
+      "url": "https://www.waitaki.govt.nz/Facilities/Parks-and-Recreation/Camping/Waitaki-lakes-camping",
+      "method": "First come, first served",
+      "phone": "027 686 6901 (camp supervisor)",
+      "email": "service@waitaki.govt.nz"
+    },
+    "website": "https://www.waitaki.govt.nz/Parks/Waitaki-Lakes-Campsites/Parsons-Rock-camping-ground",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Casual daily ticket $25.50 per site (2 adults plus children up to 15 yrs); additional adults $10 per night (2026/27 charges)",
+      "estimated_total_for_trip": 951.5,
+      "estimate_basis": "3 sites × $25.50 = $76.50 (covers 6 adults + 3 children) + 1 extra adult $10 = $86.50/night × 11 nights = $951.50. Assumes the children are 15 or under; any 16–17-year-old counts as an extra adult.",
+      "notes": "Pay on arrival at the registration booth (cash envelope) or by card via the camp supervisor. Tickets non-refundable. Max site size 60 m²; no camping within 10 m of the water."
+    },
+    "availability": {
+      "status": "first-come",
+      "detail": "Council page: 'Sites are not bookable. First in, first served'. Sites may not be cordoned off or claimed for other campers before they arrive.",
+      "checked_at": "2026-11-29",
+      "how_checked": "Read the official Waitaki District Council Waitaki Lakes camping page"
+    },
+    "site_types": [
+      "Non-powered tent/caravan"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Toilets",
+      "Boat ramp",
+      "Dump station",
+      "Recycling",
+      "Shade trees"
+    ],
+    "dogs_allowed": true,
+    "kid_friendly": {
+      "rating": "ok",
+      "why": "Big grassy lakeside area for kids to run and swim, but facilities are basic (no showers listed) and boats use the lake."
+    },
+    "attractions": [
+      {
+        "name": "Otematata township (shop)",
+        "distance_km": 3.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Benmore Dam and lookout",
+        "distance_km": 6.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Aviemore Dam",
+        "distance_km": 10.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Kurow (wineries, Waitaki Valley)",
+        "distance_km": 22.5,
+        "note": "straight-line distance"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Alps 2 Ocean Cycle Trail (Otematata – Lake Aviemore section)",
+        "distance_km_from_camp": null,
+        "length": null,
+        "difficulty": null,
+        "kid_friendly": null,
+        "url": "https://www.alps2ocean.com/"
+      },
+      {
+        "name": "Walk over Benmore Dam to the lookout",
+        "distance_km_from_camp": 6.5,
+        "length": null,
+        "difficulty": null,
+        "kid_friendly": null,
+        "url": "https://www.waitaki.govt.nz/Facilities/Parks-and-Recreation/Camping/Waitaki-lakes-camping"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Boating and water skiing",
+        "where": "Lake Aviemore, boat ramp on site",
+        "details": "Boat ramp daily ticket $10 per powerboat (kayaks and rowers free).",
+        "url": "https://www.waitaki.govt.nz/Facilities/Parks-and-Recreation/Camping/Waitaki-lakes-camping"
+      },
+      {
+        "activity": "Swimming and fishing",
+        "where": "Lake Aviemore",
+        "details": "Lake swimming and trout/salmon fishing (Fish & Game licence needed).",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Lake_Aviemore_03.jpg/1280px-Lake_Aviemore_03.jpg",
+        "credit": "Krzysztof Golik, CC BY-SA 4.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Aviemore_03.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "3.6/5 (Rankers; review count not shown)",
+      "pros": [
+        "Huge lakeside camping area",
+        "Cheap",
+        "Boat ramp; good for fishing and boating",
+        "Grass and trees to camp under"
+      ],
+      "cons": [
+        "Basic facilities",
+        "Runs alongside the highway",
+        "Low-lying: parts flood (read the signs)"
+      ],
+      "considerations": "A classic Kiwi summer camp: expect it to be busy with boaties and season-ticket families at New Year. No open fires; dogs on lead. Limited cell reception at some Waitaki lake camps; bring cash for the honesty box."
+    },
+    "sources": [
+      "https://www.waitaki.govt.nz/Facilities/Parks-and-Recreation/Camping/Waitaki-lakes-camping",
+      "https://www.waitaki.govt.nz/Parks/Waitaki-Lakes-Campsites/Parsons-Rock-camping-ground",
+      "https://www.rankers.co.nz/experiences/4516-Parsons_Rock_Camping_Ground_Lake_Aviemore_Waitaki_Valley"
+    ],
+    "tags": [
+      "lake",
+      "budget",
+      "boating",
+      "fishing",
+      "dog friendly",
+      "kiwi summer camp"
+    ]
+  },
+  {
+    "id": "peel-forest-campground",
+    "name": "Peel Forest Campground",
+    "region": "South Canterbury",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -43.889442,
+    "lng": 171.266534,
+    "drive_from_christchurch": {
+      "km": 145,
+      "minutes": 125,
+      "source": "OSRM (router.project-osrm.org), 2026-11-29"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/Web/Default.aspx#!park/754/2773",
+      "method": "Online booking",
+      "phone": null,
+      "email": null
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/peel-forest-campground/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Non-powered: adult (18+) $20, child (5–17) $10, infant (0–4) free. Max 6 people per site.",
+      "estimated_total_for_trip": 1870,
+      "estimate_basis": "7×$20 + 3×$10 = $170/night × 11 nights = $1,870 (children assumed 5–17). Needs at least 2 sites (max 6 per site); 3 sites cost the same because fees are per person.",
+      "notes": "Serviced DOC campground, open 16 Oct – 30 Apr, bookings required. DOC Campsite Pass NOT valid 26 Dec – 8 Feb. $10 fee for phone/visitor-centre bookings."
+    },
+    "availability": {
+      "status": "available",
+      "detail": "Unpowered sites (45 in system): 15 sites were free for ALL 11 nights 25 Dec – 4 Jan. Free unpowered sites per night: 25 Dec 42, 26 Dec 40, 27 Dec 37, 28 Dec 33, 29 Dec 35, 30 Dec 26, 31 Dec 22, 1 Jan 23, 2 Jan 36, 3 Jan 42, 4 Jan 43. Enough for 2–3 sites for 10 people.",
+      "checked_at": "2026-11-29",
+      "how_checked": "DOC booking system (bookings.doc.govt.nz) site-level availability grid for facility 2773, 25 Dec 2026 – 4 Jan 2027 nights, read through agent-browser; grouped by site type"
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered",
+      "Cabins (4)"
+    ],
+    "max_people_per_site": 6,
+    "amenities": [
+      "Flush toilets",
+      "Hot showers (campers only)",
+      "Communal kitchen with electric hobs (bring own cookware)",
+      "Shared fridge/freezer",
+      "Washer and dryer",
+      "Wheelchair-accessible block",
+      "Camp hosts on site",
+      "Card phone; patchy mobile coverage"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Grassy sites beside native forest, camp hosts, hot showers, and many short easy walks (Big Tree, Acland Falls) right from the campground."
+    },
+    "attractions": [
+      {
+        "name": "Peel Forest General Store and cafe",
+        "distance_km": 2.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Geraldine (shops, cafes, supermarket)",
+        "distance_km": 22.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Rangitata River / Rangitata Gorge (rafting)",
+        "distance_km": null,
+        "note": "Commercial rafting runs on the upper Rangitata; operator not verified"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Big Tree Walk (giant tōtara)",
+        "distance_km_from_camp": null,
+        "length": "15 min one way",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/big-tree-walk/"
+      },
+      {
+        "name": "Acland Falls Track",
+        "distance_km_from_camp": null,
+        "length": "25–30 min one way",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/acland-falls-track/"
+      },
+      {
+        "name": "Allans Track",
+        "distance_km_from_camp": null,
+        "length": null,
+        "difficulty": null,
+        "kid_friendly": null,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/allans-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "River swimming / paddling",
+        "where": "Rangitata River and local streams",
+        "details": "Braided river nearby; check conditions, rivers can be swift.",
+        "url": null
+      },
+      {
+        "activity": "Fishing",
+        "where": "Rangitata River",
+        "details": "Salmon and trout; Fish & Game licence needed.",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.doc.govt.nz/thumbs/hero/contentassets/955215b53b7d4732953f123cae73eb3a/peel-forest-1920.jpg",
+        "credit": "DOC",
+        "source_page": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/peel-forest-campground/"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Peel_Forest.jpg/1280px-Peel_Forest.jpg",
+        "credit": "Giantflightlessbirds, CC BY-SA 3.0 (Wikimedia Commons)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Peel_Forest.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.8/5 (Rankers, 41 reviews)",
+      "pros": [
+        "Peaceful native-forest setting with birdsong",
+        "Lovely grassy sites",
+        "Free hot showers, good kitchen, Wi-Fi in kitchen",
+        "Helpful camp hosts",
+        "Great walks for all fitness levels"
+      ],
+      "cons": [
+        "Bring your own pots, pans and crockery",
+        "Patchy mobile coverage",
+        "Only one shared fridge/freezer"
+      ],
+      "considerations": "Closest option to Christchurch (about 2 hours). No dogs, no fires. Bring a chilly bin and cookware. Book online; DOC Campsite Pass not valid 26 Dec – 8 Feb."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/peel-forest-park-scenic-reserve/things-to-do/peel-forest-campground/",
+      "https://bookings.doc.govt.nz/Web/Default.aspx#!park/754/2773",
+      "https://www.rankers.co.nz/experiences/2839-Peel_Forest_Campground_Peel_Forest_Park_Scenic_Reserve"
+    ],
+    "tags": [
+      "forest",
+      "river",
+      "walks",
+      "birdlife",
+      "budget",
+      "family",
+      "close to Christchurch"
+    ]
+  },
+  {
+    "id": "glentanner-park-mt-cook",
+    "name": "Glentanner Park Centre (Mt Cook holiday park)",
+    "region": "Mackenzie",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -43.91431,
+    "lng": 170.12304,
+    "drive_from_christchurch": {
+      "km": 307,
+      "minutes": 247,
+      "source": "OSRM (router.project-osrm.org), 2026-11-29"
+    },
+    "booking": {
+      "url": "https://www.glentanner.co.nz/book-online/",
+      "method": "Online booking",
+      "phone": null,
+      "email": null
+    },
+    "website": "https://www.glentanner.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Non-powered: adult from $37, child (2–14) from $18.50, under 2 free",
+      "estimated_total_for_trip": 3459.5,
+      "estimate_basis": "7×$37 + 3×$18.50 = $314.50/night × 11 nights = $3,459.50. Uses the published 'from' rates; peak-season rates may be higher. Assumes children are 2–14; a 15–17-year-old may be charged as an adult.",
+      "notes": "Booking system by Seekom. Reception 8 am–6 pm; late check-in instructions left outside."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Not checked yet",
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered",
+      "Cabins/units",
+      "Backpackers"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Toilets",
+      "Hot showers (24/7)",
+      "Kitchen and dining area",
+      "Lounge with log fire",
+      "BBQ pavilion (gas provided)",
+      "Drinking water",
+      "Coin laundry ($2 coins)",
+      "Unlimited Wi-Fi",
+      "Cafe (closed Tue/Wed)",
+      "Takeaway liquor sales"
+    ],
+    "dogs_allowed": null,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Full holiday park facilities and private bush sites with mountain views; 18 km from the national park walks. No playground mentioned on the website."
+    },
+    "attractions": [
+      {
+        "name": "Aoraki/Mount Cook Village and Visitor Centre",
+        "distance_km": 20.5,
+        "note": "Park says it is 18 km from the national park; straight-line distance"
+      },
+      {
+        "name": "Scenic helicopter flights (The Helicopter Line desk at reception)",
+        "distance_km": 0,
+        "note": "On site"
+      },
+      {
+        "name": "Stargazing (Aoraki Mackenzie Dark Sky Reserve)",
+        "distance_km": 0,
+        "note": "On site"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Hooker Valley Track",
+        "distance_km_from_camp": 22.0,
+        "length": "10 km, 3 hr return",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/hooker-valley-track/"
+      },
+      {
+        "name": "Tasman Glacier View Track",
+        "distance_km_from_camp": null,
+        "length": "1.5 km, 30 min return",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/tasman-glacier-view-track/"
+      },
+      {
+        "name": "Kea Point Track",
+        "distance_km_from_camp": 22.0,
+        "length": "1 hr return from White Horse Hill campground",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/kea-point-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Glacier lake boat trip",
+        "where": "Tasman Lake",
+        "details": "Glacier Explorers boat trips (listed in the Glentanner website activities menu).",
+        "url": "https://www.glacierexplorers.com/"
+      },
+      {
+        "activity": "Fishing",
+        "where": "Lake Pukaki area",
+        "details": "Park lists hunting & fishing activities; Fish & Game licence needed.",
+        "url": "https://www.glentanner.co.nz/"
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.glentanner.co.nz/wp-content/uploads/Glentanner-Camping-area-002.jpg",
+        "credit": "Glentanner Park Centre",
+        "source_page": "https://www.glentanner.co.nz/non-powered-sites/"
+      },
+      {
+        "url": "https://www.glentanner.co.nz/wp-content/uploads/Glentanner-Camping-area-004-1275x600_c.jpg",
+        "credit": "Glentanner Park Centre",
+        "source_page": "https://www.glentanner.co.nz/"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.3/5 (Rankers, 133 reviews)",
+      "pros": [
+        "Amazing views of Aoraki/Mount Cook",
+        "Modern, clean amenities",
+        "Good base for an early start on the Hooker Valley Track",
+        "Friendly staff; private sites among native bush"
+      ],
+      "cons": [
+        "No dump station or grocery store; nearest supermarket in Twizel or Tekapo",
+        "Small things like shower hooks missing"
+      ],
+      "considerations": "Best backup if White Horse Hill is full (it is, for these dates). Stock up on food in Twizel or Tekapo. Bring cash ($2 coins) for laundry. Pets only by arrangement and never in the national park."
+    },
+    "sources": [
+      "https://www.glentanner.co.nz/",
+      "https://www.glentanner.co.nz/non-powered-sites/",
+      "https://www.glentanner.co.nz/holiday-park-facilities/",
+      "https://www.glentanner.co.nz/terms-conditions/",
+      "https://www.rankers.co.nz/experiences/2658-Glentanner_Park"
+    ],
+    "tags": [
+      "mountain",
+      "alpine",
+      "views",
+      "comfortable",
+      "stargazing",
+      "Mt Cook"
+    ]
+  },
+  {
+    "id": "fairlie-holiday-park",
+    "name": "Fairlie Holiday Park",
+    "region": "Mackenzie",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -44.09766,
+    "lng": 170.8331,
+    "drive_from_christchurch": {
+      "km": 183,
+      "minutes": 149,
+      "source": "OSRM (router.project-osrm.org), 2026-11-29"
+    },
+    "booking": {
+      "url": "https://book-directonline.com/properties/fairlieholidayparkdirect",
+      "method": "Online booking",
+      "phone": "03 685 8375",
+      "email": "info@fairlieholidaypark.co.nz"
+    },
+    "website": "https://fairlieholidaypark.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": null,
+      "estimated_total_for_trip": null,
+      "estimate_basis": "Rates are not published on the website; they show only in the booking engine. Not quoted yet.",
+      "notes": "48-hour cancellation policy. Reception 3–8 pm; checkout 10 am. Card surcharges apply."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Not checked yet",
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": [
+      "Unpowered/tent (20 sites)",
+      "Powered (47 sites)",
+      "Basic cabins",
+      "Motel units"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Toilets",
+      "Showers",
+      "Modern kitchen",
+      "Laundry ($2 coins)",
+      "TV lounge",
+      "2 covered gas BBQs",
+      "Picnic tables",
+      "Wi-Fi in all areas",
+      "Dump station",
+      "Herb garden"
+    ],
+    "dogs_allowed": null,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Sheltered sites among mature trees, 2-minute walk to town and the Fairlie Bakehouse; Lake Opuha for boating 10 min away."
+    },
+    "attractions": [
+      {
+        "name": "Fairlie town centre and Fairlie Bakehouse",
+        "distance_km": 0.5,
+        "note": "straight-line distance"
+      },
+      {
+        "name": "Lake Opuha (boating)",
+        "distance_km": 12.5,
+        "note": "Park says 10 minutes' drive; straight-line distance"
+      },
+      {
+        "name": "Lake Tekapo",
+        "distance_km": 31.5,
+        "note": "Park says 30 minutes' drive; straight-line distance"
+      }
+    ],
+    "hikes": [],
+    "water_activities": [
+      {
+        "activity": "Boating, swimming and fishing",
+        "where": "Lake Opuha",
+        "details": "Bring your own boat/kayak; no hire operator verified.",
+        "url": null
+      },
+      {
+        "activity": "Fishing",
+        "where": "Local rivers",
+        "details": "Park lists fishing nearby; Fish & Game licence needed.",
+        "url": "https://fairlieholidaypark.co.nz/"
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://fairlieholidaypark.co.nz/wp-content/uploads/2016/06/camp-site-1024x1024.jpg",
+        "credit": "Fairlie Holiday Park",
+        "source_page": "https://fairlieholidaypark.co.nz/"
+      },
+      {
+        "url": "https://fairlieholidaypark.co.nz/wp-content/uploads/2016/06/campsite-1024x1024.jpg",
+        "credit": "Fairlie Holiday Park",
+        "source_page": "https://fairlieholidaypark.co.nz/"
+      }
+    ],
+    "review_summary": {
+      "rating": "3.9/5 (Rankers, 36 reviews)",
+      "pros": [
+        "Leafy, sheltered setting",
+        "Walk to town, supermarket and bakery",
+        "Small park, private feel",
+        "Good stop on the way to Tekapo"
+      ],
+      "cons": [
+        "Some road noise",
+        "Some reviewers say facilities are ageing or not clean"
+      ],
+      "considerations": "Cheaper, quieter 'gateway' base about 30 min from Tekapo; good if Tekapo parks are full. Hikes in this file are thin: none verified near Fairlie. Pets by arrangement only."
+    },
+    "sources": [
+      "https://fairlieholidaypark.co.nz/",
+      "https://fairlieholidaypark.co.nz/accommodation/",
+      "https://fairlieholidaypark.co.nz/facilities-and-general-info/",
+      "https://www.rankers.co.nz/experiences/9086-Fairlie_Holiday_Park",
+      "http://web.archive.org/web/20260829061348/https://www.mackenzie.govt.nz/services/parks-venues-and-recreation/camping"
+    ],
+    "tags": [
+      "town",
+      "trees",
+      "budget",
+      "gateway",
+      "close to Christchurch"
+    ]
+  }
+]
