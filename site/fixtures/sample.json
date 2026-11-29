@@ -1,0 +1,624 @@
+[
+  {
+    "id": "sample-lakeside-tekapo-holiday-park",
+    "name": "Lakeside Tekapo Holiday Park (sample)",
+    "region": "Mackenzie",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -44.0047,
+    "lng": 170.4776,
+    "drive_from_christchurch": {
+      "km": 227,
+      "minutes": 180,
+      "source": "OSRM"
+    },
+    "booking": {
+      "url": "https://example.com/book/tekapo",
+      "method": "Online booking",
+      "phone": "+64 3 000 0001",
+      "email": "stay@example.com"
+    },
+    "website": "https://example.com/tekapo",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult $28, child (5–17) $14, under 5 free",
+      "estimated_total_for_trip": 2618,
+      "estimate_basis": "7×$28 + 3×$14 = $238/night × 11 nights",
+      "notes": "Peak-season rate 20 Dec–10 Jan"
+    },
+    "availability": {
+      "status": "partial",
+      "detail": "Non-powered sites free 25–30 Dec only; 31 Dec–5 Jan full",
+      "checked_at": "2026-11-29",
+      "how_checked": "Searched booking page for 25 Dec 2026 → 5 Jan 2027, 7 adults 3 children, tent"
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered",
+      "Cabins"
+    ],
+    "max_people_per_site": 6,
+    "amenities": [
+      "Flush toilets",
+      "Hot showers",
+      "Kitchen",
+      "BBQ",
+      "Drinking water",
+      "Laundry",
+      "Wi-Fi",
+      "Playground",
+      "Power"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Playground, safe lake edge, flat grassy sites"
+    },
+    "attractions": [
+      {
+        "name": "Church of the Good Shepherd",
+        "distance_km": 1.5,
+        "note": "Iconic lakeside chapel"
+      },
+      {
+        "name": "Tekapo Springs",
+        "distance_km": 2,
+        "note": "Hot pools and summer tubing"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Mt John Summit Track",
+        "distance_km_from_camp": 2,
+        "length": "2–3 hr return, 5 km",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://example.com/hike/mt-john"
+      },
+      {
+        "name": "Lake Alexandrina Walk",
+        "distance_km_from_camp": 9,
+        "length": "1 hr return",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": null
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Kayak/canoe hire",
+        "where": "Lake Tekapo foreshore",
+        "details": "Hire from a lakefront operator",
+        "url": null
+      },
+      {
+        "activity": "Swimming",
+        "where": "Lake Tekapo",
+        "details": "Cold glacial water",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Tekapo_01.jpg?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Tekapo_01.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Evening_at_Lake_Tekapo._NZ.jpg?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Evening_at_Lake_Tekapo._NZ.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.5/5 (Google, 1,200 reviews)",
+      "pros": [
+        "Lake views",
+        "Clean facilities"
+      ],
+      "cons": [
+        "Very windy",
+        "Busy over New Year"
+      ],
+      "considerations": "Book early; bring wind-proof tent pegs"
+    },
+    "sources": [
+      "https://example.com/tekapo",
+      "https://example.com/reviews/tekapo"
+    ],
+    "tags": [
+      "lake",
+      "swimming",
+      "stargazing"
+    ]
+  },
+  {
+    "id": "sample-akaroa-bay-camp",
+    "name": "Akaroa Bay Camp (sample)",
+    "region": "Banks Peninsula",
+    "operator": "Council",
+    "type": "Council campground",
+    "lat": -43.803,
+    "lng": 172.967,
+    "drive_from_christchurch": {
+      "km": 82,
+      "minutes": 85,
+      "source": "OSRM"
+    },
+    "booking": {
+      "url": "https://example.com/book/akaroa",
+      "method": "Online booking",
+      "phone": null,
+      "email": null
+    },
+    "website": "https://example.com/akaroa",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult $22, child $11",
+      "estimated_total_for_trip": 2057,
+      "estimate_basis": "7×$22 + 3×$11 = $187/night × 11 nights",
+      "notes": null
+    },
+    "availability": {
+      "status": "available",
+      "detail": "3 tent sites free for all 11 nights",
+      "checked_at": "2026-11-29",
+      "how_checked": "Online booking search, 3 sites"
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Powered"
+    ],
+    "max_people_per_site": 5,
+    "amenities": [
+      "Flush toilets",
+      "Hot showers",
+      "Kitchen",
+      "Drinking water",
+      "Laundry",
+      "Playground"
+    ],
+    "dogs_allowed": true,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Short walk to beach and harbour"
+    },
+    "attractions": [
+      {
+        "name": "Akaroa township",
+        "distance_km": 1,
+        "note": "French-themed village, cafes"
+      },
+      {
+        "name": "Hector's dolphin cruises",
+        "distance_km": 1.2,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Round the Mountain Track (section)",
+        "distance_km_from_camp": 3,
+        "length": "3 hr, 8 km",
+        "difficulty": "Moderate",
+        "kid_friendly": false,
+        "url": "https://example.com/hike/akaroa"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Sea kayak hire",
+        "where": "Akaroa main wharf",
+        "details": "Guided and self-guided options",
+        "url": "https://example.com/kayak"
+      },
+      {
+        "activity": "Boat cruise",
+        "where": "Akaroa Harbour",
+        "details": "Dolphin-watch cruises",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MS_Oosterdam,_Akaroa_Harbour,_2013_(03).jpg?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:MS_Oosterdam,_Akaroa_Harbour,_2013_(03).jpg"
+      },
+      {
+        "url": "https://example.invalid/broken-photo.jpg",
+        "credit": "Broken URL test",
+        "source_page": null
+      }
+    ],
+    "review_summary": {
+      "rating": "4.3/5 (Google, 640 reviews)",
+      "pros": [
+        "Walk to town",
+        "Harbour views"
+      ],
+      "cons": [
+        "Steep sites",
+        "Small kitchen"
+      ],
+      "considerations": "Upper terraces are steep — ask for flat sites"
+    },
+    "sources": [
+      "https://example.com/akaroa"
+    ],
+    "tags": [
+      "harbour",
+      "beach",
+      "dolphins"
+    ]
+  },
+  {
+    "id": "sample-hanmer-forest-camp",
+    "name": "Hanmer Forest Camp (sample)",
+    "region": "Hanmer Springs",
+    "operator": "Other",
+    "type": "Other",
+    "lat": -42.517,
+    "lng": 172.833,
+    "drive_from_christchurch": {
+      "km": 135,
+      "minutes": 110,
+      "source": "OSRM"
+    },
+    "booking": {
+      "url": "https://example.com/book/hanmer",
+      "method": "Phone/email only",
+      "phone": "+64 3 000 0003",
+      "email": "camp@example.com"
+    },
+    "website": null,
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "$18 per person",
+      "estimated_total_for_trip": 1980,
+      "estimate_basis": "10×$18 = $180/night × 11 nights",
+      "notes": "Group rates on request"
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Bookings by email; no reply yet",
+      "checked_at": "2026-11-28",
+      "how_checked": "Emailed the camp office"
+    },
+    "site_types": [
+      "Non-powered tent",
+      "Bunkhouse"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Flush toilets",
+      "Hot showers",
+      "Kitchen",
+      "Drinking water"
+    ],
+    "dogs_allowed": null,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Forest trails, bike tracks, close to hot pools"
+    },
+    "attractions": [
+      {
+        "name": "Hanmer Springs Thermal Pools",
+        "distance_km": 2,
+        "note": "Hot pools and waterslides"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Conical Hill Walk",
+        "distance_km_from_camp": 2.5,
+        "length": "1 hr return",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://example.com/hike/conical"
+      },
+      {
+        "name": "Mt Isobel Track",
+        "distance_km_from_camp": 4,
+        "length": "5–6 hr return",
+        "difficulty": "Hard",
+        "kid_friendly": false,
+        "url": null
+      }
+    ],
+    "water_activities": [],
+    "photos": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanmer_springs_park.jpg?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hanmer_springs_park.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanmer_Springs_012.JPG?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hanmer_Springs_012.JPG"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Quiet forest setting"
+      ],
+      "cons": [
+        "Basic facilities"
+      ],
+      "considerations": null
+    },
+    "sources": [
+      "https://example.com/hanmer"
+    ],
+    "tags": [
+      "forest",
+      "hot pools",
+      "biking"
+    ]
+  },
+  {
+    "id": "sample-kaikoura-coast-doc",
+    "name": "Kaikōura Coast DOC Campsite (sample)",
+    "region": "Kaikoura",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -42.3,
+    "lng": 173.65,
+    "drive_from_christchurch": {
+      "km": 195,
+      "minutes": 160,
+      "source": "OSRM"
+    },
+    "booking": {
+      "url": "https://example.com/book/kaikoura",
+      "method": "First come, first served",
+      "phone": null,
+      "email": null
+    },
+    "website": "https://example.com/kaikoura",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult $10, child $5",
+      "estimated_total_for_trip": 935,
+      "estimate_basis": "7×$10 + 3×$5 = $85/night × 11 nights",
+      "notes": "Pay at the self-registration stand"
+    },
+    "availability": {
+      "status": "first-come",
+      "detail": "No bookings; arrive early to get space for 3 tents",
+      "checked_at": "2026-11-29",
+      "how_checked": "DOC campsite page"
+    },
+    "site_types": [
+      "Non-powered tent"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Vault toilets",
+      "Drinking water"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "ok",
+      "why": "Rocky beach; no playground"
+    },
+    "attractions": [
+      {
+        "name": "Ohau Point seal colony",
+        "distance_km": 12,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Kaikōura Peninsula Walkway",
+        "distance_km_from_camp": 20,
+        "length": "3–4 hr, 11.7 km",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://example.com/hike/peninsula"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Fishing",
+        "where": "Beach in front of camp",
+        "details": "Surfcasting",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaikoura_Peninsula.jpg?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Kaikoura_Peninsula.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.1/5 (Rankers, 85 reviews)",
+      "pros": [
+        "Beachfront",
+        "Cheap"
+      ],
+      "cons": [
+        "Road noise",
+        "No showers"
+      ],
+      "considerations": "Bring water containers"
+    },
+    "sources": [
+      "https://example.com/kaikoura"
+    ],
+    "tags": [
+      "coast",
+      "seals",
+      "fishing"
+    ]
+  },
+  {
+    "id": "sample-pukaki-glacier-doc",
+    "name": "Pukaki Glacier View DOC Camp (sample)",
+    "region": "Mackenzie",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -43.72,
+    "lng": 170.09,
+    "drive_from_christchurch": {
+      "km": 330,
+      "minutes": 250,
+      "source": "OSRM"
+    },
+    "booking": {
+      "url": "https://example.com/book/pukaki",
+      "method": "Online booking",
+      "phone": null,
+      "email": null
+    },
+    "website": "https://example.com/pukaki",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult $15, child $7.50",
+      "estimated_total_for_trip": 1402.5,
+      "estimate_basis": "7×$15 + 3×$7.50 = $127.50/night × 11 nights",
+      "notes": null
+    },
+    "availability": {
+      "status": "full",
+      "detail": "All sites booked 27 Dec–4 Jan",
+      "checked_at": "2026-11-29",
+      "how_checked": "DOC online booking search"
+    },
+    "site_types": [
+      "Non-powered tent"
+    ],
+    "max_people_per_site": 6,
+    "amenities": [
+      "Flush toilets",
+      "Drinking water",
+      "Shelter"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Easy short walks to glacier views"
+    },
+    "attractions": [
+      {
+        "name": "Aoraki/Mt Cook Village",
+        "distance_km": 2,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Hooker Valley Track",
+        "distance_km_from_camp": 0,
+        "length": "3 hr return, 10 km",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://example.com/hike/hooker"
+      },
+      {
+        "name": "Sealy Tarns Track",
+        "distance_km_from_camp": 0,
+        "length": "3–4 hr return",
+        "difficulty": "Hard",
+        "kid_friendly": false,
+        "url": "https://example.com/hike/sealy"
+      }
+    ],
+    "water_activities": [],
+    "photos": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Pukaki_21.jpg?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Pukaki_21.jpg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Pukaki_24.jpg?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Pukaki_24.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": "4.7/5 (Google, 2,300 reviews)",
+      "pros": [
+        "Mountain views",
+        "Great walks"
+      ],
+      "cons": [
+        "Very exposed to wind",
+        "Fills fast"
+      ],
+      "considerations": "Strong tents only"
+    },
+    "sources": [
+      "https://example.com/pukaki"
+    ],
+    "tags": [
+      "mountains",
+      "glacier",
+      "hiking"
+    ]
+  },
+  {
+    "id": "sample-okarito-lagoon-camp",
+    "name": "Okarito Lagoon Camp (sample)",
+    "region": "West Coast",
+    "operator": "Council",
+    "type": "Council campground",
+    "lat": -43.223,
+    "lng": 170.162,
+    "drive_from_christchurch": null,
+    "booking": {
+      "url": null,
+      "method": "No booking needed",
+      "phone": null,
+      "email": null
+    },
+    "website": null,
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": null,
+      "estimated_total_for_trip": null,
+      "estimate_basis": null,
+      "notes": null
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": null,
+      "checked_at": null,
+      "how_checked": null
+    },
+    "site_types": null,
+    "max_people_per_site": null,
+    "amenities": null,
+    "dogs_allowed": null,
+    "kid_friendly": null,
+    "attractions": null,
+    "hikes": null,
+    "water_activities": [
+      {
+        "activity": "Kayak hire",
+        "where": "Okarito Lagoon",
+        "details": null,
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Okarito_Lagoon_06.jpg?width=1200",
+        "credit": "Wikimedia Commons",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Okarito_Lagoon_06.jpg"
+      }
+    ],
+    "review_summary": null,
+    "sources": null,
+    "tags": [
+      "lagoon",
+      "kayak"
+    ]
+  }
+]
