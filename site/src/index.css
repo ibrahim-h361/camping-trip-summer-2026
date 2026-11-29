@@ -54,6 +54,8 @@
   --color-shade: var(--shade);
   /* the photo viewer's backdrop, dark in both themes */
   --color-stage: var(--stage);
+  /* light wash over the photo of a fully booked campsite */
+  --color-veil: var(--veil);
 
   --radius-sm: calc(var(--radius) * 0.5);
   --radius-md: calc(var(--radius) * 0.75);
@@ -119,6 +121,7 @@
   --on-photo: var(--grey-0);
   --shade: oklch(0.13 0.005 255 / 0.55); /* dark wash behind text/icons on photos, both themes */
   --stage: var(--grey-1000);
+  --veil: oklch(1 0 0 / 0.45); /* dims a fully booked campsite's photo */
 
   --radius: 0.75rem; /* 12px: buttons, inputs, date boxes. xl = 16px photos/cards */
 
@@ -160,6 +163,7 @@
   --inverse-foreground: var(--grey-1000);
   --scrim: oklch(0.17 0.006 255 / 0.88);
   --on-photo: var(--grey-0);
+  --veil: oklch(0.13 0.005 255 / 0.5);
   --black-a: oklch(0 0 0 / 0.4);
   --elev-float: 0 1px 2px oklch(0 0 0 / 0.5), 0 4px 12px oklch(0 0 0 / 0.5);
   --elev-pill: 0 0 0 1px oklch(1 0 0 / 0.1);
