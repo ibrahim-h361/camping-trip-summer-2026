@@ -349,7 +349,7 @@ export function Explorer({
           <Link href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" size={{ initial: '2', md: '1' }}>
             OpenStreetMap
           </Link>{' '}
-          contributors. Costs are estimates for 7 adults + 3 children, 11 nights, tent sites.
+          contributors. Costs are estimates for 8 adults + 3 children, 2 nights, tent sites.
         </Text>
       </footer>
 
