@@ -97,6 +97,13 @@
   color: var(--primary-foreground);
   transform: translate(-50%, -50%) scale(1.1);
 }
+/* fully booked: grey, "Booked", no shadow lift */
+.price-pin[data-booked]:not([data-hover]):not([data-selected]) {
+  background: var(--muted);
+  color: var(--muted-foreground);
+  font-weight: 700;
+  box-shadow: 0 0 0 1px var(--input);
+}
 /* a pin that would overlap a more important one: a small dot, still tappable */
 .price-pin[data-mini]:not([data-hover]) {
   width: 14px;
@@ -106,6 +113,10 @@
   gap: 0;
   box-shadow: var(--elev-float), 0 0 0 2px var(--background);
   background: var(--foreground);
+}
+.price-pin[data-booked][data-mini]:not([data-hover]):not([data-selected]) {
+  background: var(--muted-foreground);
+  box-shadow: 0 0 0 2px var(--background);
 }
 .price-pin[data-mini]:not([data-hover]) svg {
   display: none;

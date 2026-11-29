@@ -20,6 +20,15 @@ interface Props {
 const WIKI_THUMB = /^(https:\/\/(?:upload|thumb)\.wikimedia\.org\/.+\/thumb\/.+\/)(\d+)px-([^/]+)$/
 const WIKI_WIDTHS = [500, 960, 1280]
 
+/**
+ * Photo URLs may be absolute ("https://…", "/…", "data:…") or relative to the site root
+ * ("photos/<id>/1.webp"). Relative ones are resolved against Vite's BASE_URL.
+ */
+export function resolveSrc(src: string): string {
+  if (/^([a-z][a-z0-9+.-]*:|\/)/i.test(src)) return src
+  return import.meta.env.BASE_URL + src.replace(/^\.\//, '')
+}
+
 /** srcset for a Wikimedia thumbnail URL, or undefined for any other URL. */
 export function wikimediaSrcSet(src: string): string | undefined {
   const m = WIKI_THUMB.exec(src)
@@ -56,11 +65,12 @@ export function SafeImage({
       </div>
     )
   }
+  const url = resolveSrc(src)
   return (
     <img
       className={cn('bg-muted object-cover', className)}
-      src={src}
-      srcSet={sizes ? wikimediaSrcSet(src) : undefined}
+      src={url}
+      srcSet={sizes ? wikimediaSrcSet(url) : undefined}
       sizes={sizes}
       alt={alt}
       loading={loading}

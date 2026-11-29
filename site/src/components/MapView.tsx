@@ -5,7 +5,7 @@ import 'leaflet/dist/leaflet.css'
 import './map.css'
 import { X } from 'lucide-react'
 import type { Campsite } from '../types'
-import { formatCost, tripCost } from '../lib/format'
+import { formatCost, isFull, tripCost } from '../lib/format'
 import { CampCard } from './CampCard'
 
 export const CHRISTCHURCH: [number, number] = [-43.5321, 172.6362]
@@ -20,9 +20,13 @@ export const startIcon = L.divIcon({ className: 'price-pin-wrap', html: '<span c
 const TENT_SVG =
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 21 14 3"/><path d="M20.5 21 10 3"/><path d="M15.5 21 12 15l-3.5 6"/><path d="M2 21h20"/></svg>'
 
+// Fully booked pins are grey, say "Booked" and sit beneath the others.
+const BOOKED_Z = -1000
+
 function pinIcon(c: Campsite, selected: boolean, hover: boolean) {
-  const price = formatCost(tripCost(c), c.cost?.currency)
-  const attrs = `${selected ? ' data-selected' : ''}${hover && !selected ? ' data-hover' : ''}`
+  const full = isFull(c)
+  const price = full ? 'Booked' : formatCost(tripCost(c), c.cost?.currency)
+  const attrs = `${selected ? ' data-selected' : ''}${hover && !selected ? ' data-hover' : ''}${full ? ' data-booked' : ''}`
   return L.divIcon({
     className: 'price-pin-wrap',
     html: `<span class="price-pin"${attrs}>${price ?? TENT_SVG}</span>`,
@@ -93,14 +97,20 @@ function Declutter({ campsites, selectedId, hoveredId, markers }: { campsites: L
   const map = useMap()
   useEffect(() => {
     const run = () => {
-      const order = [...campsites].sort((a, b) => Number(b.id === selectedId) - Number(a.id === selectedId) || Number(b.id === hoveredId) - Number(a.id === hoveredId))
+      // Fully booked pins are placed last, so they shrink to dots before an open campsite does.
+      const order = [...campsites].sort(
+        (a, b) =>
+          Number(b.id === selectedId) - Number(a.id === selectedId) ||
+          Number(b.id === hoveredId) - Number(a.id === hoveredId) ||
+          Number(isFull(a)) - Number(isFull(b)),
+      )
       const placed: { x: number; y: number; w: number; h: number }[] = []
       for (const c of order) {
         const marker = markers.current?.get(c.id)
         const pin = marker?.getElement()?.querySelector<HTMLElement>('.price-pin')
         if (!marker || !pin) continue
         pin.removeAttribute('data-mini')
-        const base = c.id === selectedId ? 2000 : c.id === hoveredId ? 1000 : 0
+        const base = c.id === selectedId ? 2000 : c.id === hoveredId ? 1000 : isFull(c) ? BOOKED_Z : 0
         marker.setZIndexOffset(base)
         const p = map.latLngToContainerPoint([c.lat, c.lng])
         const w = pin.offsetWidth + 4
@@ -149,7 +159,7 @@ export function MapView({ campsites, selectedId, hoveredId, arrive, dark, onSele
               key={c.id}
               position={[c.lat, c.lng]}
               icon={pinIcon(c, sel, hov)}
-              zIndexOffset={sel ? 2000 : hov ? 1000 : 0}
+              zIndexOffset={sel ? 2000 : hov ? 1000 : isFull(c) ? BOOKED_Z : 0}
               title={c.name}
               alt={c.name}
               ref={(m) => {

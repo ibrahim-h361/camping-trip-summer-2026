@@ -3,7 +3,7 @@ import { Route, Router, Switch, useLocation, type BaseLocationHook } from 'woute
 import { useHashLocation } from 'wouter/use-hash-location'
 import { campsites } from './data'
 import type { Campsite } from './types'
-import { matches, sortCampsites, tripCost } from './lib/format'
+import { fullLast, matches, sortCampsites, tripCost } from './lib/format'
 import { categoryOf } from './lib/categories'
 import { useSaved } from './lib/saved'
 import { type ExplorerState, DEFAULT_STATE, hashFromState, stateFromHash } from './lib/urlState'
@@ -64,7 +64,9 @@ function Pages() {
       state.sort,
     )
     // "Cheapest" reads best cheapest-first, whatever the sort says.
-    return state.cat === 'cheapest' ? [...list].sort((a, b) => (tripCost(a) ?? 0) - (tripCost(b) ?? 0)) : list
+    const ordered = state.cat === 'cheapest' ? [...list].sort((a, b) => (tripCost(a) ?? 0) - (tripCost(b) ?? 0)) : list
+    // Fully booked campsites go to the end; the chosen order stays inside each group.
+    return fullLast(ordered)
   }, [state.filters, state.sort, state.cat, saved])
 
   useEffect(() => {
