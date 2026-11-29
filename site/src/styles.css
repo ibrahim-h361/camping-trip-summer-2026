@@ -9,6 +9,9 @@
   --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
   --toolbar-h: 64px; /* overwritten at runtime with the real toolbar height */
   --sidebar-w: 300px; /* structural layout width */
+  --detail-max-w: 1600px; /* detail page reading width */
+  --aside-min-w: 340px; /* detail page side column */
+  --minimap-h: 280px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -426,7 +429,8 @@ div.img-placeholder {
 .gallery {
   display: grid;
   gap: var(--space-2);
-  grid-template-columns: repeat(var(--thumbs), minmax(0, 1fr));
+  /* at least 3 columns so a single extra photo stays a thumbnail */
+  grid-template-columns: repeat(var(--thumb-cols, var(--thumbs)), minmax(0, 1fr));
 }
 .gallery__item {
   all: unset;
@@ -501,7 +505,8 @@ div.img-placeholder {
 /* ---------- lightbox ---------- */
 .lightbox.rt-DialogContent {
   width: fit-content;
-  max-width: 96vw;
+  /* Radix pads the dialog scroll area by --space-4 on each side; stay inside it (no sideways scroll) */
+  max-width: calc(100vw - var(--space-4) * 2);
   padding: var(--space-2);
   background: var(--color-panel-solid);
 }
@@ -514,7 +519,7 @@ div.img-placeholder {
 }
 .lightbox__img {
   display: block;
-  max-width: calc(96vw - var(--space-4));
+  max-width: calc(100vw - var(--space-4) * 2 - var(--space-2) * 2);
   max-height: calc(100dvh - var(--space-9) - var(--space-6));
   width: auto;
   height: auto;
@@ -542,8 +547,83 @@ div.img-placeholder {
   right: var(--space-3);
 }
 
+/* ---------- campsite detail page ---------- */
+.detail-page {
+  width: 100%;
+  max-width: var(--detail-max-w);
+  margin: 0 auto;
+  padding: var(--space-4);
+  box-sizing: border-box;
+  flex: 1;
+}
+@media (min-width: 1024px) {
+  .detail-page {
+    padding: var(--space-5);
+  }
+}
+@media (min-width: 768px) {
+  /* fixed height instead of aspect-ratio + max-height, which would shrink the width */
+  .detail-page .gallery {
+    aspect-ratio: auto;
+    height: min(62vh, 41vw, calc(var(--detail-max-w) / 2.4));
+  }
+}
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+  align-items: start;
+}
+.detail-main,
+.detail-aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+@media (min-width: 1024px) {
+  .detail-layout {
+    grid-template-columns: minmax(0, 2fr) minmax(var(--aside-min-w), 1fr);
+    gap: var(--space-5);
+  }
+  .detail-aside {
+    position: sticky;
+    top: calc(var(--toolbar-h) + var(--space-4));
+    order: 2;
+  }
+}
+/* On narrow screens the map + key facts come straight after the title. */
+@media (max-width: 1023px) {
+  .detail-aside {
+    order: -1;
+  }
+}
+.minimap {
+  height: var(--minimap-h);
+}
+.minimap--empty {
+  border-radius: var(--radius-4);
+  background: var(--gray-a3);
+}
+.leaflet-interactive.route-line {
+  stroke: var(--accent-9);
+  stroke-width: 3;
+  stroke-dasharray: 6 8;
+  fill: none;
+}
+.text-end {
+  text-align: end;
+}
+
 /* ---------- footer ---------- */
 .site-footer {
   padding: var(--space-5);
   border-top: 1px solid var(--gray-a5);
+}
+
+/* detail page top bar lines up with the centred page content */
+.topbar-inner {
+  max-width: var(--detail-max-w);
+  margin: 0 auto;
 }
