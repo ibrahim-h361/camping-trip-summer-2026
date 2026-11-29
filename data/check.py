@@ -5,6 +5,8 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent / "campsites"
+PUBLIC = pathlib.Path(__file__).resolve().parent.parent / "site" / "public"
+MIN_PHOTOS = 4
 FILES = ["canterbury.json", "mackenzie-waitaki.json", "further-afield.json"]
 ARRIVALS = ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29",
             "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03"]
@@ -90,6 +92,25 @@ for r in records:
                 err(rid, f"bad window status {w.get('status')!r}")
         if a.get("status") not in ("first-come",) and a.get("status") != expected_status(ws):
             err(rid, f"availability.status {a.get('status')!r} does not match windows ({expected_status(ws)!r})")
+
+    gm = r.get("google_maps_url")
+    if not isinstance(gm, str) or not gm.startswith("https://www.google.com/maps/"):
+        err(rid, f"google_maps_url missing or not a Google Maps link: {gm!r}")
+
+    photos = r.get("photos")
+    if not isinstance(photos, list) or len(photos) < MIN_PHOTOS:
+        err(rid, f"needs at least {MIN_PHOTOS} photos, found {len(photos) if isinstance(photos, list) else 0}")
+    else:
+        for p in photos:
+            url = p.get("url") or ""
+            if not p.get("credit") or not p.get("source_page"):
+                err(rid, f"photo {url!r} is missing credit or source_page")
+            if re.match(r"https?://", url):
+                continue
+            if url.startswith("/") or ".." in url:
+                err(rid, f"local photo url must be relative with no '..': {url!r}")
+            elif not (PUBLIC / url).is_file():
+                err(rid, f"local photo file does not exist: site/public/{url}")
 
     rs = r.get("review_summary", {})
     v = rs.get("rating_out_of_5", "missing")

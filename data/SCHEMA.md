@@ -54,7 +54,12 @@ Run `python3 -I data/check.py` after any data change.
   "attractions": [ { "name": "Church of the Good Shepherd", "distance_km": 1.5, "note": "" } ],
   "hikes": [ { "name": "Mt John Summit Track", "distance_km_from_camp": 2, "length": "2–3 hr return, 5 km", "difficulty": "Easy", "kid_friendly": true, "url": "https://..." } ],
   "water_activities": [ { "activity": "Kayak/canoe hire", "where": "Lake Tekapo foreshore", "details": "Hire on site / nearby operator name", "url": null } ],  // boats, kayaks, canoes, swimming, fishing
-  "photos": [ { "url": "https://... direct image URL ...", "credit": "Source / photographer", "source_page": "https://..." } ],  // 1–4 direct image URLs that load (prefer official site or Wikimedia Commons)
+  "google_maps_url": "https://www.google.com/maps/place/...",  // the Google Maps place link for this campground
+  "photos": [ { "url": "photos/lake-tekapo-motels-holiday-park/1.webp", "credit": "Jane D via Google Maps", "source_page": "https://www.google.com/maps/place/..." } ],
+                                                  // at least 4 (aim for 5–8) photos of the actual campsite; the first is the card hero (best wide, bright shot).
+                                                  // Store files in the repo at site/public/photos/<id>/<n>.webp (max 1600 px wide, WebP quality ~80, < ~300 KB)
+                                                  // and give url relative with no leading slash so it works under the GitHub Pages base path.
+                                                  // credit: "<contributor> via Google Maps" | "<operator name>" | "<author> / Wikimedia Commons (licence)"
   "review_summary": {
     "rating": "4.5/5 (Google, 1,200 reviews)",   // original text as published
     "rating_out_of_5": 4.5,                       // number or null; normalised to /5, 1 decimal (e.g. "92/100" → 4.6)
