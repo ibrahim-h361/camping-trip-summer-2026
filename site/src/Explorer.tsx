@@ -4,7 +4,7 @@ import { campsites, usingSample } from './data'
 import type { Campsite } from './types'
 import { cn } from '@/lib/utils'
 import { NativeSelect, NativeSelectOption } from '@/components/ui/native-select'
-import { EMPTY_FILTERS, type Filters, SORTS, type SortKey, activeFilterCount, formatDate, stayLabel } from './lib/format'
+import { EMPTY_FILTERS, type Filters, SORTS, type SortKey, activeFilterCount, formatDate, isFull, stayLabel } from './lib/format'
 import { type ExplorerState, hashFromState } from './lib/urlState'
 import { categoryOf } from './lib/categories'
 import { useSaved } from './lib/saved'
@@ -147,13 +147,15 @@ export function Explorer({ state, setState, results, selectedId, setSelectedId, 
   )
 
   const catLabel = cat !== 'all' ? categoryOf(cat).label : null
-  const summary = [
-    `${results.length} campsite${results.length === 1 ? '' : 's'}`,
-    filters.arrive ? `for ${stayLabel(filters.arrive)}` : null,
-    catLabel ? `in ${catLabel}` : null,
-  ]
-    .filter(Boolean)
-    .join(' ')
+  const nFull = results.filter(isFull).length
+  const summary =
+    [
+      `${results.length} campsite${results.length === 1 ? '' : 's'}`,
+      filters.arrive ? `for ${stayLabel(filters.arrive)}` : null,
+      catLabel ? `in ${catLabel}` : null,
+    ]
+      .filter(Boolean)
+      .join(' ') + (nFull ? ` · ${nFull} fully booked` : '')
 
   const list =
     results.length === 0 ? (

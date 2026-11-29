@@ -37,6 +37,7 @@ import { cn } from '@/lib/utils'
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
 import {
   availabilityLine,
+  bookingNotice,
   driveSentence,
   formatCost,
   formatDate,
@@ -45,6 +46,7 @@ import {
   isBeach,
   isForest,
   isLake,
+  isFull,
   isMountain,
   isSafeUrl,
   perNight,
@@ -248,7 +250,20 @@ export function AvailabilitySection({ c, arrive, onArrive }: { c: Campsite; arri
   )
 }
 
+/** Plain-text notice at the top of the booking card: "Fully booked for your dates" + one line. */
+function BookingNotice({ c }: { c: Campsite }) {
+  const n = bookingNotice(c)
+  if (!n) return null
+  return (
+    <div className="mb-6 border-b pb-6">
+      <h2 className="text-section font-semibold">{n.title}</h2>
+      <p className="mt-1 text-body text-muted-foreground">{n.text}</p>
+    </div>
+  )
+}
+
 function BookLink({ c, className, short = false }: { c: Campsite; className?: string; short?: boolean }) {
+  const full = isFull(c)
   if (!isSafeUrl(c.booking?.url))
     return (
       <span className={cn('flex h-12 items-center justify-center rounded-lg bg-muted px-6 text-base font-semibold text-muted-foreground', className)}>
@@ -261,11 +276,13 @@ function BookLink({ c, className, short = false }: { c: Campsite; className?: st
       target="_blank"
       rel="noopener noreferrer"
       className={cn(
-        'flex h-12 items-center justify-center rounded-lg bg-primary px-6 text-base font-semibold whitespace-nowrap text-primary-foreground transition-colors duration-(--motion-duration-fast) hover:bg-primary/90',
+        'flex h-12 items-center justify-center rounded-lg px-6 text-base font-semibold whitespace-nowrap transition-colors duration-(--motion-duration-fast)',
+        // fully booked: the secondary (outlined) style, so booking does not look like the next step
+        full ? 'border border-foreground bg-background text-foreground hover:bg-muted' : 'bg-primary text-primary-foreground hover:bg-primary/90',
         className,
       )}
     >
-      {short ? 'Check & book' : 'Check availability & book'}
+      {full ? (short ? 'Booking site' : 'Check the booking site') : short ? 'Check & book' : 'Check availability & book'}
     </a>
   )
 }
@@ -291,10 +308,12 @@ export function BookingCard({ c, arrive, onArrive }: { c: Campsite; arrive: stri
   const site = isSafeUrl(c.website) && c.website !== c.booking?.url ? c.website : null
   return (
     <div className="rounded-xl border p-6 shadow-card">
+      <BookingNotice c={c} />
       <Price c={c} big />
       <p className="mt-6 mb-3 text-sm font-semibold">Arrival day</p>
       <ArrivalPicker c={c} arrive={arrive} onArrive={onArrive} />
-      <p className={cn('mt-4 text-sm', toneClass[line.tone])}>{line.text}</p>
+      {/* the notice at the top already says "Fully booked" */}
+      {!isFull(c) && <p className={cn('mt-4 text-sm', toneClass[line.tone])}>{line.text}</p>}
       <BookLink c={c} className="mt-4 w-full" />
       {site && (
         <a href={site} target="_blank" rel="noopener noreferrer" className="mt-3 flex h-11 items-center justify-center text-sm font-semibold underline underline-offset-4">
@@ -313,6 +332,14 @@ export function BookingCard({ c, arrive, onArrive }: { c: Campsite; arrive: stri
 export function BookingBar({ c, arrive }: { c: Campsite; arrive: string | null }) {
   const total = formatCost(tripCost(c), c.cost?.currency)
   const line = availabilityLine(c, arrive)
+  const notice = bookingNotice(c)
+  const price = total ? (
+    <>
+      <span className="font-semibold">{total} total</span> <span className="text-muted-foreground">· 2 nights</span>
+    </>
+  ) : (
+    <span className="font-semibold">Price on request</span>
+  )
   return (
     <div className="fixed inset-x-0 bottom-0 z-30 border-t bg-background pt-3 pb-safe lg:hidden">
       <div className="mx-auto flex max-w-[var(--detail-max)] items-center justify-between gap-4 px-6">
@@ -321,18 +348,22 @@ export function BookingBar({ c, arrive }: { c: Campsite; arrive: string | null }
           className="flex min-h-11 min-w-0 flex-col justify-center text-left"
           onClick={() => document.getElementById('sec-dates')?.scrollIntoView({ block: 'start', behavior: 'smooth' })}
         >
-          <span className="block max-w-full truncate text-base">
-            {total ? (
-              <>
-                <span className="font-semibold">{total} total</span> <span className="text-muted-foreground">· 2 nights</span>
-              </>
-            ) : (
-              <span className="font-semibold">Price on request</span>
-            )}
-          </span>
-          <span className={cn('block max-w-full truncate text-sm underline underline-offset-4', toneClass[line.tone])}>{line.text}</span>
+          {notice ? (
+            <>
+              <span className="block max-w-full text-body font-semibold">{notice.title}</span>
+              {/* full: the reason; otherwise the price (the long detail text is in "Your 2 nights") */}
+              <span className="block max-w-full truncate text-sm text-muted-foreground underline underline-offset-4">
+                {isFull(c) ? notice.text : price}
+              </span>
+            </>
+          ) : (
+            <>
+              <span className="block max-w-full truncate text-base">{price}</span>
+              <span className={cn('block max-w-full truncate text-sm underline underline-offset-4', toneClass[line.tone])}>{line.text}</span>
+            </>
+          )}
         </button>
-        <BookLink c={c} short className="shrink-0 px-5" />
+        <BookLink c={c} short className="shrink-0 px-4" />
       </div>
     </div>
   )

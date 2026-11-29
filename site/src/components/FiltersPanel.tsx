@@ -144,6 +144,9 @@ export function FiltersPanel({ filters: f, bounds, campsites, onChange }: PanelP
             onChange={(on) => set('statuses', toggleIn<AvailabilityStatus>(f.statuses, s, on))}
           />
         ))}
+        <div className="mt-3 border-t pt-3">
+          <SwitchRow label="Hide fully booked" checked={f.hideFull} onChange={(v) => set('hideFull', v)} />
+        </div>
       </Section>
 
       <Section title="Kids">

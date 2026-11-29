@@ -55,6 +55,7 @@ export function stateFromHash(hash: string): ExplorerState {
       hikes: p.get('hikes') === '1',
       dogs: p.get('dogs') === '1',
       amenities: list(p, 'amenity').filter((a): a is AmenityKey => amenityKeys.includes(a as AmenityKey)),
+      hideFull: p.get('hidefull') === '1',
       arrive: ARRIVAL_DATES.includes(p.get('arrive') ?? '') ? p.get('arrive') : null,
     },
     sort: sort && SORTS.some((s) => s.key === sort) ? sort : DEFAULT_STATE.sort,
@@ -80,6 +81,7 @@ export function hashFromState(s: ExplorerState): string {
   if (f.hikes) p.set('hikes', '1')
   if (f.dogs) p.set('dogs', '1')
   if (f.amenities.length) p.set('amenity', f.amenities.join(','))
+  if (f.hideFull) p.set('hidefull', '1')
   if (f.arrive) p.set('arrive', f.arrive)
   if (s.cat !== 'all') p.set('cat', s.cat)
   if (s.sort !== DEFAULT_STATE.sort) p.set('sort', s.sort)

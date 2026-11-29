@@ -1,7 +1,7 @@
 import { Star } from 'lucide-react'
 import type { Campsite } from '../types'
 import { cn } from '@/lib/utils'
-import { availabilityLine, cardFeatures, driveShort, formatCost, formatRating, perNight, ratingOf, sitesShort, tripCost, type Tone } from '../lib/format'
+import { availabilityLine, cardFeatures, photoFlag, driveShort, formatCost, formatRating, perNight, ratingOf, sitesShort, tripCost, type Tone } from '../lib/format'
 import { campHref } from '../lib/urlState'
 import { PhotoCarousel } from './PhotoCarousel'
 import { SaveButton } from './SaveButton'
@@ -41,6 +41,8 @@ export function CampCard({ c, arrive, highlighted, onHover, priority = false, la
   const sub = [c.region, driveShort(c)].filter(Boolean).join(' · ')
   const facts = [sitesShort(c), ...cardFeatures(c)].filter(Boolean).join(' · ')
   const row = layout === 'row'
+  const flag = photoFlag(c, arrive)
+  const full = c.availability.status === 'full'
 
   return (
     <article
@@ -57,6 +59,13 @@ export function CampCard({ c, arrive, highlighted, onHover, priority = false, la
         sizes={row ? '128px' : '(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 400px'}
         className={row ? 'aspect-square w-32 shrink-0 rounded-lg' : 'aspect-square rounded-xl sm:aspect-[20/19]'}
       >
+        {/* fully booked: a light veil over the photo, so the card reads as unavailable at a glance */}
+        {full && <div className="pointer-events-none absolute inset-0 bg-veil" aria-hidden />}
+        {flag && !row && (
+          <span className="pointer-events-none absolute top-3 left-3 max-w-[calc(100%-4.5rem)] truncate rounded-full bg-scrim px-3 py-1 text-sm font-semibold text-foreground shadow-float">
+            {flag}
+          </span>
+        )}
         {!row && <SaveButton id={c.id} name={c.name} />}
       </PhotoCarousel>
 

@@ -33,6 +33,7 @@ Three tiers, as in DESIGN-STACK:
 | `--border`, `--input` | grey-100 / grey-200 | The few thin dividers and form borders |
 | `--inverse` | grey-900 | The floating Map/List pill, hovered price pin |
 | `--scrim`, `--shade`, `--on-photo`, `--stage` | — | Buttons and text that sit on photos; dialog overlay; the lightbox backdrop |
+| `--veil` | white 45 % (dark: grey-1000 50 %) | Wash over the card photo of a fully booked campsite (`bg-veil`) |
 
 3. **Component-level** values only where needed: price pins in `src/components/map.css`.
 
@@ -51,6 +52,20 @@ layout `--page-max`, `--detail-max`, `--header-h` (measured at runtime), `--tap`
 - **Photos lead.** Cards are a big rounded photo carousel (swipe on touch, arrows on hover) with the text below.
 - **8 px grid**; tap targets ≥ 44 px; inputs ≥ 16 px; safe-area insets on the Map pill, the detail booking bar and sheets.
 
+## Unavailable campsites
+
+Status is still words, never a coloured badge. A campsite you cannot simply book is flagged in Airbnb-native ways:
+
+- **Card:** a white (`bg-scrim`) rounded label at the top-left of the photo, like Airbnb's "Guest favourite" label: "Fully booked", "Dates not confirmed" or "No bookings · first come" (`photoFlag()` in `lib/format.ts`). Fully booked photos also get the `--veil` wash. Bookable campsites get no label.
+- **List order:** fully booked campsites always go to the end; the chosen sort applies inside each group (`fullLast()`). The count line says "24 campsites · 3 fully booked".
+- **Filters:** "Hide fully booked" switch (`hidefull=1` in the URL).
+- **Map:** fully booked pins are grey (`--muted` / `--muted-foreground`), say "Booked", sit beneath other pins and shrink to grey dots first.
+- **Detail:** booking card and phone bar start with a plain heading ("Fully booked for your dates", "Dates not confirmed", "First come, first served") and one line (`bookingNotice()`). For fully booked, the main button becomes the outlined secondary style, "Check the booking site". Full dates in the date grid are struck through, dashed, greyed, disabled and labelled "…, fully booked" for screen readers.
+
+## Photo URLs
+
+`photos[].url` may be absolute (`https://…`) or relative to the site root (`photos/<id>/1.webp`). `SafeImage` resolves relative ones against `import.meta.env.BASE_URL` (`resolveSrc()`).
+
 ## Screens
 
 | Screen | Phone (< 768) | Tablet (768–1023) | Desktop (≥ 1024) |
@@ -65,7 +80,7 @@ layout `--page-max`, `--detail-max`, `--header-h` (measured at runtime), `--tap`
 
 | URL | Page |
 |---|---|
-| `#/` (optionally `#/?q=…&cat=…&arrive=YYYY-MM-DD&region=…&status=…&drive=…&cost=…&kids=…&operator=…&water=1&hire=1&hikes=1&dogs=1&amenity=…&sort=…&view=table&pane=map`) | Explorer |
+| `#/` (optionally `#/?q=…&cat=…&arrive=YYYY-MM-DD&region=…&status=…&drive=…&cost=…&kids=…&operator=…&water=1&hire=1&hikes=1&dogs=1&amenity=…&hidefull=1&sort=…&view=table&pane=map`) | Explorer |
 | `#/camp/<id>` | Campsite detail |
 | anything else | Not found |
 

@@ -25,12 +25,13 @@ export function DateGrid({ value, onChange, note, isUnavailable, label }: Props)
             type="button"
             role="radio"
             aria-checked={selected}
+            aria-label={`${weekday(d)} ${dayMonth(d)}${off ? ', fully booked' : n ? `, ${n}` : ''}`}
             disabled={off && !selected}
             onClick={() => onChange(selected ? null : d)}
             className={cn(
               'flex min-h-16 flex-col items-center justify-center rounded-lg border px-1 py-2 text-center transition-colors duration-(--motion-duration-fast)',
               selected ? 'border-primary bg-accent text-accent-foreground ring-1 ring-primary' : 'hover:border-foreground',
-              off && 'cursor-not-allowed text-muted-foreground hover:border-border',
+              off && 'cursor-not-allowed border-dashed bg-muted text-muted-foreground hover:border-border',
             )}
           >
             <span className={cn('text-xs', selected ? '' : 'text-muted-foreground')}>{weekday(d)}</span>

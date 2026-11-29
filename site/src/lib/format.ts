@@ -103,6 +103,39 @@ export function availabilityLine(c: Campsite, arrive: string | null = null): { t
   return { text: 'Dates not confirmed yet', tone: 'muted' }
 }
 
+/** Fully booked for the whole trip period. */
+export const isFull = (c: Campsite) => c.availability.status === 'full'
+
+/**
+ * Short label for the top-left of a card photo (like Airbnb's "Guest favourite" label), or null.
+ * Only for campsites you cannot simply book. If an arrival date is chosen and that stay is open, no label.
+ */
+export function photoFlag(c: Campsite, arrive: string | null = null): string | null {
+  if (arrive && openOn(c, arrive)) return null
+  switch (c.availability.status) {
+    case 'full':
+      return 'Fully booked'
+    case 'unknown':
+      return 'Dates not confirmed'
+    case 'first-come':
+      return 'No bookings · first come'
+    default:
+      return null
+  }
+}
+
+/** Heading + one line for the top of the booking card / bar, or null when the campsite can be booked. */
+export function bookingNotice(c: Campsite): { title: string; text: string } | null {
+  const a = c.availability
+  if (a.status === 'full') return { title: 'Fully booked for your dates', text: 'No 2-night stay is free between 25\u00a0Dec and 5\u00a0Jan.' }
+  if (a.status === 'unknown') return { title: 'Dates not confirmed', text: a.detail ?? 'Nobody has confirmed free dates yet. Ask the campground.' }
+  if (a.status === 'first-come') return { title: 'First come, first served', text: a.detail ?? 'You cannot book. Arrive early to get a site.' }
+  return null
+}
+
+/** Stable: fully booked campsites move to the end, the order inside each group stays the same. */
+export const fullLast = (list: Campsite[]) => [...list.filter((c) => !isFull(c)), ...list.filter(isFull)]
+
 /** Number of arrival dates with a free window */
 export const freeCount = (c: Campsite) => c.availability.two_night_windows.filter((w) => w.status === 'free').length
 
@@ -229,6 +262,8 @@ export interface Filters {
   hikes: boolean
   dogs: boolean
   amenities: AmenityKey[]
+  /** leave out campsites that are fully booked */
+  hideFull: boolean
   /** arrival date (YYYY-MM-DD): only campsites with a free or on-request 2-night window from that day */
   arrive: string | null
 }
@@ -246,6 +281,7 @@ export const EMPTY_FILTERS: Filters = {
   hikes: false,
   dogs: false,
   amenities: [],
+  hideFull: false,
   arrive: null,
 }
 
@@ -260,6 +296,7 @@ export function activeFilterCount(f: Filters): number {
     (f.operators.length ? 1 : 0) +
     [f.water, f.boatHire, f.hikes, f.dogs].filter(Boolean).length +
     f.amenities.length +
+    (f.hideFull ? 1 : 0) +
     (f.arrive ? 1 : 0)
   )
 }
@@ -309,6 +346,7 @@ export function matches(c: Campsite, f: Filters): boolean {
   if (f.hikes && c.hikes.length === 0) return false
   if (f.dogs && c.dogs_allowed !== true) return false
   if (f.amenities.some((k) => !hasAmenity(c, k))) return false
+  if (f.hideFull && isFull(c)) return false
   if (f.arrive && !openOn(c, f.arrive)) return false
   return true
 }
