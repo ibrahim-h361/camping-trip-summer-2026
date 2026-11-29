@@ -14,6 +14,7 @@ import {
   tripCost,
 } from '../lib/format'
 import { StatusBadge } from './Badges'
+import { campHref } from '../lib/urlState'
 
 type Col = 'name' | 'region' | 'operator' | 'km' | 'drive' | 'cost' | 'status' | 'kid' | 'hikes' | 'water' | 'dogs'
 
@@ -33,10 +34,9 @@ const COLS: { key: Col; label: string; value: (c: Campsite) => number | string |
 
 interface Props {
   campsites: Campsite[]
-  onOpenDetail: (c: Campsite) => void
 }
 
-export function CompareTable({ campsites, onOpenDetail }: Props) {
+export function CompareTable({ campsites }: Props) {
   const [sort, setSort] = useState<{ col: Col; dir: 1 | -1 }>({ col: 'drive', dir: 1 })
   const rows = useMemo(() => {
     const col = COLS.find((c) => c.key === sort.col)!
@@ -78,11 +78,11 @@ export function CompareTable({ campsites, onOpenDetail }: Props) {
       </Table.Header>
       <Table.Body>
         {rows.map((c) => (
-          <Table.Row key={c.id} className="compare__row" onClick={() => onOpenDetail(c)}>
+          <Table.Row key={c.id} className="compare__row" onClick={() => (window.location.hash = campHref(c.id))}>
             <Table.RowHeaderCell>
-              <button type="button" className="link-btn" onClick={() => onOpenDetail(c)}>
+              <a className="link-btn" href={campHref(c.id)} onClick={(e) => e.stopPropagation()}>
                 {c.name}
-              </button>
+              </a>
             </Table.RowHeaderCell>
             <Table.Cell>{c.region ?? '—'}</Table.Cell>
             <Table.Cell>{c.operator ?? '—'}</Table.Cell>
