@@ -1,20 +1,28 @@
 # Availability notes — Canterbury
 
-Notes from the first pass (2026-11-29) to make the later availability pass faster.
+Notes from the first and second passes (both 2026-11-29).
 Dates to search: 25 Dec 2026 → 5 Jan 2027 (11 nights), 7 adults + 3 children, tent / non-powered.
 
-## Status per site
+## Status per site (after second pass)
 
 | id | status | still to do |
 |---|---|---|
 | lake-pearson-moana-rua-campsite | available (13 of 20 sites) | Re-check close to booking |
 | wooded-gully-campsite-mt-thomas | available (40 sites) | Re-check; per-night grid not opened |
-| okains-bay-camping-ground | partial | Re-test 27 Dec–5 Jan as 2–3 smaller bookings (e.g. 4A+1C) |
-| akaroa-top-10-holiday-park | unknown | Check |
-| hanmer-springs-forest-camp | unknown | Check (ibexres engine); also get the tent rate |
-| hanmer-springs-top-10-holiday-park | unknown | Check |
-| peketa-campground | unknown | Check; also get the tent rate |
-| woodend-beach-holiday-park | unknown | Check (RMS engine) |
+| okains-bay-camping-ground | partial: only 25–27 Dec; full online 27 Dec–5 Jan even for 2 adults | Phone office for cancellations |
+| akaroa-top-10-holiday-park | available: 3 powered grass sites (tents OK) for 25 Dec–5 Jan | Book 2 sites (max 6 each) |
+| hanmer-springs-forest-camp | partial: closed to arrivals 25 Dec; tent sites free 26 Dec–5 Jan | Count of free sites not shown |
+| hanmer-springs-top-10-holiday-park | unknown: no arrivals 25 Dec; then blocked by Incapsula | Check by phone or normal browser |
+| peketa-campground | partial: grassed unpowered free except 31 Dec (sold) | — |
+| woodend-beach-holiday-park | partial: 25 Dec sold; 1 unpowered 10-person site free 26 Dec–5 Jan | — |
+
+## Booking-engine tips from the second pass
+
+- **Woodend (RMS, ibe12.rmscloud.com/12198/53):** set guests BEFORE dates (opening guests after dates resets the dates). Use the named day buttons ("Friday, December 25, 2026"), then press Escape and click Search. Clear localStorage if the form keeps old dates. "Available, but don't match your search" means a minimum-stay rule.
+- **Hanmer Forest Camp (ibexres fbs926):** `fill` the Check In / Check Out textboxes (dd/mm/yyyy), then use the +/- guest buttons. Dates reset after each search, so re-fill them. Tent max 6, so search each sub-group separately.
+- **Hampshire (Hanmer TOP 10):** SynXis URL params work: `https://book.hampshireholidayparks.co.nz/?hotel=101217&chain=36556&arrive=YYYY-MM-DD&depart=YYYY-MM-DD&adult=N&child=N&rooms=1`. After one search, Incapsula blocked the session. Do not try to bypass it.
+- **Akaroa TOP 10 (Newbook embedded):** `https://www.akaroatop10.co.nz/book-online/?available_from=…&available_to=…&adults=N&children=N`. Tents go on "Powered Grass Sites"; no unpowered category online.
+- **Peketā:** `/book/` shows a per-night grid (price or SOLD per night). Set the month in the date picker, click the day, then set the selects (index 1 nights, 2 adults, 3 children) with change events.
 
 ## DOC booking system (bookings.doc.govt.nz)
 
