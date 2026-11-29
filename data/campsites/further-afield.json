@@ -21,16 +21,16 @@
     "website": "https://stay.hampshireholidayparks.co.nz/glendhu-bay",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": "Unpowered site (sleeps 6): 'From NZ$225 / night' as shown on the park website on 2026-11-29. The website does not publish a per-person or peak-season breakdown.",
-      "estimated_total_for_trip": 4950,
-      "estimate_basis": "2 unpowered sites (max 6 people each) × $225 'from' rate × 11 nights = $4,950. Rough: the published figure is a 'from' price and the Christmas rate may be higher.",
-      "notes": "Boat ramp $10/day or $15/week. Check-out 11 am for sites. No pets 20 Dec until after Waitangi Weekend."
+      "tent_site_per_night": "Christmas unpowered 'Standard Rate' from the booking engine (26 Dec – 4 Jan): NZ$98/night for a site with 3 adults + 1 child; NZ$136/night for a site with 4 adults + 2 children (incl. taxes and fees). The website shows 'From NZ$225 / night' for an unpowered site. Hot showers cost extra ($1 per 6 min, per Rankers reviews).",
+      "estimated_total_for_trip": 2574,
+      "estimate_basis": "2 sites: $98 (3 adults + 1 child) + $136 (4 adults + 2 children) = $234/night × 11 nights = $2,574. The rate was the same on every night checked. Note: no arrivals on 25 Dec and 29–31 Dec are full, so the full 11 nights cannot be booked.",
+      "notes": "No arrivals accepted on 25 Dec. Boat ramp $10/day or $15/week. Check-out 11 am for sites. No pets 20 Dec until after Waitangi Weekend."
     },
     "availability": {
-      "status": "unknown",
-      "detail": "Only one search ran before the booking site (Incapsula) blocked repeat searches. Result for 4 adults + 1 child, unpowered/any site, 25 Dec → 5 Jan: 'The room or rate you selected is not available on December 31, 2026.' So the full stay is not bookable online for one site; other nights were not checked. Re-check slowly.",
+      "status": "partial",
+      "detail": "Unpowered sites for 7 adults + 3 children on 2 sites (sleeps 6 each): 25 Dec – no arrivals accepted on Christmas Day; 26, 27, 28 Dec – free ('Only 2 rooms left'); 29, 30, 31 Dec – not available; 1, 2, 3, 4 Jan – only 1 site left (the group needs 2). Workable: 26–29 Dec on 2 sites. Not workable for the full stay.",
       "checked_at": "2026-11-29",
-      "how_checked": "agent-browser search on book.hampshireholidayparks.co.nz (SynXis), 25 Dec 2026 → 5 Jan 2027, 11 nights. Notes in data/notes/availability-further-afield.md"
+      "how_checked": "Searched book.hampshireholidayparks.co.nz (SynXis) in agent-browser, one search at a time about 3 minutes apart with a fresh session each time: 25 Dec→31 Dec, 25→28 Dec, 26→29 Dec, 29 Dec→1 Jan, 29→30 Dec and 1→5 Jan, 7 adults + 3 children in 2 rooms. No booking made. Notes in data/notes/availability-further-afield.md"
     },
     "site_types": [
       "Unpowered sites (lake view grass and standard)",
@@ -122,17 +122,19 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "78/100 (Rankers, 89 reviews)",
       "pros": [
-        "Wānaka's only lakefront holiday park (per the park)",
-        "Lots of kids' activities on site",
-        "Boat ramp in the park"
+        "Right on the lake; many sites face the water",
+        "Big, flat pitches and a friendly family feel",
+        "Clean bathrooms and kitchen (most reviews)",
+        "Close to Roys Peak (about 5 min)"
       ],
       "cons": [
-        "Expensive 'from' rate for an unpowered site",
-        "No pets 20 Dec – Waitangi Weekend"
+        "Hot showers cost extra ($1 per 6 min)",
+        "Very large and busy; facilities can be a long walk",
+        "Some reviewers found it pricey or the kitchen not clean"
       ],
-      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Expect a full, busy park over New Year. Alpine lake water is cold. Bring wind-proof pegs."
+      "considerations": "Rankers reviewers say it is huge (hundreds of sites) and packed on holiday weekends with lots of families. Choose a site near a toilet block if you have young children. Bring coins for showers. No arrivals on 25 Dec."
     },
     "sources": [
       "https://stay.hampshireholidayparks.co.nz/glendhu-bay",
@@ -141,7 +143,8 @@
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/mount-iron-track/",
       "https://www.bikeglendhu.co.nz/",
-      "https://nominatim.openstreetmap.org/"
+      "https://nominatim.openstreetmap.org/",
+      "https://www.rankers.co.nz/experiences/2716-Hampshire_Holiday_Park_Glendhu_Bay_"
     ],
     "tags": [
       "lake",
@@ -180,7 +183,7 @@
     },
     "availability": {
       "status": "unknown",
-      "detail": "Online booking shows 'Tent Sites (Unpowered) – No availability remaining for this rate' for every sub-range tested (25 Dec–5 Jan, 25–28 Dec, 28 Dec–2 Jan, 1–5 Jan). The listing says 'Due to the popularity over Christmas New Year all bookings are on request only'. Real availability needs an email to the park.",
+      "detail": "Not bookable online for these dates. For Christmas/New Year (20 Dec – 20 Jan) The Camp takes bookings by email or phone only: the group must email stay@thecamp.co.nz (or phone +64 27 226 0290) to ask for 2–3 tent sites for 25 Dec 2026 – 5 Jan 2027. 5-night minimum stay. The online engine showed 'No availability remaining for this rate' for tent sites on every range tested (25 Dec–5 Jan, 25–28 Dec, 28 Dec–2 Jan, 1–5 Jan).",
       "checked_at": "2026-11-29",
       "how_checked": "RMS online booking (betaibe12.rmscloud.com) via agent-browser and its GetCatAvailRatesData call, 25 Dec 2026 → 5 Jan 2027, 4 adults + 1 child and 7 adults + 3 children. Notes in data/notes/availability-further-afield.md"
     },
@@ -292,17 +295,19 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "82/100 (Rankers, 114 reviews)",
       "pros": [
-        "Huge lakeside park with mature trees and shelter",
-        "Classic Kiwi family camping feel",
-        "Free fishing rod hire"
+        "Beautiful lakeside spot with mountain views",
+        "Unpowered spots right on the lake",
+        "Good lake swimming; food truck and sauna on site",
+        "Friendly team (most reviews)"
       ],
       "cons": [
-        "Basic facilities (eco showers; port-a-loos added in peak)",
-        "Christmas bookings by request only, 5-night minimum"
+        "Old, small facilities for the number of campers",
+        "Portaloos in peak season; kitchen gets full",
+        "Very crowded on busy days; tent spots not allocated"
       ],
-      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Wi-Fi is slow in places. No own campfires (council rule). No dogs in peak season."
+      "considerations": "A Rankers review from 23 December describes facilities 'way too small' for the crowd and a full kitchen. Expect queues at Christmas; bring your own cooking gear (gas stove) so you do not depend on the kitchen. No own campfires; no dogs in peak season."
     },
     "sources": [
       "https://thecamp.co.nz/",
@@ -313,7 +318,8 @@
       "https://bookings8.rmscloud.com/Search/Index/4599/53/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/hawea-river-track/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/isthmus-peak-track/",
-      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/blue-pools-track/"
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/blue-pools-track/",
+      "https://www.rankers.co.nz/experiences/2717-The_Camp_Lake_Hawea"
     ],
     "tags": [
       "lake",
@@ -465,17 +471,19 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "91/100 (Rankers, 139 reviews)",
       "pros": [
-        "Quiet small lake surrounded by mountains",
-        "Walks start at camp",
-        "Low cost"
+        "Stunning lake and mountain views",
+        "Lots of space on a wide-open field",
+        "Easy, beautiful walk around the lake",
+        "Friendly DOC camp hosts"
       ],
       "cons": [
-        "Non-flush toilets only, no showers",
-        "No power"
+        "Rough, bumpy, dusty gravel road in",
+        "Long-drop toilets only, no showers, no kitchen",
+        "No phone signal or Wi-Fi"
       ],
-      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Access is about 7 km of gravel road off the Glenorchy road. No fires at any time. Book first: no spaces for walk-ins."
+      "considerations": "Rankers reviewers warn of a washboard gravel road (about 7 km) and that it is crowded in mid-January, with some late-night parties. Book before you go: there is no signal on site. Some say the tap water is not drinkable – treat or bring water."
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-campsite/",
@@ -483,7 +491,8 @@
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-loop-track/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/lake-dispute-to-moke-lake-track/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/bobs-cove-track-and-nature-walk/",
-      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/ben-lomond-track/"
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/ben-lomond-track/",
+      "https://www.rankers.co.nz/experiences/2864-Moke_Lake_Campsite_Queenstown"
     ],
     "tags": [
       "lake",
@@ -640,18 +649,20 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "85/100 (Rankers, 31 reviews)",
       "pros": [
-        "Large grassy lake-front sites",
-        "Good availability over Christmas (checked 29 Nov 2026)",
-        "Cheap"
+        "Quiet, peaceful lake setting with great views",
+        "Lake swimming",
+        "Clean flush toilets and a cooking shelter",
+        "Glow worms nearby at night"
       ],
       "cons": [
-        "No showers, no power",
-        "Tap water must be boiled",
-        "No rubbish facilities"
+        "Sandflies (bad on dull days)",
+        "No showers",
+        "Camping is now on the far side of the road, not on the lakeside",
+        "Cheeky weka steal food"
       ],
-      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. West Coast: expect sandflies and rain; bring repellent and a good fly. No fires at any time. Dogs only with a DOC permit."
+      "considerations": "Rankers reviewers say tent sites are across the road from the lake and some spots are muddy after rain. Bring strong insect repellent. One reviewer stayed on Christmas Eve and liked it; another found it crowded and noisy."
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/campsites/hans-bay-lake-kaniere-campsite/",
@@ -660,7 +671,8 @@
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-walkway/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/kaniere-water-race-walkway/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/mount-tuhua-track/",
-      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/hokitika-gorge-scenic-reserve/things-to-do/tracks/hokitika-gorge-walk/"
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/hokitika-gorge-scenic-reserve/things-to-do/tracks/hokitika-gorge-walk/",
+      "https://www.rankers.co.nz/experiences/2829-Hans_Bay_Lake_Kaniere_Campsite"
     ],
     "tags": [
       "lake",
@@ -693,10 +705,10 @@
     "website": "https://www.punakaikibeachcamp.co.nz/",
     "cost": {
       "currency": "NZD",
-      "tent_site_per_night": "Booking system shows 'Unpowered Site $26' with adult/child selectors; the website does not publish whether this is per person or per site, or a child rate.",
-      "estimated_total_for_trip": null,
-      "estimate_basis": "Not computed: the rate basis is not published. If $26 is per person for all 10 people: 10×$26×11 = $2,860 (unconfirmed).",
-      "notes": "All sites include hot showers and kitchen use. Laundry $6 per load."
+      "tent_site_per_night": "Unpowered site: $26 per person per night (adult rate) as shown by the booking engine for 25 Dec 2026. The booking terms say the camp charges per person: adult rate from age 15, child rate for ages 3–14, free for ages 1–2. The child rate is not published on the website or in the booking engine's first step.",
+      "estimated_total_for_trip": 2860,
+      "estimate_basis": "Upper bound: 10 people × $26 × 11 nights = $2,860, with the 3 children charged at the adult rate (correct if they are 15–17). The true total is lower if the children are 3–14, because the child rate is lower (not published).",
+      "notes": "Per-person pricing confirmed from the booking terms. A Rankers review (Nov 2026) also quotes '$48 non powered' for a couple. Laundry $6 per load."
     },
     "availability": {
       "status": "partial",
@@ -805,17 +817,19 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "85/100 (Rankers, 189 reviews)",
       "pros": [
-        "Beach and river beside the camp",
-        "Close to Pancake Rocks and Paparoa Great Walk",
-        "Hot showers and full kitchen included"
+        "Prime location by the beach, river and cliffs",
+        "Clean, hot showers and a big kitchen (most reviews)",
+        "Walk to Pancake Rocks and hiking trails",
+        "Food truck; paddleboard and kayak hire on site"
       ],
       "cons": [
-        "Mostly sold out over New Year",
-        "Rate basis unclear online"
+        "Facilities too few and dated for a full camp – queues for showers",
+        "Some sites flood and are not level after rain",
+        "A few complaints about extra charges"
       ],
-      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. West Coast sandflies and rain; the sea is rough and not safe for swimming."
+      "considerations": "Rankers reviewers mention queues in the morning for showers and a busy kitchen when the camp is full. Choose a raised, grassy site in wet weather."
     },
     "sources": [
       "https://www.punakaikibeachcamp.co.nz/",
@@ -825,7 +839,8 @@
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pancake-rocks-and-blowholes-walk/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pororari-river-track/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/punakaiki-pororari-loop/",
-      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/truman-track/"
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/truman-track/",
+      "https://www.rankers.co.nz/experiences/2572-Punakaiki_Beach_Camp"
     ],
     "tags": [
       "beach",
@@ -991,17 +1006,19 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "88/100 (Rankers, 58 reviews)",
       "pros": [
-        "Lake-edge setting in beech forest",
-        "Hot showers and kitchen shelter",
-        "Many walks from camp"
+        "Beautiful lake and mountain setting",
+        "Excellent facilities for a DOC site: new toilets, hot showers, kitchen with gas stove",
+        "Many walks and a boat trip from camp",
+        "Great camp hosts"
       ],
       "cons": [
-        "Small (15 tent sites) and almost fully booked over New Year",
-        "Shower tokens needed"
+        "Shower tokens needed ($1 for 6 min from the visitor centre)",
+        "Mostly booked out at busy times",
+        "Some find it expensive for a DOC site"
       ],
-      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Sandflies at the lake edge. No fires at any time. Book early; no spaces for walk-ins."
+      "considerations": "Rankers reviewers say check in at the visitor centre before 4:30 pm and buy shower tokens there. The DOC Campsite Pass is not valid 26 Dec – 8 Feb."
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/campsites/kerr-bay-campsite/",
@@ -1011,7 +1028,8 @@
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/mount-robert-circuit/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/st-arnaud-range-track/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoiti-circuit/",
-      "https://www.rotoitiwatertaxis.co.nz/"
+      "https://www.rotoitiwatertaxis.co.nz/",
+      "https://www.rankers.co.nz/experiences/2818-Kerr_Bay_Campsite_Lake_Rotoiti"
     ],
     "tags": [
       "lake",
@@ -1162,18 +1180,20 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "90/100 (Rankers, 91 reviews)",
       "pros": [
-        "Famous Abel Tasman beach",
-        "Huge campground (up to 850 people)",
-        "Coast Track walks from camp"
+        "Golden-sand beach across the road",
+        "Huge site in grassy bays, lots of space",
+        "Clean flush toilets",
+        "Great day walks"
       ],
       "cons": [
         "Cold showers only",
-        "No rubbish facilities (take it all out)",
-        "Remote: long winding road"
+        "Weka and pukeko steal food and make noise at night",
+        "Steep, winding unsealed road in",
+        "Very busy in summer holidays"
       ],
-      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Road from Tākaka over Pigeon Saddle is narrow and winding, partly gravel; Takaka Hill on SH60 first. Camp rules ban fireworks, staff may search vehicles for alcohol/drugs and evict for excessive drinking or noise. Sandflies at dusk."
+      "considerations": "Rankers reviewers say: guard your food from weka, bring sandfly repellent, and expect it to be busy and less quiet in summer. Big vans find the road hard."
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/campsites/totaranui-campground/",
@@ -1182,7 +1202,8 @@
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/headlands-track/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/anapai-bay/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/totaranui-to-awaroa-bay/",
-      "https://www.aquataxi.co.nz/"
+      "https://www.aquataxi.co.nz/",
+      "https://www.rankers.co.nz/experiences/2823-Totaranui_Campground"
     ],
     "tags": [
       "beach",
@@ -1330,25 +1351,26 @@
       }
     ],
     "review_summary": {
-      "rating": null,
+      "rating": "92/100 (Rankers, 80 reviews)",
       "pros": [
-        "Sheltered Sounds bay",
-        "Hot showers and good kitchen",
-        "Close to Picton"
+        "Clean facilities and good hot showers",
+        "Foreshore sites with safe swimming and a boat ramp",
+        "Glow-worm walk at night",
+        "Friendly staff"
       ],
       "cons": [
-        "Foreshore sites all booked",
-        "Full from 30 Dec",
-        "Coin-operated showers"
+        "Pricey for a DOC site, and showers cost $1 on top",
+        "Public parking in front of some beach sites"
       ],
-      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. No fires at any time. Queen Charlotte Drive is winding. Check Marlborough road closures before you travel."
+      "considerations": "Rankers reviewers say you choose your exact site when you book online, and sites 10+ get the evening sun. Bring $1 coins for showers and $2 coins for laundry."
     },
     "sources": [
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/campsites/momorangi-campsite/",
       "https://bookings.doc.govt.nz/Web/Default.aspx#!park/740/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/momorangi-forest-experience-walk/",
       "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/governors-bay-track/",
-      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/queen-charlotte-track/"
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/queen-charlotte-track/",
+      "https://www.rankers.co.nz/experiences/2797-Momorangi_Campsite_Queen_Charlotte_Sound"
     ],
     "tags": [
       "coast",

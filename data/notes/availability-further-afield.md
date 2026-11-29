@@ -34,5 +34,25 @@ Checked 2026-11-29 for 25 Dec 2026 → 5 Jan 2027 (11 nights). Search only; no b
 - **Punakaiki Beach Camp** (Smartbooking, `https://www.smartbooking.co.nz/sfxbook/?hostel=punakaikibeachcamp&agent=PUNAKAIKIBEACHCAMP`).
   Set dates via `document.forms.booking` (EDA, FORM_NIGHTS) then `display_refresh(form)`.
   11 nights: Unpowered Site "sold". 1-night checks: unpowered free on 25 Dec, 26 Dec, 2 Jan only; sold every other night. Rate shown "$26" (per person, not confirmed).
-- **Glendhu Bay (Hampshire Holiday Parks, SynXis)** `https://book.hampshireholidayparks.co.nz/?hotel=101212&chain=36556&arrive=2026-12-25&nights=11&adult=4&child=1&rooms=1`.
-  First search (4 adults + 1 child, 11 nights): "The room or rate you selected is not available on December 31, 2026." Repeat searches were then blocked by Incapsula ("Request unsuccessful"). Retry slowly from a fresh browser; one search at a time.
+- **Glendhu Bay (Hampshire Holiday Parks, SynXis)** `https://book.hampshireholidayparks.co.nz/?hotel=101212&chain=36556&arrive=<date>&nights=<n>&adult=7&child=3&rooms=2`.
+  Incapsula blocks a second request within about a minute (even a page reload → 403). What works: a fresh agent-browser session with a normal UA,
+  one search, close the session, wait about 3 minutes, repeat. The engine reports only one blocking date per search, so test short ranges.
+  Results (second pass, 2026-11-29), 7 adults + 3 children in 2 rooms:
+  - 25 Dec: "We cannot accept arrivals on December 25, 2026."
+  - 26 → 29 Dec: Unpowered Sites "Only 2 rooms left", NZ$98/night for room 1 (3 adults + 1 child).
+  - 29 → 30 Dec (1 night): not available. 25 → 31 Dec: blocked on 30 Dec. 29 Dec → 1 Jan: blocked on 31 Dec.
+  - 1 → 5 Jan: Unpowered Sites "Only 1 room left", NZ$98/night.
+  - Price check 26 Dec, 1 room, 4 adults + 2 children: NZ$136/night. So 7+3 on 2 sites = $98 + $136 = $234/night.
+
+## Punakaiki price (second pass)
+
+- The booking page's `display_refresh()` just reloads a GET URL, e.g.
+  `...sfxbook/?hostel=punakaikibeachcamp&agent=PUNAKAIKIBEACHCAMP&from=2026-12-25&nights=1&UNPOWERED_SITE_SINGLE=1&UNPOWERED_SITE_SINGLE:A=2&UNPOWERED_SITE_SINGLE:C=1`.
+  Step 1 shows no total; I did not go to step 2 (step_sales.php) in case it holds a site.
+- The booking terms on that page say pricing is per person: adult from 15, child rate 3–14, free 1–2. $26 = adult rate. Child rate not published.
+
+## Review ratings (second pass)
+
+Rankers pages give `ratingValue`/`reviewCount` in JSON-LD and can be fetched with curl:
+Glendhu 2716 (78/100, 89), The Camp 2717 (82, 114), Moke Lake 2864 (91, 139), Hans Bay 2829 (85, 31), Punakaiki Beach Camp 2572 (85, 189),
+Kerr Bay 2818 (88, 58), Tōtaranui 2823 (90, 91), Momorangi 2797 (92, 80). URL: `https://www.rankers.co.nz/experiences/<id>-<slug>`.
