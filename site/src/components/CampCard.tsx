@@ -4,18 +4,18 @@ import { ClockIcon, ImageIcon } from '@radix-ui/react-icons'
 import type { Campsite } from '../types'
 import { formatCost, formatDrive } from '../lib/format'
 import { SafeImage } from './SafeImage'
+import { campHref } from '../lib/urlState'
 import { AmenityChips, KidBadge, StatusBadge } from './Badges'
 
 interface Props {
   c: Campsite
   selected: boolean
   onSelect: (c: Campsite) => void
-  onOpenDetail: (c: Campsite) => void
   onOpenPhoto: (c: Campsite, index: number) => void
 }
 
 export const CampCard = forwardRef<HTMLDivElement, Props>(function CampCard(
-  { c, selected, onSelect, onOpenDetail, onOpenPhoto },
+  { c, selected, onSelect, onOpenPhoto },
   ref,
 ) {
   const drive = formatDrive(c)
@@ -99,15 +99,10 @@ export const CampCard = forwardRef<HTMLDivElement, Props>(function CampCard(
         <AmenityChips c={c} />
 
         <Flex justify="end" mt="1">
-          <Button
-            size="2"
-            variant="soft"
-            onClick={(e) => {
-              e.stopPropagation()
-              onOpenDetail(c)
-            }}
-          >
-            View details
+          <Button asChild size="2" variant="soft">
+            <a href={campHref(c.id)} onClick={(e) => e.stopPropagation()}>
+              View details
+            </a>
           </Button>
         </Flex>
       </Flex>

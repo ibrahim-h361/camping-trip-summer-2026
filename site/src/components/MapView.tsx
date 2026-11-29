@@ -5,15 +5,16 @@ import { Box, Button, Flex, Text } from '@radix-ui/themes'
 import type { Campsite } from '../types'
 import { STATUS_META, STATUS_ORDER, formatCost, formatDrive } from '../lib/format'
 import { StatusBadge } from './Badges'
+import { campHref } from '../lib/urlState'
 
 export const CHRISTCHURCH: [number, number] = [-43.5321, 172.6362]
 
 // Free OpenStreetMap standard tiles, no API key (CARTO basemaps now return an
 // "API key required" image). Dark mode darkens these tiles with a CSS filter (see styles.css).
-const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
-const ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+export const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
+export const ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 
-const startIcon = L.divIcon({
+export const startIcon = L.divIcon({
   className: 'start-marker',
   html: '<span class="start-marker__dot"></span>',
   iconSize: [22, 22],
@@ -26,7 +27,6 @@ interface Props {
   flyToken: number
   dark: boolean
   onSelect: (c: Campsite) => void
-  onOpenDetail: (c: Campsite) => void
 }
 
 type Located = Campsite & { lat: number; lng: number }
@@ -84,7 +84,7 @@ function Controller({ campsites, selectedId, flyToken, markers }: {
   return null
 }
 
-export function MapView({ campsites, selectedId, flyToken, dark, onSelect, onOpenDetail }: Props) {
+export function MapView({ campsites, selectedId, flyToken, dark, onSelect }: Props) {
   const markers = useRef(new Map<string, L.CircleMarker>())
   const located = useMemo(
     () => campsites.filter((c): c is Located => c.lat != null && c.lng != null),
@@ -141,8 +141,8 @@ export function MapView({ campsites, selectedId, flyToken, dark, onSelect, onOpe
                       {formatCost(c.cost?.estimated_total_for_trip, c.cost?.currency) ?? ''}
                     </Text>
                   </Flex>
-                  <Button size="1" variant="soft" mt="1" onClick={() => onOpenDetail(c)}>
-                    View details
+                  <Button asChild size="1" variant="soft" mt="1">
+                    <a href={campHref(c.id)}>View details</a>
                   </Button>
                 </Flex>
               </Popup>
