@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { Flex, Text } from '@radix-ui/themes'
-import { ImageIcon } from '@radix-ui/react-icons'
+import { ImageOff } from 'lucide-react'
+import { cn } from '@/lib/utils'
 
 interface Props {
   src: string | null | undefined
@@ -13,6 +13,7 @@ interface Props {
   sizes?: string
   /** Use 'high' for the image that is most likely the page's largest paint. */
   fetchPriority?: 'high' | 'auto'
+  draggable?: boolean
 }
 
 // Wikimedia thumbnail URLs end in /<width>px-<file>. These widths are Wikimedia's standard steps.
@@ -29,30 +30,35 @@ export function wikimediaSrcSet(src: string): string | undefined {
   return [...widths.map((w) => `${m[1]}${w}px-${m[3]} ${w}w`), `${src} ${max}w`].join(', ')
 }
 
-/** An <img> that swaps to a token-styled placeholder when the URL is missing or broken. */
-export function SafeImage({ src, alt, className, placeholderLabel = 'Photo unavailable', loading = 'lazy', sizes, fetchPriority }: Props) {
+/** An <img> that swaps to a quiet placeholder when the URL is missing or broken. */
+export function SafeImage({
+  src,
+  alt,
+  className,
+  placeholderLabel = 'Photo unavailable',
+  loading = 'lazy',
+  sizes,
+  fetchPriority,
+  draggable,
+}: Props) {
   const [failed, setFailed] = useState(false)
   useEffect(() => setFailed(false), [src])
 
   if (!src || failed) {
     return (
-      <Flex
-        className={`img-placeholder ${className ?? ''}`}
-        direction="column"
-        align="center"
-        justify="center"
-        gap="1"
+      <div
+        className={cn('flex flex-col items-center justify-center gap-2 bg-muted text-sm text-muted-foreground', className)}
         role="img"
         aria-label={`${alt} (${placeholderLabel.toLowerCase()})`}
       >
-        <ImageIcon width="24" height="24" />
-        <Text size={{ initial: '2', md: '1' }}>{placeholderLabel}</Text>
-      </Flex>
+        <ImageOff className="size-6" strokeWidth={1.5} aria-hidden />
+        {placeholderLabel}
+      </div>
     )
   }
   return (
     <img
-      className={className}
+      className={cn('bg-muted object-cover', className)}
       src={src}
       srcSet={sizes ? wikimediaSrcSet(src) : undefined}
       sizes={sizes}
@@ -60,6 +66,7 @@ export function SafeImage({ src, alt, className, placeholderLabel = 'Photo unava
       loading={loading}
       fetchPriority={fetchPriority}
       decoding="async"
+      draggable={draggable}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
     />

@@ -1,7 +1,6 @@
 import { useEffect } from 'react'
-import { CircleMarker, MapContainer, Marker, Polyline, TileLayer, Tooltip as LTooltip, useMap } from 'react-leaflet'
+import { MapContainer, Marker, Polyline, TileLayer, Tooltip as LTooltip, useMap } from 'react-leaflet'
 import L from 'leaflet'
-import { Box, Flex, Text } from '@radix-ui/themes'
 import type { Campsite } from '../types'
 import { ATTRIBUTION, CHRISTCHURCH, TILE_URL, startIcon } from './MapView'
 
@@ -11,7 +10,7 @@ function Fit({ lat, lng }: { lat: number; lng: number }) {
   useEffect(() => {
     const fit = () => {
       map.invalidateSize()
-      map.fitBounds(L.latLngBounds([CHRISTCHURCH, [lat, lng]]), { padding: [40, 40], maxZoom: 11, animate: false })
+      map.fitBounds(L.latLngBounds([CHRISTCHURCH, [lat, lng]]), { padding: [48, 48], maxZoom: 11, animate: false })
     }
     fit()
     const ro = new ResizeObserver(fit)
@@ -23,38 +22,30 @@ function Fit({ lat, lng }: { lat: number; lng: number }) {
 
 const isTouch = () => window.matchMedia('(pointer: coarse)').matches
 
-/** Small map of one campsite with a straight line to the Christchurch start point. */
+const campIcon = L.divIcon({
+  className: 'price-pin-wrap',
+  html: '<span class="price-pin" data-selected><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 21 14 3"/><path d="M20.5 21 10 3"/><path d="M15.5 21 12 15l-3.5 6"/><path d="M2 21h20"/></svg></span>',
+  iconSize: [0, 0],
+})
+
+/** Small map of one campsite with a straight dashed line to the Christchurch start point. */
 export function MiniMap({ c, dark }: { c: Campsite; dark: boolean }) {
-  if (c.lat == null || c.lng == null) {
-    return (
-      <Flex className="minimap minimap--empty" align="center" justify="center">
-        <Text size="2" color="gray">
-          No map location for this campsite
-        </Text>
-      </Flex>
-    )
-  }
+  if (c.lat == null || c.lng == null) return null
   const point: [number, number] = [c.lat, c.lng]
   return (
-    // MapContainer ignores className changes after mount, so the theme class sits on the wrapper.
-    <Box className={`minimap map-wrap${dark ? ' map--dark' : ''}`}>
-      {/* Touch: no one-finger drag, so a finger on the map scrolls the page instead of
-          getting trapped. Pinch zoom and the +/- buttons still work. */}
-      <MapContainer center={point} zoom={8} className="map" scrollWheelZoom={false} dragging={!isTouch()}>
+    <div className={`size-full${dark ? ' map-dark' : ''}`}>
+      {/* Touch: no one-finger drag, so a finger on the map scrolls the page. Pinch and +/- still work. */}
+      <MapContainer center={point} zoom={8} className="size-full" scrollWheelZoom={false} dragging={!isTouch()}>
         <TileLayer url={TILE_URL} attribution={ATTRIBUTION} maxZoom={19} />
         <Fit lat={c.lat} lng={c.lng} />
         <Polyline positions={[CHRISTCHURCH, point]} className="route-line" />
         <Marker position={CHRISTCHURCH} icon={startIcon} keyboard={false}>
-          <LTooltip direction="top" offset={[0, -10]}>
-            Start: Christchurch
+          <LTooltip direction="top" offset={[0, -8]}>
+            Christchurch
           </LTooltip>
         </Marker>
-        <CircleMarker center={point} radius={10} className={`pin pin--${c.availability.status} pin--selected`}>
-          <LTooltip direction="top" offset={[0, -10]}>
-            {c.name}
-          </LTooltip>
-        </CircleMarker>
+        <Marker position={point} icon={campIcon} title={c.name} alt={c.name} />
       </MapContainer>
-    </Box>
+    </div>
   )
 }

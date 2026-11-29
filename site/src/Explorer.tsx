@@ -1,43 +1,38 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type Dispatch, type SetStateAction } from 'react'
-import {
-  Badge,
-  Box,
-  Button,
-  Callout,
-  Dialog,
-  Flex,
-  IconButton,
-  Link,
-  SegmentedControl,
-  Select,
-  Text,
-  TextField,
-} from '@radix-ui/themes'
-import { Cross2Icon, InfoCircledIcon, MagnifyingGlassIcon, MixerHorizontalIcon } from '@radix-ui/react-icons'
+import { Suspense, lazy, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type Dispatch, type SetStateAction } from 'react'
+import { List, Map as MapIcon } from 'lucide-react'
 import { campsites, usingSample } from './data'
-import type { AvailabilityStatus, Campsite } from './types'
-import { EMPTY_FILTERS, type Filters, SORTS, type SortKey, activeFilterCount, formatDate } from './lib/format'
-import type { ExplorerState } from './lib/urlState'
+import type { Campsite } from './types'
+import { cn } from '@/lib/utils'
+import { NativeSelect, NativeSelectOption } from '@/components/ui/native-select'
+import { EMPTY_FILTERS, type Filters, SORTS, type SortKey, activeFilterCount, formatDate, stayLabel } from './lib/format'
+import { type ExplorerState, hashFromState } from './lib/urlState'
+import { categoryOf } from './lib/categories'
+import { useSaved } from './lib/saved'
 import { Header } from './components/Header'
-import { FiltersPanel, type FilterBounds } from './components/FiltersPanel'
+import type { FilterBounds } from './components/FiltersPanel'
 import { CampCard } from './components/CampCard'
 import { MapView } from './components/LazyMaps'
-import { CompareTable } from './components/CompareTable'
+import { ThemeButton } from './components/ThemeButton'
 
-function useMediaQuery(q: string) {
+// Loaded on first use: the filters dialog and the table are not needed for the first paint.
+const FiltersDialog = lazy(() => import('./components/FiltersPanel').then((m) => ({ default: m.FiltersDialog })))
+const CompareTable = lazy(() => import('./components/CompareTable').then((m) => ({ default: m.CompareTable })))
+
+export function useMediaQuery(q: string) {
   const [m, setM] = useState(() => window.matchMedia(q).matches)
   useEffect(() => {
     const mq = window.matchMedia(q)
     const on = () => setM(mq.matches)
+    on()
     mq.addEventListener('change', on)
     return () => mq.removeEventListener('change', on)
   }, [q])
   return m
 }
 
-// Radix Themes breakpoints: md = 1024px, lg = 1280px
+// Tailwind breakpoints: md = 768px (tablet), lg = 1024px (split list + map)
 const MQ_SPLIT = '(min-width: 1024px)'
-const MQ_SIDEBAR = '(min-width: 1280px)'
+const MQ_SHEET = '(max-width: 767px)'
 
 function computeBounds(list: Campsite[]): FilterBounds {
   const regionCounts = new Map<string, number>()
@@ -51,70 +46,57 @@ function computeBounds(list: Campsite[]): FilterBounds {
     regions: [...regionCounts.entries()].map(([name, count]) => ({ name, count })).sort((a, b) => a.name.localeCompare(b.name)),
     maxDrive: Math.max(60, Math.ceil(Math.max(0, ...drives) / 15) * 15),
     maxCost: Math.max(500, Math.ceil(Math.max(0, ...costs) / 100) * 100),
+    costs,
   }
 }
 
 function checkedNote(list: Campsite[]): string {
   const dates = [...new Set(list.map((c) => c.availability.checked_at).filter((d): d is string => !!d))].sort()
-  if (dates.length === 0) return 'Availability has not been checked yet'
-  if (dates.length === 1) return `Availability checked on ${formatDate(dates[0])}`
-  return `Availability checked between ${formatDate(dates[0])} and ${formatDate(dates[dates.length - 1])}`
+  if (dates.length === 0) return 'Availability has not been checked yet.'
+  if (dates.length === 1) return `Availability checked on ${formatDate(dates[0])}.`
+  return `Availability checked between ${formatDate(dates[0])} and ${formatDate(dates[dates.length - 1])}.`
 }
 
 interface Props {
   state: ExplorerState
   setState: Dispatch<SetStateAction<ExplorerState>>
-  /** campsites after filters + sort (computed by App so the detail page can use the same order) */
+  /** campsites after filters + category + sort (computed by App so the detail page can use the same order) */
   results: Campsite[]
   selectedId: string | null
   setSelectedId: (id: string | null) => void
-  flyToken: number
-  setFlyToken: Dispatch<SetStateAction<number>>
   /** window scroll position, kept by App across route changes */
   scrollMemory: { current: number }
   dark: boolean
   onToggleDark: () => void
-  onOpenPhoto: (c: Campsite, index: number) => void
 }
 
-export function Explorer({
-  state,
-  setState,
-  results,
-  selectedId,
-  setSelectedId,
-  flyToken,
-  setFlyToken,
-  scrollMemory,
-  dark,
-  onToggleDark,
-  onOpenPhoto,
-}: Props) {
-  const { filters, sort, view, pane } = state
-  const [filtersOpen, setFiltersOpen] = useState(false)
-
+export function Explorer({ state, setState, results, selectedId, setSelectedId, scrollMemory, dark, onToggleDark }: Props) {
+  const { filters, sort, view, pane, cat } = state
+  const [filtersOpen, setFiltersOpenRaw] = useState(false)
+  const [filtersUsed, setFiltersUsed] = useState(false)
+  const setFiltersOpen = (o: boolean) => {
+    if (o) setFiltersUsed(true)
+    setFiltersOpenRaw(o)
+  }
+  const [hoveredId, setHoveredId] = useState<string | null>(null)
   const isSplit = useMediaQuery(MQ_SPLIT)
-  const hasSidebar = useMediaQuery(MQ_SIDEBAR)
-  const cardRefs = useRef(new Map<string, HTMLDivElement>())
-  const toolbarRef = useRef<HTMLDivElement>(null)
+  const isPhone = useMediaQuery(MQ_SHEET)
+  const saved = useSaved()
+  const headerRef = useRef<HTMLElement>(null)
 
   const bounds = useMemo(() => computeBounds(campsites), [])
   const nActive = activeFilterCount(filters)
 
   const setFilters = useCallback(
-    (u: Filters | ((f: Filters) => Filters)) =>
-      setState((s) => ({ ...s, filters: typeof u === 'function' ? u(s.filters) : u })),
+    (u: Filters | ((f: Filters) => Filters)) => setState((s) => ({ ...s, filters: typeof u === 'function' ? u(s.filters) : u })),
     [setState],
   )
-  const setSort = (sort: SortKey) => setState((s) => ({ ...s, sort }))
 
   useEffect(() => {
-    document.title = 'Summer Campsite Explorer'
+    document.title = 'Campsite explorer · Summer 2026/27'
   }, [])
 
   // Restore the scroll position from the last visit, then keep recording it.
-  // The listener is removed during the route change commit, before the browser clamps
-  // the scroll for the (shorter or longer) next page, so the stored value stays correct.
   useLayoutEffect(() => {
     window.scrollTo(0, scrollMemory.current)
     let frame = 0
@@ -129,13 +111,11 @@ export function Explorer({
     }
   }, [scrollMemory])
 
-  // Sticky offsets depend on the toolbar's real height.
+  // The sticky map and the phone map sit under the header: publish its real height.
   useLayoutEffect(() => {
-    const el = toolbarRef.current
+    const el = headerRef.current
     if (!el) return
-    const ro = new ResizeObserver(() =>
-      document.documentElement.style.setProperty('--toolbar-h', `${el.getBoundingClientRect().height}px`),
-    )
+    const ro = new ResizeObserver(() => document.documentElement.style.setProperty('--header-h', `${el.getBoundingClientRect().height}px`))
     ro.observe(el)
     return () => ro.disconnect()
   }, [])
@@ -145,237 +125,201 @@ export function Explorer({
     if (selectedId && !results.some((c) => c.id === selectedId)) setSelectedId(null)
   }, [results, selectedId, setSelectedId])
 
-  const selectFromMap = useCallback(
-    (c: Campsite) => {
-      setSelectedId(c.id)
-      const el = cardRefs.current.get(c.id)
-      if (el) {
-        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-        el.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
-      }
-    },
-    [setSelectedId],
-  )
-
-  const selectFromList = useCallback(
-    (c: Campsite) => {
-      setSelectedId(c.id)
-      setFlyToken((t) => t + 1)
-      if (!isSplit) setState((s) => ({ ...s, pane: 'map' }))
-    },
-    [isSplit, setSelectedId, setFlyToken, setState],
-  )
-
-  // Narrow screens: a card click switches to the map pane; bring the map into view.
-  // Skip the value present at mount so returning from a detail page keeps its scroll position.
-  const flyAtMount = useRef(flyToken)
+  const showMapFull = !isSplit && view === 'explore' && pane === 'map'
+  // Phone map is a full-screen layer: stop the page behind it from scrolling.
   useEffect(() => {
-    if (isSplit || pane !== 'map' || !flyToken || flyToken === flyAtMount.current) return
-    document.querySelector('.map-pane')?.scrollIntoView({ block: 'start' })
-  }, [flyToken, pane, isSplit])
+    if (!showMapFull) return
+    const prev = document.documentElement.style.overflow
+    document.documentElement.style.overflow = 'hidden'
+    return () => {
+      document.documentElement.style.overflow = prev
+    }
+  }, [showMapFull])
 
-  const toggleStatus = (s: AvailabilityStatus) =>
-    setFilters((f) => ({ ...f, statuses: f.statuses.length === 1 && f.statuses[0] === s ? [] : [s] }))
+  const setPane = (p: 'list' | 'map') => {
+    setState((s) => ({ ...s, pane: p }))
+    if (p === 'list') setSelectedId(null)
+  }
+  const clear = () => setState((s) => ({ ...s, filters: EMPTY_FILTERS, cat: 'all' }))
 
-  const clear = () => setFilters(EMPTY_FILTERS)
-
-  const filtersPanel = (showTitle: boolean) => (
-    <FiltersPanel filters={filters} bounds={bounds} onChange={setFilters} onClear={clear} showTitle={showTitle} />
+  const map = (
+    <MapView campsites={results} selectedId={selectedId} hoveredId={hoveredId} arrive={filters.arrive} dark={dark} onSelect={setSelectedId} />
   )
+
+  const catLabel = cat !== 'all' ? categoryOf(cat).label : null
+  const summary = [
+    `${results.length} campsite${results.length === 1 ? '' : 's'}`,
+    filters.arrive ? `for ${stayLabel(filters.arrive)}` : null,
+    catLabel ? `in ${catLabel}` : null,
+  ]
+    .filter(Boolean)
+    .join(' ')
 
   const list =
     results.length === 0 ? (
-      <Flex direction="column" align="center" gap="3" className="empty">
-        <Text color="gray">No campsites match these filters.</Text>
-        <Button variant="soft" onClick={clear}>
-          Clear filters
-        </Button>
-      </Flex>
+      <div className="py-20">
+        <h2 className="text-section font-semibold">No exact matches</h2>
+        <p className="mt-2 text-muted-foreground">Try changing or removing some of your filters or the category.</p>
+        <button type="button" onClick={clear} className="mt-6 h-12 rounded-lg border border-foreground px-6 font-semibold hover:bg-muted">
+          Remove all filters
+        </button>
+      </div>
     ) : (
-      <div className="card-grid">
-        {results.map((c, i) => (
-          <CampCard
-            key={c.id}
-            ref={(el) => {
-              if (el) cardRefs.current.set(c.id, el)
-              else cardRefs.current.delete(c.id)
-            }}
-            c={c}
-            selected={c.id === selectedId}
-            onSelect={selectFromList}
-            onOpenPhoto={onOpenPhoto}
-            priority={i === 0}
-          />
-        ))}
+      <div className="@container">
+        <div className="grid grid-cols-1 gap-x-6 gap-y-10 @min-[540px]:grid-cols-2 @min-[860px]:grid-cols-3 @min-[1180px]:grid-cols-4 @min-[1560px]:grid-cols-5">
+          {results.map((c, i) => (
+            <CampCard key={c.id} c={c} arrive={filters.arrive} priority={i < 2} onHover={isSplit ? setHoveredId : undefined} highlighted={c.id === selectedId} />
+          ))}
+        </div>
       </div>
     )
 
-  const map = (
-    <MapView campsites={results} selectedId={selectedId} flyToken={flyToken} dark={dark} onSelect={selectFromMap} />
+  const toolbar = (
+    <div className="flex items-center justify-between gap-4 pb-6">
+      <p className="min-w-0 text-body font-semibold" aria-live="polite">
+        {summary}
+        {(nActive > 0 || cat !== 'all') && (
+          <button type="button" onClick={clear} className="ml-3 font-semibold underline underline-offset-4">
+            Clear
+          </button>
+        )}
+      </p>
+      <label className="flex shrink-0 items-center gap-2 text-sm">
+        <span className="sr-only">Sort by</span>
+        <NativeSelect value={sort} onChange={(e) => setState((s) => ({ ...s, sort: e.target.value as SortKey }))} className="[&_select]:border-transparent [&_select]:bg-transparent [&_select]:pr-8 [&_select]:text-right [&_select]:text-sm [&_select]:font-semibold [&_select]:hover:bg-muted md:[&_select]:text-base">
+          {SORTS.map((s) => (
+            <NativeSelectOption key={s.key} value={s.key}>
+              {s.label}
+            </NativeSelectOption>
+          ))}
+        </NativeSelect>
+      </label>
+    </div>
   )
-
-  // One segmented control: on narrow screens it also switches between list and map.
-  const viewValue = view === 'table' ? 'table' : isSplit ? 'explore' : pane
-  const onViewChange = (v: string) =>
-    setState((s) =>
-      v === 'table' ? { ...s, view: 'table' } : { ...s, view: 'explore', pane: v === 'map' ? 'map' : v === 'list' ? 'list' : s.pane },
-    )
 
   return (
     <>
-      <Header campsites={campsites} dark={dark} onToggleDark={onToggleDark} onStatusClick={toggleStatus} />
+      <Header
+        ref={headerRef}
+        q={filters.q}
+        onQ={(q) => setFilters((f) => ({ ...f, q }))}
+        arrive={filters.arrive}
+        onOpenFilters={() => setFiltersOpen(true)}
+        filtersActive={nActive > 0}
+        cat={cat}
+        onCat={(k) => setState((s) => ({ ...s, cat: k }))}
+        savedCount={saved.size}
+        dark={dark}
+        onToggleDark={onToggleDark}
+        compareHref={hashFromState({ ...state, view: view === 'table' ? 'explore' : 'table' })}
+      />
 
       {usingSample && (
-        <Box px={{ initial: '4', md: '5' }} pt="3" className="page-width">
-          <Callout.Root color="amber" size="1">
-            <Callout.Icon>
-              <InfoCircledIcon />
-            </Callout.Icon>
-            <Callout.Text>Sample data only. The real campsite research is not loaded yet.</Callout.Text>
-          </Callout.Root>
-        </Box>
+        <p className="mx-auto max-w-[var(--page-max)] px-4 pt-4 text-sm text-muted-foreground md:px-10">
+          Sample data only. The real campsite research is not loaded yet.
+        </p>
       )}
 
-      <div className="toolbar" ref={toolbarRef}>
-        <Flex className="page-width" px={{ initial: '4', md: '5' }} py="3" gap="3" align="center" wrap="wrap">
-          <Box className="toolbar__search">
-            <TextField.Root
-              size={{ initial: '3', md: '2' }}
-              placeholder="Search name, region, hikes, tags…"
-              value={filters.q}
-              onChange={(e) => setFilters((f) => ({ ...f, q: e.target.value }))}
-              aria-label="Search campsites"
-            >
-              <TextField.Slot>
-                <MagnifyingGlassIcon />
-              </TextField.Slot>
-              {filters.q && (
-                <TextField.Slot>
-                  <IconButton size="1" variant="ghost" color="gray" aria-label="Clear search" onClick={() => setFilters((f) => ({ ...f, q: '' }))}>
-                    <Cross2Icon />
-                  </IconButton>
-                </TextField.Slot>
-              )}
-            </TextField.Root>
-          </Box>
-
-          {!hasSidebar && (
-            <Button variant="soft" color="gray" size={{ initial: '3', md: '2' }} className="toolbar__filters" onClick={() => setFiltersOpen(true)}>
-              <MixerHorizontalIcon /> Filters
-              {nActive > 0 && (
-                <Badge variant="solid" radius="full" size="1">
-                  {nActive}
-                </Badge>
-              )}
-            </Button>
-          )}
-
-          {view === 'explore' && (
-            <Flex align="center" gap="2" className="toolbar__sort">
-              <Text size="2" color="gray" className="hide-xs">
-                Sort
-              </Text>
-              <Select.Root value={sort} onValueChange={(v) => setSort(v as SortKey)} size={{ initial: '3', md: '2' }}>
-                <Select.Trigger aria-label="Sort by" />
-                <Select.Content>
-                  {SORTS.map((s) => (
-                    <Select.Item key={s.key} value={s.key}>
-                      {s.label}
-                    </Select.Item>
-                  ))}
-                </Select.Content>
-              </Select.Root>
-            </Flex>
-          )}
-
-          <SegmentedControl.Root value={viewValue} onValueChange={onViewChange} aria-label="View" className="toolbar__view" size={{ initial: '3', md: '2' }}>
-            {isSplit ? (
-              <SegmentedControl.Item value="explore">Map + list</SegmentedControl.Item>
-            ) : (
-              <>
-                <SegmentedControl.Item value="list">List</SegmentedControl.Item>
-                <SegmentedControl.Item value="map">Map</SegmentedControl.Item>
-              </>
-            )}
-            <SegmentedControl.Item value="table">Compare</SegmentedControl.Item>
-          </SegmentedControl.Root>
-
-          <Flex align="center" gap="2" className="toolbar__count">
-            <Text size="2" weight="medium" aria-live="polite">
-              {results.length} of {campsites.length} shown
-            </Text>
-            {nActive > 0 && (
-              <Button size="1" variant="ghost" onClick={clear}>
-                Clear filters
-              </Button>
-            )}
-          </Flex>
-        </Flex>
-      </div>
-
-      <main className={`layout page-width${hasSidebar ? ' layout--sidebar' : ''} layout--${view}`}>
-        {hasSidebar && <aside className="sidebar">{filtersPanel(true)}</aside>}
-
+      <main id="results" className="scroll-mt-[var(--header-h)]">
         {view === 'table' ? (
-          <section className="table-pane" aria-label="Comparison table">
-            <CompareTable campsites={results} />
+          <section className="mx-auto max-w-[var(--page-max)] px-4 py-6 md:px-10" aria-label="Compare campsites">
+            <div className="flex flex-wrap items-baseline justify-between gap-4 pb-4">
+              <h1 className="text-title font-bold">Compare campsites</h1>
+              <a href={hashFromState({ ...state, view: "explore" })} className="inline-flex h-11 items-center font-semibold underline underline-offset-4">
+                Back to photos
+              </a>
+            </div>
+            <p className="pb-4 text-muted-foreground">{summary}. Tap a column to sort. Prices are for 2 nights for 8 adults and 3 children.</p>
+            <Suspense fallback={<p className="py-16 text-center text-muted-foreground">Loading table…</p>}>
+              <CompareTable campsites={results} arrive={filters.arrive} />
+            </Suspense>
           </section>
         ) : isSplit ? (
-          <>
-            <section className="list-pane" aria-label="Campsite list">
+          <div className="mx-auto flex max-w-[var(--page-max)]">
+            <section className="min-w-0 flex-[1_1_60%] px-10 pt-6 pb-16" aria-label="Campsite list">
+              {toolbar}
               {list}
             </section>
-            <section className="map-pane" aria-label="Map">
+            <aside
+              className="sticky top-[var(--header-h)] h-[calc(100dvh-var(--header-h))] flex-[1_1_40%] self-start"
+              aria-label="Map"
+            >
               {map}
-            </section>
-          </>
-        ) : pane === 'list' ? (
-          <section className="list-pane" aria-label="Campsite list">
-            {list}
+            </aside>
+          </div>
+        ) : showMapFull ? (
+          <section className="fixed inset-x-0 top-[var(--header-h)] bottom-0 z-20" aria-label="Map">
+            {map}
           </section>
         ) : (
-          <section className="map-pane map-pane--mobile" aria-label="Map">
-            {map}
+          <section className="mx-auto max-w-[var(--page-max)] px-6 pt-5 pb-28 md:px-10" aria-label="Campsite list">
+            {toolbar}
+            {list}
           </section>
         )}
       </main>
 
-      <footer className="site-footer page-width">
-        <Text as="p" size="2" color="gray">
-          {checkedNote(campsites)}; confirm on the booking site before booking.
-        </Text>
-        <Text as="p" size={{ initial: '2', md: '1' }} color="gray" mt="1">
-          Map data &copy;{' '}
-          <Link href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" size={{ initial: '2', md: '1' }}>
-            OpenStreetMap
-          </Link>{' '}
-          contributors. Costs are estimates for 8 adults + 3 children, 2 nights, tent sites.
-        </Text>
-      </footer>
+      {!showMapFull && (
+        <footer className="border-t bg-muted">
+          <div className="mx-auto flex max-w-[var(--page-max)] flex-col gap-1 px-6 py-8 pb-28 text-sm text-muted-foreground md:px-10 lg:pb-8">
+            <p>
+              Prices are for 8 adults and 3 children on tent sites for 2 nights, at any time from 25 Dec 2026 to 5 Jan 2027, leaving from Christchurch.
+            </p>
+            <p>{checkedNote(campsites)} Confirm on the booking site before you book.</p>
+            <p>
+              Map data &copy;{' '}
+              <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+                OpenStreetMap
+              </a>{' '}
+              contributors.
+            </p>
+            <div className="mt-3 flex items-center gap-4 md:hidden">
+              <a href={hashFromState({ ...state, view: view === 'table' ? 'explore' : 'table' })} className="flex h-11 items-center font-semibold text-foreground underline underline-offset-4">
+                {view === 'table' ? 'Back to photos' : 'Compare in a table'}
+              </a>
+              <ThemeButton dark={dark} onToggle={onToggleDark} className="-ml-2" />
+            </div>
+          </div>
+        </footer>
+      )}
 
-      <Dialog.Root open={filtersOpen && !hasSidebar} onOpenChange={setFiltersOpen}>
-        <Dialog.Content className="filter-sheet" maxWidth="440px" aria-describedby={undefined}>
-          <Flex justify="between" align="center" className="sheet__head">
-            <Dialog.Title size="4" mb="0">
-              Filter campsites
-            </Dialog.Title>
-            <Dialog.Close>
-              <IconButton variant="soft" color="gray" size="3" aria-label="Close filters">
-                <Cross2Icon width="20" height="20" />
-              </IconButton>
-            </Dialog.Close>
-          </Flex>
-          <div className="sheet__body">{filtersPanel(false)}</div>
-          <Flex justify="between" align="center" gap="3" className="sheet__foot">
-            <Button variant="soft" color="gray" size="3" onClick={clear} disabled={nActive === 0}>
-              Clear all{nActive ? ` (${nActive})` : ''}
-            </Button>
-            <Dialog.Close>
-              <Button size="3">Show {results.length} result{results.length === 1 ? '' : 's'}</Button>
-            </Dialog.Close>
-          </Flex>
-        </Dialog.Content>
-      </Dialog.Root>
+      {!isSplit && view === 'explore' && (
+        <button
+          type="button"
+          onClick={() => setPane(pane === 'map' ? 'list' : 'map')}
+          className={cn(
+            'fixed bottom-safe left-1/2 z-40 flex h-12 -translate-x-1/2 items-center gap-2 rounded-full bg-inverse px-5 text-sm font-semibold text-inverse-foreground shadow-float',
+            'transition-transform duration-(--motion-duration-fast) ease-standard hover:scale-105 active:scale-95',
+          )}
+        >
+          {pane === 'map' ? (
+            <>
+              List <List className="size-4" />
+            </>
+          ) : (
+            <>
+              Map <MapIcon className="size-4" />
+            </>
+          )}
+        </button>
+      )}
+
+      {filtersUsed && (
+        <Suspense fallback={null}>
+          <FiltersDialog
+            open={filtersOpen}
+            onOpenChange={setFiltersOpen}
+            sheet={isPhone}
+            filters={filters}
+            bounds={bounds}
+            campsites={campsites}
+            onChange={setFilters}
+            onClear={() => setFilters(EMPTY_FILTERS)}
+            activeCount={nActive}
+            resultCount={results.length}
+          />
+        </Suspense>
+      )}
     </>
   )
 }

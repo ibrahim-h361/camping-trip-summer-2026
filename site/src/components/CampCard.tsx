@@ -1,120 +1,80 @@
-import { forwardRef } from 'react'
-import { Box, Button, Card, Flex, Heading, Inset, Text } from '@radix-ui/themes'
-import { ClockIcon, ImageIcon } from '@radix-ui/react-icons'
+import { Star } from 'lucide-react'
 import type { Campsite } from '../types'
-import { formatCost, formatDrive } from '../lib/format'
-import { SafeImage } from './SafeImage'
+import { cn } from '@/lib/utils'
+import { availabilityLine, cardFeatures, driveShort, formatCost, formatRating, perNight, ratingOf, sitesShort, tripCost, type Tone } from '../lib/format'
 import { campHref } from '../lib/urlState'
-import { AmenityChips, KidBadge, StatusBadge } from './Badges'
+import { PhotoCarousel } from './PhotoCarousel'
+import { SaveButton } from './SaveButton'
+
+export const toneClass: Record<Tone, string> = {
+  good: 'text-primary',
+  plain: 'text-foreground',
+  muted: 'text-muted-foreground',
+}
 
 interface Props {
   c: Campsite
-  selected: boolean
-  onSelect: (c: Campsite) => void
-  onOpenPhoto: (c: Campsite, index: number) => void
-  /** The first card's photo is the page's largest paint on phones: load it at once. */
+  arrive: string | null
+  highlighted?: boolean
+  onHover?: (id: string | null) => void
+  /** The first cards' photos are the page's largest paint on phones: load them at once. */
   priority?: boolean
 }
 
-export const CampCard = forwardRef<HTMLDivElement, Props>(function CampCard(
-  { c, selected, onSelect, onOpenPhoto, priority = false },
-  ref,
-) {
-  const drive = formatDrive(c)
-  const cost = formatCost(c.cost?.estimated_total_for_trip, c.cost?.currency)
-  const photo = c.photos[0]
+/** Price as people read it: "$380 total · $190 night", or "Price on request". */
+export function PriceLine({ c, className }: { c: Campsite; className?: string }) {
+  const total = formatCost(tripCost(c), c.cost?.currency)
+  const night = formatCost(perNight(c), c.cost?.currency)
+  if (!total) return <p className={cn('text-muted-foreground', className)}>Price on request</p>
+  return (
+    <p className={className}>
+      <span className="font-semibold">{total} total</span>
+      {night && <span className="text-muted-foreground"> · {night} night</span>}
+    </p>
+  )
+}
+
+export function CampCard({ c, arrive, highlighted, onHover, priority = false, layout = 'grid' }: Props & { layout?: 'grid' | 'row' }) {
+  const href = campHref(c.id)
+  const rating = ratingOf(c)
+  const status = availabilityLine(c, arrive)
+  const sub = [c.region, driveShort(c)].filter(Boolean).join(' · ')
+  const facts = [sitesShort(c), ...cardFeatures(c)].filter(Boolean).join(' · ')
+  const row = layout === 'row'
 
   return (
-    <Card
-      ref={ref}
-      className="camp-card"
-      data-selected={selected || undefined}
-      size="2"
-      onClick={() => onSelect(c)}
-      onKeyDown={(e) => {
-        if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
-          e.preventDefault()
-          onSelect(c)
-        }
-      }}
-      tabIndex={0}
-      aria-label={`${c.name}. Show on map`}
+    <article
+      className={cn('group/card relative flex', row ? 'flex-row items-center gap-3' : 'flex-col gap-3')}
+      onMouseEnter={() => onHover?.(c.id)}
+      onMouseLeave={() => onHover?.(null)}
+      data-highlighted={highlighted || undefined}
     >
-      <Inset clip="padding-box" side="top" pb="current">
-        <button
-          type="button"
-          className="camp-card__photo"
-          aria-label={photo ? `Open photo of ${c.name}` : `No photo for ${c.name}`}
-          disabled={!photo}
-          onClick={(e) => {
-            e.stopPropagation()
-            if (photo) onOpenPhoto(c, 0)
-          }}
-        >
-          <SafeImage
-            src={photo?.url}
-            alt={c.name}
-            className="camp-card__img"
-            sizes="(max-width: 639px) 100vw, 400px"
-            loading={priority ? 'eager' : 'lazy'}
-            fetchPriority={priority ? 'high' : undefined}
-          />
-          {c.photos.length > 1 && (
-            <span className="camp-card__photo-count">
-              <ImageIcon /> {c.photos.length}
+      <PhotoCarousel
+        photos={c.photos}
+        alt={c.name}
+        href={href}
+        priority={priority}
+        sizes={row ? '128px' : '(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 400px'}
+        className={row ? 'aspect-square w-32 shrink-0 rounded-lg' : 'aspect-square rounded-xl sm:aspect-[20/19]'}
+      >
+        {!row && <SaveButton id={c.id} name={c.name} />}
+      </PhotoCarousel>
+
+      <a href={href} className="flex min-w-0 flex-1 flex-col text-body outline-none focus-visible:underline">
+        <span className="flex items-start justify-between gap-2">
+          <span className="truncate font-semibold">{c.name}</span>
+          {rating != null && (
+            <span className="flex shrink-0 items-center gap-1" aria-label={`Rated ${formatRating(rating)} out of 5`}>
+              <Star className="size-3 fill-foreground" strokeWidth={0} aria-hidden />
+              {formatRating(rating)}
             </span>
           )}
-        </button>
-      </Inset>
-
-      <Flex direction="column" gap="2">
-        <Flex justify="between" align="start" gap="2">
-          <Box minWidth="0">
-            <Heading as="h3" size="3" className="clamp-2">
-              {c.name}
-            </Heading>
-            <Text as="p" size={{ initial: '2', md: '1' }} color="gray">
-              {[c.region, c.type].filter(Boolean).join(' · ') || 'Region not listed'}
-            </Text>
-          </Box>
-          <StatusBadge status={c.availability.status} />
-        </Flex>
-
-        <Flex justify="between" align="end" gap="3" wrap="wrap">
-          <Flex direction="column" gap="1">
-            <Text size={{ initial: '2', md: '1' }} color="gray">
-              Drive from Christchurch
-            </Text>
-            <Flex align="center" gap="1">
-              <ClockIcon />
-              <Text size="2" weight="medium">
-                {drive ?? 'Not known'}
-              </Text>
-            </Flex>
-          </Flex>
-          <Flex direction="column" gap="1" align="end">
-            <Text size={{ initial: '2', md: '1' }} color="gray">
-              Est. trip cost
-            </Text>
-            <Text size="4" weight="bold" className="tabular">
-              {cost ?? '—'}
-            </Text>
-          </Flex>
-        </Flex>
-
-        <Flex gap="2" wrap="wrap" align="center">
-          <KidBadge c={c} />
-        </Flex>
-        <AmenityChips c={c} />
-
-        <Flex justify="end" mt="1">
-          <Button asChild size="2" variant="soft">
-            <a href={campHref(c.id)} onClick={(e) => e.stopPropagation()}>
-              View details
-            </a>
-          </Button>
-        </Flex>
-      </Flex>
-    </Card>
+        </span>
+        {sub && <span className="truncate text-muted-foreground">{sub}</span>}
+        {facts && <span className="truncate text-muted-foreground">{facts}</span>}
+        <span className={cn('truncate', toneClass[status.tone])}>{status.text}</span>
+        <PriceLine c={c} className="mt-1.5 truncate" />
+      </a>
+    </article>
   )
-})
+}

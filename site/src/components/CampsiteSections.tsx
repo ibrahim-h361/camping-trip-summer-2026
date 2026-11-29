@@ -1,436 +1,588 @@
-import type { ReactNode } from 'react'
-import { Badge, Box, Button, Callout, DataList, Flex, Grid, Heading, Link, Table, Text } from '@radix-ui/themes'
-import { CheckCircledIcon, CrossCircledIcon, ExternalLinkIcon, InfoCircledIcon } from '@radix-ui/react-icons'
+import { useState, type ComponentType, type ReactNode } from 'react'
+import {
+  Anchor,
+  Baby,
+  Bike,
+  CalendarX,
+  Car,
+  Check,
+  Coffee,
+  CookingPot,
+  Dog,
+  Droplet,
+  Flame,
+  Grid2x2,
+  Mountain,
+  Plug,
+  Recycle,
+  Sailboat,
+  Shell,
+  ShowerHead,
+  Star,
+  Store,
+  Tent,
+  Toilet,
+  TreePine,
+  Truck,
+  Tv,
+  Umbrella,
+  Utensils,
+  WashingMachine,
+  Waves,
+  Wifi,
+  type LucideProps,
+} from 'lucide-react'
 import type { Campsite } from '../types'
-import { formatCost, formatDate, formatDrive, isSafeUrl } from '../lib/format'
+import { cn } from '@/lib/utils'
+import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog'
+import {
+  availabilityLine,
+  driveSentence,
+  formatCost,
+  formatDate,
+  formatRating,
+  hasBoatHire,
+  isBeach,
+  isForest,
+  isLake,
+  isMountain,
+  isSafeUrl,
+  perNight,
+  ratingOf,
+  tripCost,
+  windowFor,
+} from '../lib/format'
 import { SafeImage } from './SafeImage'
-import { BADGE_SIZE, StatusBadge } from './Badges'
+import { DateGrid } from './DateGrid'
+import { toneClass } from './CampCard'
 
-// Building blocks of the campsite detail page. Each one tolerates null / empty data.
+type Icon = ComponentType<LucideProps>
 
-export function Section({ title, children, id }: { title: string; children: ReactNode; id?: string }) {
+// Building blocks of the campsite detail page. Each one hides itself (or says so in words) when data is missing.
+
+export function Section({ title, children, className, id }: { title?: string; children: ReactNode; className?: string; id?: string }) {
   return (
-    <Box asChild>
-      <section className="detail-section" aria-labelledby={id}>
-        <Heading as="h2" size="4" mb="3" id={id}>
+    <section className={cn('border-b py-8 last:border-0 md:py-10', className)} aria-labelledby={title ? id : undefined}>
+      {title && (
+        <h2 id={id} className="mb-6 text-section font-semibold">
           {title}
-        </Heading>
-        {children}
-      </section>
-    </Box>
+        </h2>
+      )}
+      {children}
+    </section>
   )
 }
 
-export const Missing = ({ children = 'Not known' }: { children?: ReactNode }) => (
-  <Text size="2" color="gray">
-    {children}
-  </Text>
-)
-
-function ExtLink({ href, children }: { href: string | null; children: ReactNode }) {
-  if (!isSafeUrl(href)) return <>{children}</>
+function ExtLink({ href, children, className }: { href: string | null; children: ReactNode; className?: string }) {
+  if (!isSafeUrl(href)) return <span className={className}>{children}</span>
   return (
-    <Link href={href} target="_blank" rel="noopener noreferrer">
+    <a href={href} target="_blank" rel="noopener noreferrer" className={cn('underline underline-offset-4', className)}>
       {children}
-    </Link>
+    </a>
   )
 }
 
 function hostname(u: string) {
   try {
     const url = new URL(u)
-    return url.hostname.replace(/^www\./, '') + url.pathname.replace(/\/$/, '')
+    return url.hostname.replace(/^www\./, '')
   } catch {
     return u
   }
 }
 
-export function Gallery({ c, onOpenPhoto }: { c: Campsite; onOpenPhoto: (c: Campsite, index: number) => void }) {
-  if (c.photos.length === 0) {
-    return <SafeImage src={null} alt={c.name} className="gallery__img gallery__img--empty" placeholderLabel="No photos yet" />
-  }
+const join = (xs: (string | null | undefined | false)[]) => xs.filter(Boolean).join(' · ')
+
+// ---------- photos ----------
+
+/** Desktop photo grid: 1 big + up to 4 small, adapting to how many photos exist. */
+export function PhotoGrid({ c, onOpenPhoto }: { c: Campsite; onOpenPhoto: (c: Campsite, index: number) => void }) {
   const shown = c.photos.slice(0, 5)
+  const n = shown.length
+  if (n === 0) return <SafeImage src={null} alt={c.name} className="h-[clamp(280px,40vw,480px)] w-full rounded-xl" placeholderLabel="No photos yet" />
+  const layout = n === 1 ? 'grid-cols-1' : n === 2 ? 'grid-cols-2' : 'grid-cols-4 grid-rows-2'
+  const cell = (i: number) => {
+    if (n <= 2) return ''
+    if (i === 0) return 'col-span-2 row-span-2'
+    if (n === 3) return 'col-span-2'
+    if (n === 4 && i === 3) return 'col-span-2'
+    return ''
+  }
   return (
-    <Box
-      className={`gallery${shown.length === 1 ? ' gallery--single' : ''}`}
-      // data-driven: how many thumbnails sit beside the lead photo
-      style={{ ['--thumbs' as string]: Math.max(1, shown.length - 1), ['--thumb-cols' as string]: Math.max(3, shown.length - 1) }}
-    >
+    <div className={cn('relative grid h-[clamp(280px,40vw,480px)] w-full gap-2 overflow-hidden rounded-xl', layout)}>
       {shown.map((p, i) => (
         <button
           key={p.url + i}
           type="button"
-          className={`gallery__item${i === 0 ? ' gallery__item--lead' : ''}`}
           onClick={() => onOpenPhoto(c, i)}
+          className={cn('group/ph relative min-h-0 overflow-hidden', cell(i))}
           aria-label={`Open photo ${i + 1} of ${c.photos.length}`}
         >
           <SafeImage
             src={p.url}
             alt={`${c.name}, photo ${i + 1}`}
-            className="gallery__img"
+            className="size-full transition-[filter] duration-(--motion-duration-fast) group-hover/ph:brightness-90"
             loading={i === 0 ? 'eager' : 'lazy'}
             fetchPriority={i === 0 ? 'high' : undefined}
-            sizes={i === 0 ? '(max-width: 767px) 100vw, 800px' : '(max-width: 767px) 33vw, 400px'}
+            sizes={i === 0 ? '(max-width: 1120px) 50vw, 560px' : '280px'}
           />
         </button>
       ))}
-    </Box>
+      <button
+        type="button"
+        onClick={() => onOpenPhoto(c, 0)}
+        className="absolute right-6 bottom-6 flex h-11 items-center gap-2 rounded-lg border border-foreground bg-background px-4 text-sm font-semibold hover:bg-muted"
+      >
+        <Grid2x2 className="size-4" />
+        Show all photos
+      </button>
+    </div>
   )
 }
 
-export function BookingButtons({ c, size = '3', bar = false }: { c: Campsite; size?: '2' | '3'; bar?: boolean }) {
+// ---------- title + summary ----------
+
+export function RatingLine({ c, className }: { c: Campsite; className?: string }) {
+  const r = ratingOf(c)
   return (
-    <Flex gap={bar ? '2' : '3'} wrap={bar ? 'nowrap' : 'wrap'} align="center" className={bar ? 'booking-bar__buttons' : undefined}>
-      {isSafeUrl(c.booking?.url) ? (
-        <Button asChild size={size}>
-          <a href={c.booking!.url!} target="_blank" rel="noopener noreferrer">
-            {bar ? 'Check & book' : 'Book / check availability'} <ExternalLinkIcon />
-          </a>
-        </Button>
-      ) : (
-        <Button size={size} disabled>
-          No booking link
-        </Button>
+    <p className={cn('flex flex-wrap items-center gap-x-1 text-body', className)}>
+      {r != null && (
+        <>
+          <Star className="size-3.5 fill-foreground" strokeWidth={0} aria-hidden />
+          <span className="font-semibold">{formatRating(r)}</span>
+          <span aria-hidden>·</span>
+        </>
       )}
-      {isSafeUrl(c.website) && c.website !== c.booking?.url && (
-        <Button asChild size={size} variant="soft">
-          <a href={c.website} target="_blank" rel="noopener noreferrer">
-            Website <ExternalLinkIcon />
-          </a>
-        </Button>
-      )}
-    </Flex>
+      <span className="font-semibold underline underline-offset-4">{c.region ?? 'South Island'}</span>
+    </p>
   )
 }
 
-const LABEL_W = '140px'
-
-export function CostSection({ c }: { c: Campsite }) {
+export function Summary({ c }: { c: Campsite }) {
+  const kind = c.type ?? 'Campsite'
+  const tents = c.site_types.some((s) => /tent|non-?powered/i.test(s)) ? 'Tent sites' : c.site_types[0]
   return (
-    <Section title="Cost" id="sec-cost">
-      <DataList.Root size="2">
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Est. trip total</DataList.Label>
-          <DataList.Value>
-            <Text weight="bold" size="5">
-              {formatCost(c.cost?.estimated_total_for_trip, c.cost?.currency) ?? <Missing />}
-            </Text>
-          </DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Tent site rate</DataList.Label>
-          <DataList.Value>{c.cost?.tent_site_per_night ?? <Missing />}</DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Estimate basis</DataList.Label>
-          <DataList.Value>{c.cost?.estimate_basis ?? <Missing />}</DataList.Value>
-        </DataList.Item>
-        {c.cost?.notes && (
-          <DataList.Item>
-            <DataList.Label minWidth={LABEL_W}>Notes</DataList.Label>
-            <DataList.Value>{c.cost.notes}</DataList.Value>
-          </DataList.Item>
-        )}
-      </DataList.Root>
+    <Section className="pt-6 md:pt-8 lg:pt-0">
+      <h2 className="text-section font-semibold">{c.region ? `${kind} in ${c.region}` : kind}</h2>
+      <p className="mt-1 text-body text-muted-foreground">
+        {join([
+          c.sites_needed != null && `${c.sites_needed} site${c.sites_needed === 1 ? '' : 's'} for your group of 11`,
+          tents,
+          c.max_people_per_site != null && `up to ${c.max_people_per_site} people a site`,
+        ])}
+      </p>
     </Section>
   )
 }
 
-export function AvailabilitySection({ c }: { c: Campsite }) {
+// ---------- highlights ----------
+
+function Row({ icon: I, title, sub }: { icon: Icon; title: string; sub?: string | null }) {
   return (
-    <Section title="Availability (25 Dec – 5 Jan)" id="sec-availability">
-      <DataList.Root size="2">
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Status</DataList.Label>
-          <DataList.Value>
-            <StatusBadge status={c.availability.status} />
-          </DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Detail</DataList.Label>
-          <DataList.Value>{c.availability.detail ?? <Missing />}</DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Checked</DataList.Label>
-          <DataList.Value>{formatDate(c.availability.checked_at) ?? <Missing />}</DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>How checked</DataList.Label>
-          <DataList.Value>{c.availability.how_checked ?? <Missing />}</DataList.Value>
-        </DataList.Item>
-      </DataList.Root>
+    <li className="flex gap-6">
+      <I className="mt-0.5 size-6 shrink-0" strokeWidth={1.5} aria-hidden />
+      <div>
+        <p className="font-semibold">{title}</p>
+        {sub && <p className="text-body text-muted-foreground">{sub}</p>}
+      </div>
+    </li>
+  )
+}
+
+export function Highlights({ c }: { c: Campsite }) {
+  const rows: { icon: Icon; title: string; sub?: string | null }[] = []
+  const kid = c.kid_friendly?.rating
+  if (kid === 'great' || kid === 'good') rows.push({ icon: Baby, title: kid === 'great' ? 'Great for kids' : 'Good for kids', sub: c.kid_friendly?.why })
+  if (hasBoatHire(c)) {
+    const w = c.water_activities.find((x) => /kayak|canoe|boat|paddle|hire/i.test(`${x.activity} ${x.details ?? ''}`))
+    rows.push({ icon: Sailboat, title: 'Kayaks and boats', sub: w ? join([w.activity, w.where]) : null })
+  }
+  if (isLake(c)) rows.push({ icon: Waves, title: 'By a lake', sub: c.water_activities.find((w) => /swim/i.test(w.activity))?.where ?? null })
+  else if (isBeach(c)) rows.push({ icon: Shell, title: 'Near the beach or coast', sub: null })
+  else if (isForest(c)) rows.push({ icon: TreePine, title: 'In the forest', sub: null })
+  else if (isMountain(c)) rows.push({ icon: Mountain, title: 'In the mountains', sub: null })
+  const drive = driveSentence(c)
+  if (drive) rows.push({ icon: Car, title: drive, sub: 'By car, leaving from Christchurch' })
+  if (c.dogs_allowed === true) rows.push({ icon: Dog, title: 'Dogs allowed', sub: null })
+  if (c.availability.status === 'first-come') rows.push({ icon: CalendarX, title: 'No bookings', sub: 'First come, first served. Arrive early.' })
+  if (!rows.length) return null
+  return (
+    <Section>
+      <ul className="flex flex-col gap-6">
+        {rows.slice(0, 5).map((r) => (
+          <Row key={r.title} {...r} />
+        ))}
+      </ul>
     </Section>
   )
 }
 
-export function SitesSection({ c }: { c: Campsite }) {
-  const contact = [c.booking?.method, c.booking?.phone, c.booking?.email].filter(Boolean).join(' · ')
+// ---------- availability + booking ----------
+
+const WINDOW_NOTE = { free: 'Free', 'on-request': 'Ask', full: 'Full', unknown: '' } as const
+
+export function ArrivalPicker({ c, arrive, onArrive }: { c: Campsite; arrive: string | null; onArrive: (d: string | null) => void }) {
+  const hasWindows = c.availability.two_night_windows.length > 0
   return (
-    <Section title="Getting there & sites" id="sec-sites">
-      <DataList.Root size="2">
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Drive from Chch</DataList.Label>
-          <DataList.Value>
-            {formatDrive(c) ?? <Missing />}
-            {c.drive_from_christchurch?.source && (
-              <Text color="gray" size="2">
-                &nbsp;({c.drive_from_christchurch.source})
-              </Text>
+    <DateGrid
+      label="Arrival date"
+      value={arrive}
+      onChange={onArrive}
+      note={hasWindows ? (d) => WINDOW_NOTE[windowFor(c, d)] || null : undefined}
+      isUnavailable={(d) => windowFor(c, d) === 'full'}
+    />
+  )
+}
+
+export function AvailabilitySection({ c, arrive, onArrive }: { c: Campsite; arrive: string | null; onArrive: (d: string | null) => void }) {
+  const line = availabilityLine(c, arrive)
+  return (
+    <Section title="Your 2 nights" id="sec-dates">
+      <p className={cn('text-body font-semibold', toneClass[line.tone])}>{line.text}</p>
+      {c.availability.detail && <p className="mt-2 text-body text-muted-foreground">{c.availability.detail}</p>}
+      <div className="mt-6 lg:hidden">
+        <p className="mb-3 text-sm font-semibold">Choose an arrival day</p>
+        <ArrivalPicker c={c} arrive={arrive} onArrive={onArrive} />
+      </div>
+    </Section>
+  )
+}
+
+function BookLink({ c, className, short = false }: { c: Campsite; className?: string; short?: boolean }) {
+  if (!isSafeUrl(c.booking?.url))
+    return (
+      <span className={cn('flex h-12 items-center justify-center rounded-lg bg-muted px-6 text-base font-semibold text-muted-foreground', className)}>
+        {c.availability.status === 'first-come' ? 'No bookings' : 'Booking link not known'}
+      </span>
+    )
+  return (
+    <a
+      href={c.booking!.url!}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={cn(
+        'flex h-12 items-center justify-center rounded-lg bg-primary px-6 text-base font-semibold whitespace-nowrap text-primary-foreground transition-colors duration-(--motion-duration-fast) hover:bg-primary/90',
+        className,
+      )}
+    >
+      {short ? 'Check & book' : 'Check availability & book'}
+    </a>
+  )
+}
+
+function Price({ c, big = false }: { c: Campsite; big?: boolean }) {
+  const total = formatCost(tripCost(c), c.cost?.currency)
+  const night = formatCost(perNight(c), c.cost?.currency)
+  if (!total) return <p className={cn('font-semibold', big && 'text-section')}>Price on request</p>
+  return (
+    <div>
+      <p>
+        <span className={cn('font-semibold', big ? 'text-section' : 'text-base')}>{total} total</span>
+        <span className="text-muted-foreground"> · 2 nights</span>
+      </p>
+      {night && <p className="text-sm text-muted-foreground">{night} a night for your group of 11</p>}
+    </div>
+  )
+}
+
+/** Desktop: the sticky booking card in the right column. */
+export function BookingCard({ c, arrive, onArrive }: { c: Campsite; arrive: string | null; onArrive: (d: string | null) => void }) {
+  const line = availabilityLine(c, arrive)
+  const site = isSafeUrl(c.website) && c.website !== c.booking?.url ? c.website : null
+  return (
+    <div className="rounded-xl border p-6 shadow-card">
+      <Price c={c} big />
+      <p className="mt-6 mb-3 text-sm font-semibold">Arrival day</p>
+      <ArrivalPicker c={c} arrive={arrive} onArrive={onArrive} />
+      <p className={cn('mt-4 text-sm', toneClass[line.tone])}>{line.text}</p>
+      <BookLink c={c} className="mt-4 w-full" />
+      {site && (
+        <a href={site} target="_blank" rel="noopener noreferrer" className="mt-3 flex h-11 items-center justify-center text-sm font-semibold underline underline-offset-4">
+          Visit the website
+        </a>
+      )}
+      <p className="mt-3 text-center text-sm text-muted-foreground">
+        You book with {c.operator === 'DOC' ? 'DOC' : 'the campground'}.{' '}
+        {c.availability.checked_at ? `Dates checked ${formatDate(c.availability.checked_at)}.` : ''}
+      </p>
+    </div>
+  )
+}
+
+/** Phones and tablets: the booking bar at the bottom of the screen. */
+export function BookingBar({ c, arrive }: { c: Campsite; arrive: string | null }) {
+  const total = formatCost(tripCost(c), c.cost?.currency)
+  const line = availabilityLine(c, arrive)
+  return (
+    <div className="fixed inset-x-0 bottom-0 z-30 border-t bg-background pt-3 pb-safe lg:hidden">
+      <div className="mx-auto flex max-w-[var(--detail-max)] items-center justify-between gap-4 px-6">
+        <button
+          type="button"
+          className="flex min-h-11 min-w-0 flex-col justify-center text-left"
+          onClick={() => document.getElementById('sec-dates')?.scrollIntoView({ block: 'start', behavior: 'smooth' })}
+        >
+          <span className="block max-w-full truncate text-base">
+            {total ? (
+              <>
+                <span className="font-semibold">{total} total</span> <span className="text-muted-foreground">· 2 nights</span>
+              </>
+            ) : (
+              <span className="font-semibold">Price on request</span>
             )}
-          </DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Booking</DataList.Label>
-          <DataList.Value>{contact || <Missing />}</DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Site types</DataList.Label>
-          <DataList.Value>{c.site_types.length ? c.site_types.join(', ') : <Missing />}</DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Max per site</DataList.Label>
-          <DataList.Value>{c.max_people_per_site ?? <Missing />}</DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Kid-friendly</DataList.Label>
-          <DataList.Value>{c.kid_friendly?.why ?? (c.kid_friendly?.rating || <Missing />)}</DataList.Value>
-        </DataList.Item>
-        <DataList.Item>
-          <DataList.Label minWidth={LABEL_W}>Dogs</DataList.Label>
-          <DataList.Value>{c.dogs_allowed == null ? <Missing /> : c.dogs_allowed ? 'Allowed' : 'Not allowed'}</DataList.Value>
-        </DataList.Item>
-      </DataList.Root>
+          </span>
+          <span className={cn('block max-w-full truncate text-sm underline underline-offset-4', toneClass[line.tone])}>{line.text}</span>
+        </button>
+        <BookLink c={c} short className="shrink-0 px-5" />
+      </div>
+    </div>
+  )
+}
+
+// ---------- what this place offers ----------
+
+const AMENITY_ICONS: [RegExp, Icon][] = [
+  [/shower/i, ShowerHead],
+  [/kitchen|cook|oven/i, CookingPot],
+  [/toilet/i, Toilet],
+  [/water|tap/i, Droplet],
+  [/laundry/i, WashingMachine],
+  [/wi-?fi/i, Wifi],
+  [/bbq|barbecue|fire/i, Flame],
+  [/playground|jumping|kids/i, Baby],
+  [/bike|pump track|cycle/i, Bike],
+  [/power|electric/i, Plug],
+  [/dump/i, Truck],
+  [/recycl|rubbish/i, Recycle],
+  [/jetty|boat|ramp|launch/i, Anchor],
+  [/shop|store/i, Store],
+  [/cafe|coffee/i, Coffee],
+  [/tv|lounge/i, Tv],
+  [/picnic|table/i, Utensils],
+  [/shelter/i, Umbrella],
+  [/tent|site/i, Tent],
+]
+const amenityIcon = (a: string): Icon => (/non[\s-]?power/i.test(a) ? Tent : (AMENITY_ICONS.find(([re]) => re.test(a))?.[1] ?? Check))
+
+function AmenityList({ items }: { items: string[] }) {
+  return (
+    <ul className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
+      {items.map((a) => {
+        const I = amenityIcon(a)
+        return (
+          <li key={a} className="flex items-center gap-4 text-body">
+            <I className="size-6 shrink-0" strokeWidth={1.5} aria-hidden />
+            {a}
+          </li>
+        )
+      })}
+    </ul>
+  )
+}
+
+export function OffersSection({ c }: { c: Campsite }) {
+  const [all, setAll] = useState(false)
+  const items = [...new Set([...c.amenities, ...c.site_types])]
+  if (!items.length)
+    return (
+      <Section title="What this place offers" id="sec-offers">
+        <p className="text-muted-foreground">The campground does not list its facilities.</p>
+      </Section>
+    )
+  const MAX = 10
+  return (
+    <Section title="What this place offers" id="sec-offers">
+      <AmenityList items={items.slice(0, MAX)} />
+      {items.length > MAX && (
+        <>
+          <button type="button" onClick={() => setAll(true)} className="mt-8 h-12 rounded-lg border border-foreground px-6 font-semibold hover:bg-muted">
+            Show all {items.length} amenities
+          </button>
+          <Dialog open={all} onOpenChange={setAll}>
+            <DialogContent className="max-h-[85dvh] gap-6 overflow-y-auto rounded-2xl p-6 sm:max-w-xl">
+              <DialogTitle className="text-section font-semibold">What this place offers</DialogTitle>
+              <AmenityList items={items} />
+            </DialogContent>
+          </Dialog>
+        </>
+      )}
     </Section>
   )
 }
 
-export function AmenitiesSection({ c }: { c: Campsite }) {
-  return (
-    <Section title="Amenities" id="sec-amenities">
-      {c.amenities.length ? (
-        <Flex gap="2" wrap="wrap">
-          {c.amenities.map((a) => (
-            <Badge key={a} color="gray" variant="surface" size="3">
-              {a}
-            </Badge>
-          ))}
-        </Flex>
-      ) : (
-        <Missing>Not listed</Missing>
-      )}
-      {c.tags.length > 0 && (
-        <Flex gap="2" wrap="wrap" mt="3">
-          {c.tags.map((t) => (
-            <Badge key={t} variant="soft" radius="full" size="3">
-              #{t}
-            </Badge>
-          ))}
-        </Flex>
-      )}
-    </Section>
-  )
-}
+// ---------- things to do ----------
 
 export function HikesSection({ c }: { c: Campsite }) {
+  if (!c.hikes.length) return null
   return (
-    <Section title="Hikes & walks" id="sec-hikes">
-      {c.hikes.length ? (
-        <>
-        {/* Phones: one stacked block per hike (a 5-column table does not fit). */}
-        <Box display={{ initial: 'block', sm: 'none' }} asChild>
-          <ul className="plain-list hike-list">
-            {c.hikes.map((h, i) => (
-              <li key={h.name + i} className="hike-item">
-                <Flex justify="between" align="start" gap="3">
-                  <Text size="3" weight="medium">
-                    <ExtLink href={h.url}>{h.name}</ExtLink>
-                  </Text>
-                  {h.kid_friendly === true ? (
-                    <Badge color="grass" size="3">Kids OK</Badge>
-                  ) : h.kid_friendly === false ? (
-                    <Badge color="orange" size="3">Not for kids</Badge>
-                  ) : null}
-                </Flex>
-                <Text as="p" size="2" color="gray" mt="1">
-                  {[h.length, h.difficulty, h.distance_km_from_camp != null ? `${h.distance_km_from_camp} km from camp` : null]
-                    .filter(Boolean)
-                    .join(' · ') || 'No details'}
-                </Text>
-              </li>
-            ))}
-          </ul>
-        </Box>
-        <Box display={{ initial: 'none', sm: 'block' }}>
-        <Table.Root variant="surface" size="2" className="hike-table">
-          <Table.Header>
-            <Table.Row>
-              <Table.ColumnHeaderCell>Track</Table.ColumnHeaderCell>
-              <Table.ColumnHeaderCell>From camp</Table.ColumnHeaderCell>
-              <Table.ColumnHeaderCell>Length</Table.ColumnHeaderCell>
-              <Table.ColumnHeaderCell>Difficulty</Table.ColumnHeaderCell>
-              <Table.ColumnHeaderCell>Kids</Table.ColumnHeaderCell>
-            </Table.Row>
-          </Table.Header>
-          <Table.Body>
-            {c.hikes.map((h, i) => (
-              <Table.Row key={h.name + i}>
-                <Table.RowHeaderCell>
-                  <ExtLink href={h.url}>{h.name}</ExtLink>
-                </Table.RowHeaderCell>
-                <Table.Cell className="nowrap">{h.distance_km_from_camp != null ? `${h.distance_km_from_camp} km` : '—'}</Table.Cell>
-                <Table.Cell>{h.length ?? '—'}</Table.Cell>
-                <Table.Cell>{h.difficulty ?? '—'}</Table.Cell>
-                <Table.Cell>
-                  {h.kid_friendly === true ? (
-                    <Badge color="grass" size={BADGE_SIZE}>Yes</Badge>
-                  ) : h.kid_friendly === false ? (
-                    <Badge color="orange" size={BADGE_SIZE}>No</Badge>
-                  ) : (
-                    '—'
-                  )}
-                </Table.Cell>
-              </Table.Row>
-            ))}
-          </Table.Body>
-        </Table.Root>
-        </Box>
-        </>
-      ) : (
-        <Missing>No hikes listed</Missing>
-      )}
+    <Section title="Walks and hikes" id="sec-hikes">
+      <ul className="flex flex-col gap-5">
+        {c.hikes.map((h, i) => (
+          <li key={h.name + i}>
+            <ExtLink href={h.url} className="font-semibold">
+              {h.name}
+            </ExtLink>
+            <p className="text-body text-muted-foreground">
+              {join([
+                h.length,
+                h.difficulty,
+                h.distance_km_from_camp != null && (h.distance_km_from_camp === 0 ? 'Starts at the camp' : `${h.distance_km_from_camp} km from camp`),
+                h.kid_friendly === true ? 'Good for kids' : h.kid_friendly === false ? 'Not for young kids' : null,
+              ])}
+            </p>
+          </li>
+        ))}
+      </ul>
     </Section>
   )
 }
 
 export function WaterSection({ c }: { c: Campsite }) {
+  if (!c.water_activities.length) return null
   return (
-    <Section title="Water activities" id="sec-water">
-      {c.water_activities.length ? (
-        <Flex direction="column" gap="2" asChild>
-          <ul className="plain-list">
-            {c.water_activities.map((w, i) => (
-              <li key={w.activity + i}>
-                <Text size="2" weight="medium">
-                  <ExtLink href={w.url}>{w.activity}</ExtLink>
-                </Text>
-                <Text size="2" color="gray">
-                  {[w.where, w.details]
-                    .filter(Boolean)
-                    .map((s) => ` — ${s}`)
-                    .join('')}
-                </Text>
-              </li>
-            ))}
-          </ul>
-        </Flex>
-      ) : (
-        <Missing>None listed</Missing>
-      )}
+    <Section title="On the water" id="sec-water">
+      <ul className="flex flex-col gap-5">
+        {c.water_activities.map((w, i) => (
+          <li key={w.activity + i}>
+            <ExtLink href={w.url} className="font-semibold">
+              {w.activity}
+            </ExtLink>
+            {(w.where || w.details) && <p className="text-body text-muted-foreground">{join([w.where, w.details])}</p>}
+          </li>
+        ))}
+      </ul>
     </Section>
   )
 }
 
 export function AttractionsSection({ c }: { c: Campsite }) {
+  if (!c.attractions.length) return null
   return (
-    <Section title="Nearby attractions" id="sec-attractions">
-      {c.attractions.length ? (
-        <Flex direction="column" gap="2" asChild>
-          <ul className="plain-list">
-            {c.attractions.map((a, i) => (
-              <li key={a.name + i}>
-                <Text size="2" weight="medium">
-                  {a.name}
-                </Text>
-                <Text size="2" color="gray">
-                  {a.distance_km != null ? ` — ${a.distance_km} km` : ''}
-                  {a.note ? ` — ${a.note}` : ''}
-                </Text>
-              </li>
-            ))}
-          </ul>
-        </Flex>
-      ) : (
-        <Missing>None listed</Missing>
-      )}
+    <Section title="Nearby" id="sec-nearby">
+      <ul className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
+        {c.attractions.map((a, i) => (
+          <li key={a.name + i}>
+            <p className="font-semibold">{a.name}</p>
+            <p className="text-body text-muted-foreground">{join([a.distance_km != null && (a.distance_km === 0 ? "At the campsite" : `${a.distance_km} km away`), a.note])}</p>
+          </li>
+        ))}
+      </ul>
     </Section>
   )
 }
+
+// ---------- reviews ----------
 
 export function ReviewsSection({ c }: { c: Campsite }) {
   const r = c.review_summary
+  if (!r || (!r.pros.length && !r.cons.length && r.rating_out_of_5 == null)) return null
+  const n = r.rating_out_of_5
   return (
-    <Section title={`Reviews${r?.rating ? ` · ${r.rating}` : ''}`} id="sec-reviews">
-      {r ? (
-        <Grid columns={{ initial: '1', sm: '2' }} gap="4">
-          <Box>
-            <Text size="2" weight="medium" color="grass" as="p" mb="1">
-              Pros
-            </Text>
-            {r.pros.length ? (
-              r.pros.map((p) => (
-                <Flex key={p} gap="2" align="start" mb="1">
-                  <CheckCircledIcon className="list-icon list-icon--pro" />
-                  <Text size="2">{p}</Text>
-                </Flex>
-              ))
-            ) : (
-              <Missing>None listed</Missing>
-            )}
-          </Box>
-          <Box>
-            <Text size="2" weight="medium" color="red" as="p" mb="1">
-              Cons
-            </Text>
-            {r.cons.length ? (
-              r.cons.map((p) => (
-                <Flex key={p} gap="2" align="start" mb="1">
-                  <CrossCircledIcon className="list-icon list-icon--con" />
-                  <Text size="2">{p}</Text>
-                </Flex>
-              ))
-            ) : (
-              <Missing>None listed</Missing>
-            )}
-          </Box>
-        </Grid>
-      ) : (
-        <Missing>No review summary yet</Missing>
-      )}
-      {r?.considerations && (
-        <Callout.Root mt="3" color="amber" variant="soft">
-          <Callout.Icon>
-            <InfoCircledIcon />
-          </Callout.Icon>
-          <Callout.Text>{r.considerations}</Callout.Text>
-        </Callout.Root>
-      )}
+    <Section id="sec-reviews">
+      <div className="mb-8 flex items-end gap-4">
+        {n != null && (
+          <p className="flex items-center gap-2 text-display font-bold">
+            <Star className="size-7 fill-foreground" strokeWidth={0} aria-hidden />
+            {formatRating(n)}
+          </p>
+        )}
+        <div>
+          <h2 id="sec-reviews" className="text-section font-semibold">
+            Reviews
+          </h2>
+          {r.rating && <p className="text-sm text-muted-foreground">{r.rating}</p>}
+        </div>
+      </div>
+      <div className="grid gap-8 sm:grid-cols-2">
+        {r.pros.length > 0 && (
+          <div>
+            <h3 className="mb-3 font-semibold">What people like</h3>
+            <ul className="flex flex-col gap-2 text-body">
+              {r.pros.map((p) => (
+                <li key={p}>{p}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {r.cons.length > 0 && (
+          <div>
+            <h3 className="mb-3 font-semibold">What to watch for</h3>
+            <ul className="flex flex-col gap-2 text-body">
+              {r.cons.map((p) => (
+                <li key={p}>{p}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
     </Section>
   )
 }
 
-export function SourcesSection({ c }: { c: Campsite }) {
+// ---------- things to know ----------
+
+function Know({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <Section title="Sources" id="sec-sources">
-      {c.sources.length ? (
-        <Flex direction="column" gap="1" asChild>
-          <ol className="sources">
+    <div>
+      <h3 className="mb-3 font-semibold">{title}</h3>
+      <div className="flex flex-col gap-2 text-body text-muted-foreground">{children}</div>
+    </div>
+  )
+}
+
+export function ThingsToKnow({ c }: { c: Campsite }) {
+  const b = c.booking
+  const cost = c.cost
+  return (
+    <Section title="Things to know" id="sec-know">
+      <div className="grid gap-8 md:grid-cols-3">
+        <Know title="Booking">
+          {b?.method && <p>{b.method}</p>}
+          {b?.phone && (
+            <p>
+              <a href={`tel:${b.phone.replace(/\s+/g, '')}`} className="underline underline-offset-4">
+                {b.phone}
+              </a>
+            </p>
+          )}
+          {b?.email && (
+            <p className="break-all">
+              <a href={`mailto:${b.email}`} className="underline underline-offset-4">
+                {b.email}
+              </a>
+            </p>
+          )}
+          {c.availability.how_checked && <p>How the dates were checked: {c.availability.how_checked}</p>}
+          {!b?.method && !b?.phone && !b?.email && !c.availability.how_checked && <p>Ask the campground how to book.</p>}
+        </Know>
+        <Know title="Price">
+          {cost?.tent_site_per_night && <p>{cost.tent_site_per_night}</p>}
+          {cost?.estimate_basis && <p>{cost.estimate_basis}</p>}
+          {cost?.notes && <p>{cost.notes}</p>}
+          {!cost?.tent_site_per_night && !cost?.estimate_basis && <p>Price on request.</p>}
+        </Know>
+        <Know title="Good to know">
+          {c.review_summary?.considerations && <p>{c.review_summary.considerations}</p>}
+          <p>{c.dogs_allowed === true ? 'Dogs are allowed.' : c.dogs_allowed === false ? 'No dogs.' : 'Ask about dogs.'}</p>
+          {c.kid_friendly?.rating === 'not ideal' && c.kid_friendly.why && <p>{c.kid_friendly.why}</p>}
+        </Know>
+      </div>
+      {c.sources.length > 0 && (
+        <div className="mt-8">
+          <h3 className="mb-3 font-semibold">Sources</h3>
+          <ul className="flex flex-col gap-1 text-body">
             {c.sources.map((s, i) => (
-              <li key={s + i}>
-                <Text size="2">
-                  {isSafeUrl(s) ? (
-                    <Link href={s} target="_blank" rel="noopener noreferrer" className="break-all">
-                      {hostname(s)}
-                    </Link>
-                  ) : (
-                    s
-                  )}
-                </Text>
+              <li key={s + i} className="break-words">
+                {isSafeUrl(s) ? (
+                  <a href={s} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+                    {hostname(s)}
+                  </a>
+                ) : (
+                  s
+                )}
               </li>
             ))}
-          </ol>
-        </Flex>
-      ) : (
-        <Missing>No sources listed</Missing>
+          </ul>
+        </div>
       )}
     </Section>
   )

@@ -1,14 +1,18 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
-import { Theme } from '@radix-ui/themes'
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
 import { Route, Router, Switch, useLocation, type BaseLocationHook } from 'wouter'
 import { useHashLocation } from 'wouter/use-hash-location'
 import { campsites } from './data'
 import type { Campsite } from './types'
-import { matches, sortCampsites } from './lib/format'
+import { matches, sortCampsites, tripCost } from './lib/format'
+import { categoryOf } from './lib/categories'
+import { useSaved } from './lib/saved'
 import { type ExplorerState, DEFAULT_STATE, hashFromState, stateFromHash } from './lib/urlState'
 import { Explorer } from './Explorer'
-import { CampsitePage, NotFoundPage } from './components/CampsitePage'
 import { Lightbox } from './components/Lightbox'
+
+// Detail pages load on first visit (the explorer is the landing page).
+const CampsitePage = lazy(() => import('./components/CampsitePage').then((m) => ({ default: m.CampsitePage })))
+const NotFoundPage = lazy(() => import('./components/CampsitePage').then((m) => ({ default: m.NotFoundPage })))
 
 // Routes live in the hash so GitHub Pages needs no server config:
 //   #/              explorer (its search/filters/sort/view are in the query: #/?q=…&sort=…)
@@ -49,14 +53,19 @@ function Pages() {
     isExplorerHash(window.location.hash) ? stateFromHash(window.location.hash) : DEFAULT_STATE,
   )
   const [selectedId, setSelectedId] = useState<string | null>(null)
-  const [flyToken, setFlyToken] = useState(0)
   const scrollMemory = useRef(0)
   const [lightbox, setLightbox] = useState<{ c: Campsite; index: number } | null>(null)
 
-  const results = useMemo(
-    () => sortCampsites(campsites.filter((c) => matches(c, state.filters)), state.sort),
-    [state.filters, state.sort],
-  )
+  const saved = useSaved()
+  const results = useMemo(() => {
+    const cat = categoryOf(state.cat)
+    const list = sortCampsites(
+      campsites.filter((c) => matches(c, state.filters) && cat.test(c, saved)),
+      state.sort,
+    )
+    // "Cheapest" reads best cheapest-first, whatever the sort says.
+    return state.cat === 'cheapest' ? [...list].sort((a, b) => (tripCost(a) ?? 0) - (tripCost(b) ?? 0)) : list
+  }, [state.filters, state.sort, state.cat, saved])
 
   useEffect(() => {
     try {
@@ -64,6 +73,7 @@ function Pages() {
     } catch {
       /* storage blocked: theme still works for this visit */
     }
+    document.documentElement.classList.toggle('dark', dark)
     document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
   }, [dark])
 
@@ -123,8 +133,8 @@ function Pages() {
   const pageProps = { dark, onToggleDark: toggleDark, backHref, onBack }
 
   return (
-    <Theme appearance={dark ? 'dark' : 'light'} accentColor="jade" grayColor="sage" radius="large" scaling="100%">
-      <div className="app">
+      <div className="min-h-dvh">
+        <Suspense fallback={<div className="min-h-dvh" />}>
         <Switch>
           <Route path="/">
             <Explorer
@@ -133,12 +143,9 @@ function Pages() {
               results={results}
               selectedId={selectedId}
               setSelectedId={setSelectedId}
-              flyToken={flyToken}
-              setFlyToken={setFlyToken}
               scrollMemory={scrollMemory}
               dark={dark}
               onToggleDark={toggleDark}
-              onOpenPhoto={openPhoto}
             />
           </Route>
           <Route path="/camp/:id">
@@ -146,7 +153,14 @@ function Pages() {
               const id = safeDecode(params.id)
               const c = campsites.find((x) => x.id === id)
               return c ? (
-                <CampsitePage key={c.id} c={c} order={results} onOpenPhoto={openPhoto} {...pageProps} />
+                <CampsitePage
+                  key={c.id}
+                  c={c}
+                  arrive={state.filters.arrive}
+                  onArrive={(arrive) => setState((s) => ({ ...s, filters: { ...s.filters, arrive } }))}
+                  onOpenPhoto={openPhoto}
+                  {...pageProps}
+                />
               ) : (
                 <NotFoundPage {...pageProps} />
               )
@@ -156,6 +170,7 @@ function Pages() {
             <NotFoundPage what="Page" {...pageProps} />
           </Route>
         </Switch>
+        </Suspense>
 
         <Lightbox
           photos={lightbox?.c.photos ?? []}
@@ -164,7 +179,6 @@ function Pages() {
           onIndexChange={(i) => setLightbox((lb) => (lb && i !== null ? { ...lb, index: i } : null))}
         />
       </div>
-    </Theme>
   )
 }
 
