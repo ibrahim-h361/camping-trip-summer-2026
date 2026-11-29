@@ -1,0 +1,1361 @@
+[
+  {
+    "id": "glendhu-bay-lakefront-holiday-park",
+    "name": "Glendhu Bay Lakefront Holiday Park (Hampshire Holiday Parks)",
+    "region": "Wanaka",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -44.673245,
+    "lng": 169.0135573,
+    "drive_from_christchurch": {
+      "km": 438,
+      "minutes": 351,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://book.hampshireholidayparks.co.nz/?chain=36556&hotel=101212",
+      "method": "Online booking",
+      "phone": "+64 3 443 7243",
+      "email": null
+    },
+    "website": "https://stay.hampshireholidayparks.co.nz/glendhu-bay",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Unpowered site (sleeps 6): 'From NZ$225 / night' as shown on the park website on 2026-11-29. The website does not publish a per-person or peak-season breakdown.",
+      "estimated_total_for_trip": 4950,
+      "estimate_basis": "2 unpowered sites (max 6 people each) × $225 'from' rate × 11 nights = $4,950. Rough: the published figure is a 'from' price and the Christmas rate may be higher.",
+      "notes": "Boat ramp $10/day or $15/week. Check-out 11 am for sites. No pets 20 Dec until after Waitangi Weekend."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Only one search ran before the booking site (Incapsula) blocked repeat searches. Result for 4 adults + 1 child, unpowered/any site, 25 Dec → 5 Jan: 'The room or rate you selected is not available on December 31, 2026.' So the full stay is not bookable online for one site; other nights were not checked. Re-check slowly.",
+      "checked_at": "2026-11-29",
+      "how_checked": "agent-browser search on book.hampshireholidayparks.co.nz (SynXis), 25 Dec 2026 → 5 Jan 2027, 11 nights. Notes in data/notes/availability-further-afield.md"
+    },
+    "site_types": [
+      "Unpowered sites (lake view grass and standard)",
+      "Powered sites",
+      "Cabins",
+      "Lodge / house"
+    ],
+    "max_people_per_site": 6,
+    "amenities": [
+      "Camp kitchen (ovens, hotplates, fridges, freezers)",
+      "BBQ facilities",
+      "Laundry (tap-and-go)",
+      "Free Wi-Fi",
+      "Dump station",
+      "Boat ramp (fees apply)",
+      "Boat parking",
+      "Onsite cafe (summer only)",
+      "Jumping pillow",
+      "Pump track",
+      "Outdoor movie screen",
+      "E-bike hire",
+      "Portacot hire"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Lakefront park with jumping pillow, pump track, outdoor movie screen and e-bike hire; lake swimming at the bay; Bike Glendhu trails across the road."
+    },
+    "attractions": [
+      {
+        "name": "Wānaka town",
+        "distance_km": 12.8,
+        "note": "Shops, lakefront, Wānaka Tree"
+      },
+      {
+        "name": "Bike Glendhu mountain bike park",
+        "distance_km": 1.7,
+        "note": "Trails for first-timers to experts, across the road"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Roys Peak Track",
+        "distance_km_from_camp": 6.5,
+        "length": "5–6 hr return, 16 km",
+        "difficulty": "Hard (long steep climb; DOC grades it easy to intermediate walking track)",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/"
+      },
+      {
+        "name": "Mount Iron Track",
+        "distance_km_from_camp": null,
+        "length": "1 hr 30 min loop, 4.5 km (edge of Wānaka town)",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/mount-iron-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Glendhu Bay, Lake Wānaka",
+        "details": "Lake swimming from the park beach (cold alpine lake)",
+        "url": null
+      },
+      {
+        "activity": "Boating / water-skiing / kayak / paddleboard",
+        "where": "Park boat ramp",
+        "details": "Bring your own boat, kayak or paddleboard; ramp $10/day",
+        "url": "https://stay.hampshireholidayparks.co.nz/glendhu-bay"
+      },
+      {
+        "activity": "Fishing",
+        "where": "Lake Wānaka",
+        "details": "Trout and salmon fishing; a Fish & Game licence is needed",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Glendhu_Bay_Wanaka_NZ_%2811843985906%29.jpg/1280px-Glendhu_Bay_Wanaka_NZ_%2811843985906%29.jpg",
+        "credit": "Bernard Spragg / Wikimedia Commons (CC0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Glendhu_Bay_Wanaka_NZ_(11843985906).jpg"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wanaka_Glendhu_Bay.jpg/1280px-Wanaka_Glendhu_Bay.jpg",
+        "credit": "Wildman NZ / Wikimedia Commons (CC BY-SA 4.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Wanaka_Glendhu_Bay.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Wānaka's only lakefront holiday park (per the park)",
+        "Lots of kids' activities on site",
+        "Boat ramp in the park"
+      ],
+      "cons": [
+        "Expensive 'from' rate for an unpowered site",
+        "No pets 20 Dec – Waitangi Weekend"
+      ],
+      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Expect a full, busy park over New Year. Alpine lake water is cold. Bring wind-proof pegs."
+    },
+    "sources": [
+      "https://stay.hampshireholidayparks.co.nz/glendhu-bay",
+      "https://stay.hampshireholidayparks.co.nz/glendhu-bay/accommodation/unpowered-sites",
+      "https://book.hampshireholidayparks.co.nz/?chain=36556&hotel=101212",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/roys-peak-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/mount-iron-track/",
+      "https://www.bikeglendhu.co.nz/",
+      "https://nominatim.openstreetmap.org/"
+    ],
+    "tags": [
+      "lake",
+      "swimming",
+      "boating",
+      "mountain-biking",
+      "holiday-park"
+    ]
+  },
+  {
+    "id": "the-camp-lake-hawea",
+    "name": "The Camp – Lake Hāwea Holiday Park",
+    "region": "Wanaka",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -44.6052713,
+    "lng": 169.247414,
+    "drive_from_christchurch": {
+      "km": 429,
+      "minutes": 340,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings8.rmscloud.com/Search/Index/4599/53/",
+      "method": "Phone/email only",
+      "phone": "+64 27 226 0290",
+      "email": "stay@thecamp.co.nz"
+    },
+    "website": "https://thecamp.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Peak season (20 Dec until after Waitangi Day): adult $30, child (5–15) $15, under 5 free. Booking system price matched: 7 adults + 3 children = $255/night on one site (max 10 people per site).",
+      "estimated_total_for_trip": 2805,
+      "estimate_basis": "7×$30 + 3×$15 = $255/night × 11 nights = $2,805. Assumes children are 5–15 (16–17 year olds may count as adults here).",
+      "notes": "Christmas/New Year (20 Dec – 20 Jan) bookings by email/phone only; 5-night minimum stay; no dogs in peak season. Returning guests rebook before 31 March; new guests from 1 April."
+    },
+    "availability": {
+      "status": "unknown",
+      "detail": "Online booking shows 'Tent Sites (Unpowered) – No availability remaining for this rate' for every sub-range tested (25 Dec–5 Jan, 25–28 Dec, 28 Dec–2 Jan, 1–5 Jan). The listing says 'Due to the popularity over Christmas New Year all bookings are on request only'. Real availability needs an email to the park.",
+      "checked_at": "2026-11-29",
+      "how_checked": "RMS online booking (betaibe12.rmscloud.com) via agent-browser and its GetCatAvailRatesData call, 25 Dec 2026 → 5 Jan 2027, 4 adults + 1 child and 7 adults + 3 children. Notes in data/notes/availability-further-afield.md"
+    },
+    "site_types": [
+      "Unpowered tent sites (about 250)",
+      "Powered sites (98)",
+      "Cabins",
+      "Cottages",
+      "Glamping tents",
+      "Holiday houses"
+    ],
+    "max_people_per_site": 10,
+    "amenities": [
+      "Shared kitchens (stovetops, ovens, microwaves, fridges, freezers)",
+      "Gas BBQs",
+      "Toilets and eco/gas showers (extra portable units in summer)",
+      "Laundry (coin)",
+      "Wi-Fi (100 MB free)",
+      "Dump station",
+      "Recycling",
+      "Gas bottle swap",
+      "Free fishing rod hire",
+      "Mountain bike hire",
+      "Lakefront communal fireplace (lit by staff, not in fire bans)"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Big 26-acre lakeside park with lots of trees and space, a classic Kiwi family camp; under 5s free; free fishing rods."
+    },
+    "attractions": [
+      {
+        "name": "Lake Hāwea township",
+        "distance_km": 1.5,
+        "note": "Approx.; hotel, café, store"
+      },
+      {
+        "name": "Wānaka town",
+        "distance_km": 15.7,
+        "note": ""
+      },
+      {
+        "name": "Albert Town",
+        "distance_km": 10.8,
+        "note": "Start of the Hāwea River Track"
+      },
+      {
+        "name": "Blue Pools (Haast Pass)",
+        "distance_km": 56.8,
+        "note": "Short walk to glacier-blue pools"
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Hāwea River Track",
+        "distance_km_from_camp": null,
+        "length": "3–4 hr one way, 14 km (Hāwea to Albert Town)",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/hawea-river-track/"
+      },
+      {
+        "name": "Isthmus Peak Track",
+        "distance_km_from_camp": 31.3,
+        "length": "5–7 hr return, 16 km",
+        "difficulty": "Advanced tramping track",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/isthmus-peak-track/"
+      },
+      {
+        "name": "Blue Pools Track",
+        "distance_km_from_camp": 56.8,
+        "length": "1 hr 30 min return, 3.2 km",
+        "difficulty": "Easy short walk",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/blue-pools-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Lake Hāwea foreshore at the camp",
+        "details": "Cold alpine lake",
+        "url": null
+      },
+      {
+        "activity": "Fishing",
+        "where": "Lake Hāwea",
+        "details": "Salmon and trout; free rod hire for guests",
+        "url": "https://thecamp.co.nz/"
+      },
+      {
+        "activity": "Boating / kayaking",
+        "where": "Lake Hāwea",
+        "details": "Bring your own boat or kayak",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sun_over_Lake_Hawea%2C_New_Zealand.jpg/1280px-Sun_over_Lake_Hawea%2C_New_Zealand.jpg",
+        "credit": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sun_over_Lake_Hawea,_New_Zealand.jpg"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/View_from_Isthmus_Peak_Trail_to_Lake_Hawea%2C_New_Zealand_03.jpg/1280px-View_from_Isthmus_Peak_Trail_to_Lake_Hawea%2C_New_Zealand_03.jpg",
+        "credit": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:View_from_Isthmus_Peak_Trail_to_Lake_Hawea,_New_Zealand_03.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Huge lakeside park with mature trees and shelter",
+        "Classic Kiwi family camping feel",
+        "Free fishing rod hire"
+      ],
+      "cons": [
+        "Basic facilities (eco showers; port-a-loos added in peak)",
+        "Christmas bookings by request only, 5-night minimum"
+      ],
+      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Wi-Fi is slow in places. No own campfires (council rule). No dogs in peak season."
+    },
+    "sources": [
+      "https://thecamp.co.nz/",
+      "https://thecamp.co.nz/accommodation/tent-sites/",
+      "https://thecamp.co.nz/christmas-and-new-year/",
+      "https://thecamp.co.nz/facilities/",
+      "https://thecamp.co.nz/facilities/faqs/",
+      "https://bookings8.rmscloud.com/Search/Index/4599/53/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/hawea-river-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/isthmus-peak-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/tracks/blue-pools-track/"
+    ],
+    "tags": [
+      "lake",
+      "swimming",
+      "fishing",
+      "holiday-park",
+      "large-groups"
+    ]
+  },
+  {
+    "id": "moke-lake-doc-campsite",
+    "name": "Moke Lake Campsite (DOC)",
+    "region": "Queenstown",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -44.99811782,
+    "lng": 168.57308923,
+    "drive_from_christchurch": {
+      "km": 496,
+      "minutes": 397,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/Web/Default.aspx#!park/815/",
+      "method": "Online booking",
+      "phone": "+64 3 442 7935",
+      "email": null
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-campsite/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult (18+) $18, child (5–17) $9, infant (0–4) free",
+      "estimated_total_for_trip": 1683,
+      "estimate_basis": "7×$18 + 3×$9 = $153/night × 11 nights = $1,683",
+      "notes": "Bookings required. Camp manager on site in summer. If full, DOC suggests Twelve Mile Delta Campsite (no bookings)."
+    },
+    "availability": {
+      "status": "partial",
+      "detail": "Free non-powered sites per night (of 77 units): 25 Dec 30, 26 Dec 30, 27 Dec 24, 28 Dec 16, 29 Dec 0, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 12, 3 Jan 35, 4 Jan 54. Full 29 Dec – 1 Jan; 2–3 sites free on all other nights.",
+      "checked_at": "2026-11-29",
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+    },
+    "site_types": [
+      "Non-powered/tent sites (75)"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Non-flush toilets",
+      "Water from tap (off May–September)",
+      "Shelter for cooking",
+      "Camp manager in summer"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Small calm lake for swimming and canoeing, easy-ish loop walk from camp; basic facilities only."
+    },
+    "attractions": [
+      {
+        "name": "Queenstown",
+        "distance_km": 14.6,
+        "note": ""
+      },
+      {
+        "name": "Lake Dispute",
+        "distance_km": 14.8,
+        "note": "By road; also reachable on foot"
+      },
+      {
+        "name": "Bobs Cove",
+        "distance_km": 15.1,
+        "note": ""
+      },
+      {
+        "name": "Glenorchy",
+        "distance_km": 47.2,
+        "note": ""
+      },
+      {
+        "name": "Arrowtown",
+        "distance_km": 34.9,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Moke Lake Loop Track",
+        "distance_km_from_camp": 0,
+        "length": "2–3 hr loop, 6 km",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-loop-track/"
+      },
+      {
+        "name": "Lake Dispute to Moke Lake Track",
+        "distance_km_from_camp": 0,
+        "length": "2–3 hr one way, 5.8 km",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/lake-dispute-to-moke-lake-track/"
+      },
+      {
+        "name": "Bobs Cove Track and Nature Walk",
+        "distance_km_from_camp": 15.1,
+        "length": "20–30 min one way, 1.5 km",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/bobs-cove-track-and-nature-walk/"
+      },
+      {
+        "name": "Ben Lomond Track",
+        "distance_km_from_camp": null,
+        "length": "6–8 hr return, 11 km (from Queenstown)",
+        "difficulty": "Advanced tramping track",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/ben-lomond-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Moke Lake",
+        "details": "Small lake beside camp",
+        "url": null
+      },
+      {
+        "activity": "Canoe / kayak",
+        "where": "Moke Lake",
+        "details": "Bring your own; boat speed limit 5 km/h",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-campsite/"
+      },
+      {
+        "activity": "Fishing",
+        "where": "Moke Lake",
+        "details": "Fish & Game licence needed",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Moke_Lake.jpg/1280px-Moke_Lake.jpg",
+        "credit": "André Richard Chalmers / Wikimedia Commons (CC BY-SA 3.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Moke_Lake.jpg"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Moke_Lake1.jpg/1280px-Moke_Lake1.jpg",
+        "credit": "jokin.lacalle / Wikimedia Commons (CC BY 2.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Moke_Lake1.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Quiet small lake surrounded by mountains",
+        "Walks start at camp",
+        "Low cost"
+      ],
+      "cons": [
+        "Non-flush toilets only, no showers",
+        "No power"
+      ],
+      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Access is about 7 km of gravel road off the Glenorchy road. No fires at any time. Book first: no spaces for walk-ins."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-campsite/",
+      "https://bookings.doc.govt.nz/Web/Default.aspx#!park/815/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/moke-lake-loop-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/lake-dispute-to-moke-lake-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/bobs-cove-track-and-nature-walk/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/queenstown-area/things-to-do/ben-lomond-track/"
+    ],
+    "tags": [
+      "lake",
+      "swimming",
+      "canoeing",
+      "mountains",
+      "budget",
+      "doc"
+    ]
+  },
+  {
+    "id": "hans-bay-lake-kaniere-doc-campsite",
+    "name": "Hans Bay – Lake Kaniere Campsite (DOC)",
+    "region": "West Coast",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -42.80872933,
+    "lng": 171.15481125,
+    "drive_from_christchurch": {
+      "km": 268,
+      "minutes": 226,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/Web/Default.aspx#!park/794/",
+      "method": "Online booking",
+      "phone": "+64 3 731 1895",
+      "email": null
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/campsites/hans-bay-lake-kaniere-campsite/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Adult (18+) $15, child (5–17) $7.50, infant (0–4) free",
+      "estimated_total_for_trip": 1403,
+      "estimate_basis": "7×$15 + 3×$7.50 = $127.50/night × 11 nights = $1,402.50",
+      "notes": "Bookings required. DOC Campsite Pass valid. Pack in, pack out (no rubbish facilities)."
+    },
+    "availability": {
+      "status": "available",
+      "detail": "Free non-powered sites per night (of 40 units): 25 Dec 35, 26 Dec 30, 27 Dec 31, 28 Dec 27, 29 Dec 25, 30 Dec 27, 31 Dec 19, 1 Jan 29, 2 Jan 31, 3 Jan 37, 4 Jan 37. At least 19 sites free every night; 19 sites free for the whole 11-night stay. Enough for 10 people on 2–3 sites.",
+      "checked_at": "2026-11-29",
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+    },
+    "site_types": [
+      "Non-powered/tent sites (40)"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Flush toilets",
+      "Water from tap (boil 3 minutes before use)",
+      "Shelter for cooking",
+      "Jetty",
+      "Boat launching"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "good",
+      "why": "Large grassy lake-front site with swimming, jetty fishing and short forest walks to beaches and waterfalls; no showers."
+    },
+    "attractions": [
+      {
+        "name": "Dorothy Falls",
+        "distance_km": 4.5,
+        "note": "Roadside waterfall"
+      },
+      {
+        "name": "Hokitika",
+        "distance_km": 19,
+        "note": "Town; DOC gives 19 km to Hokitika"
+      },
+      {
+        "name": "Hokitika Gorge",
+        "distance_km": 42.8,
+        "note": "Turquoise river gorge"
+      },
+      {
+        "name": "Lake Mahinapua",
+        "distance_km": 29.7,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Lake Kaniere short walks",
+        "distance_km_from_camp": 0,
+        "length": "2–15 min",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-short-walks/"
+      },
+      {
+        "name": "Lake Kaniere Walkway",
+        "distance_km_from_camp": 0,
+        "length": "4 hr one way, 10.1 km",
+        "difficulty": "Intermediate",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-walkway/"
+      },
+      {
+        "name": "Kaniere Water Race Walkway",
+        "distance_km_from_camp": null,
+        "length": "4 hr one way, 9.9 km",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/kaniere-water-race-walkway/"
+      },
+      {
+        "name": "Mount Tuhua Track",
+        "distance_km_from_camp": 0,
+        "length": "7 hr return, 7.6 km (starts at southern end of Hans Bay)",
+        "difficulty": "Advanced tramping track",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/mount-tuhua-track/"
+      },
+      {
+        "name": "Hokitika Gorge Walk",
+        "distance_km_from_camp": 42.8,
+        "length": "1 hr 30 min loop, 1.6 km",
+        "difficulty": "Easy (wheelchair accessible parts)",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/hokitika-gorge-scenic-reserve/things-to-do/tracks/hokitika-gorge-walk/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Hans Bay, Lake Kaniere",
+        "details": "Lake swimming beside camp",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/campsites/hans-bay-lake-kaniere-campsite/"
+      },
+      {
+        "activity": "Fishing",
+        "where": "Jetty at Hans Bay",
+        "details": "Fish from the jetty or a boat; licence needed",
+        "url": null
+      },
+      {
+        "activity": "Boating / kayaking",
+        "where": "Lake Kaniere",
+        "details": "Boat launching at the campsite; bring your own",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/A_pier_on_Lake_Kaniere%2C_West_Coast%2C_New_Zealand_01.jpg/1280px-A_pier_on_Lake_Kaniere%2C_West_Coast%2C_New_Zealand_01.jpg",
+        "credit": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:A_pier_on_Lake_Kaniere,_West_Coast,_New_Zealand_01.jpg"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Lake_Kaniere_panorama%2C_West_Coast%2C_New_Zealand.jpg/1280px-Lake_Kaniere_panorama%2C_West_Coast%2C_New_Zealand.jpg",
+        "credit": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Kaniere_panorama,_West_Coast,_New_Zealand.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Large grassy lake-front sites",
+        "Good availability over Christmas (checked 29 Nov 2026)",
+        "Cheap"
+      ],
+      "cons": [
+        "No showers, no power",
+        "Tap water must be boiled",
+        "No rubbish facilities"
+      ],
+      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. West Coast: expect sandflies and rain; bring repellent and a good fly. No fires at any time. Dogs only with a DOC permit."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/campsites/hans-bay-lake-kaniere-campsite/",
+      "https://bookings.doc.govt.nz/Web/Default.aspx#!park/794/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-short-walks/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/lake-kaniere-walkway/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/kaniere-water-race-walkway/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/lake-kaniere-scenic-reserve/things-to-do/tracks/mount-tuhua-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/hokitika-gorge-scenic-reserve/things-to-do/tracks/hokitika-gorge-walk/"
+    ],
+    "tags": [
+      "lake",
+      "swimming",
+      "fishing",
+      "bush",
+      "budget",
+      "doc"
+    ]
+  },
+  {
+    "id": "punakaiki-beach-camp",
+    "name": "Punakaiki Beach Camp",
+    "region": "West Coast",
+    "operator": "Private holiday park",
+    "type": "Holiday park",
+    "lat": -42.1065646,
+    "lng": 171.3365481,
+    "drive_from_christchurch": {
+      "km": 287,
+      "minutes": 243,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://www.smartbooking.co.nz/sfxbook/?hostel=punakaikibeachcamp&agent=PUNAKAIKIBEACHCAMP",
+      "method": "Online booking",
+      "phone": "+64 3 731 1894",
+      "email": "info@punakaikibeachcamp.co.nz"
+    },
+    "website": "https://www.punakaikibeachcamp.co.nz/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Booking system shows 'Unpowered Site $26' with adult/child selectors; the website does not publish whether this is per person or per site, or a child rate.",
+      "estimated_total_for_trip": null,
+      "estimate_basis": "Not computed: the rate basis is not published. If $26 is per person for all 10 people: 10×$26×11 = $2,860 (unconfirmed).",
+      "notes": "All sites include hot showers and kitchen use. Laundry $6 per load."
+    },
+    "availability": {
+      "status": "partial",
+      "detail": "Unpowered sites, one night at a time: free on 25 Dec, 26 Dec and 2 Jan (9 sites offered in the selector on 25 Dec); sold out 27 Dec – 1 Jan and 3–4 Jan. 11-night search: sold. Powered sites sold every night.",
+      "checked_at": "2026-11-29",
+      "how_checked": "Smartbooking page in agent-browser, 25 Dec 2026 → 5 Jan 2027 as 11 nights, then each night separately. Notes in data/notes/availability-further-afield.md"
+    },
+    "site_types": [
+      "Non-powered sites (beach, bush or near facilities)",
+      "Powered sites (30)",
+      "Cabins",
+      "Holiday houses"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Hot showers (included)",
+      "Flush toilets",
+      "Communal kitchen/dining (microwaves, stoves, fridges, freezers, free utensils)",
+      "Group kitchen with covered dining",
+      "Laundry (coin)",
+      "Wi-Fi in kitchen/dining",
+      "Dump station",
+      "Drinking water",
+      "On-site shop"
+    ],
+    "dogs_allowed": null,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Beach less than a minute's walk away, Pancake Rocks paved walk nearby, sites near facilities for families."
+    },
+    "attractions": [
+      {
+        "name": "Pancake Rocks and Blowholes",
+        "distance_km": 1.4,
+        "note": "Paved, child-friendly walk"
+      },
+      {
+        "name": "Truman Track",
+        "distance_km": 2.5,
+        "note": "Rainforest to wild coastline"
+      },
+      {
+        "name": "Greymouth",
+        "distance_km": 45.0,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Pancake Rocks and Blowholes Walk",
+        "distance_km_from_camp": 1.4,
+        "length": "30 min loop, 1.1 km",
+        "difficulty": "Easy (wheelchair accessible)",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pancake-rocks-and-blowholes-walk/"
+      },
+      {
+        "name": "Pororari River Track",
+        "distance_km_from_camp": null,
+        "length": "1 hr 30 min, 7 km return",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pororari-river-track/"
+      },
+      {
+        "name": "Punakaiki–Pororari Loop",
+        "distance_km_from_camp": null,
+        "length": "3 hr loop, 11 km",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/punakaiki-pororari-loop/"
+      },
+      {
+        "name": "Truman Track",
+        "distance_km_from_camp": 2.5,
+        "length": "30 min return, 1.4 km",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/truman-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Kayak / paddleboard",
+        "where": "Pororari River",
+        "details": "Pure Punakaiki offers kayaking and paddle boarding (per the camp website)",
+        "url": "https://www.punakaikibeachcamp.co.nz/facilities/"
+      },
+      {
+        "activity": "Beach",
+        "where": "Punakaiki beach at the camp",
+        "details": "Wild West Coast surf: paddling only, swimming can be dangerous",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://www.punakaikibeachcamp.co.nz/wp-content/uploads/2026/05/97A9935-1200x800.jpg",
+        "credit": "Punakaiki Beach Camp (official website)",
+        "source_page": "https://www.punakaikibeachcamp.co.nz/campsites/"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Pororari_River_meeting_Bullock_Creek_and_Tasman_Sea_%286706346055%29.jpg/1280px-Pororari_River_meeting_Bullock_Creek_and_Tasman_Sea_%286706346055%29.jpg",
+        "credit": "Akos Kokai / Wikimedia Commons (CC BY 2.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pororari_River_meeting_Bullock_Creek_and_Tasman_Sea_(6706346055).jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Beach and river beside the camp",
+        "Close to Pancake Rocks and Paparoa Great Walk",
+        "Hot showers and full kitchen included"
+      ],
+      "cons": [
+        "Mostly sold out over New Year",
+        "Rate basis unclear online"
+      ],
+      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. West Coast sandflies and rain; the sea is rough and not safe for swimming."
+    },
+    "sources": [
+      "https://www.punakaikibeachcamp.co.nz/",
+      "https://www.punakaikibeachcamp.co.nz/campsites/",
+      "https://www.punakaikibeachcamp.co.nz/facilities/",
+      "https://www.smartbooking.co.nz/sfxbook/?hostel=punakaikibeachcamp&agent=PUNAKAIKIBEACHCAMP",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pancake-rocks-and-blowholes-walk/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/pororari-river-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/punakaiki-pororari-loop/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/west-coast/places/paparoa-national-park/things-to-do/tracks/truman-track/"
+    ],
+    "tags": [
+      "beach",
+      "river",
+      "bush",
+      "holiday-park",
+      "paparoa"
+    ]
+  },
+  {
+    "id": "kerr-bay-doc-campsite",
+    "name": "Kerr Bay Campsite (DOC), St Arnaud",
+    "region": "Nelson Lakes",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -41.806169,
+    "lng": 172.847046,
+    "drive_from_christchurch": {
+      "km": 350,
+      "minutes": 289,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/Web/Default.aspx#!park/733/",
+      "method": "Online booking",
+      "phone": "+64 3 521 1806",
+      "email": null
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/campsites/kerr-bay-campsite/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "19 Oct – 30 Apr, non-powered: adult (18+) $27, child (5–17) $13.50, infant (0–4) free. Powered: adult $30, child $15.",
+      "estimated_total_for_trip": 2525,
+      "estimate_basis": "7×$27 + 3×$13.50 = $229.50/night × 11 nights = $2,524.50",
+      "notes": "Hot showers need tokens (camp host or visitor centre). Max stay 14 nights. DOC Campsite Pass not valid 19 Oct – 30 Apr."
+    },
+    "availability": {
+      "status": "partial",
+      "detail": "Free non-powered sites per night (Kaka zone tents-only 8 units + Kiwi zone 5 units): 25 Dec 4, 26 Dec 1, 27 Dec 0, 28 Dec 0, 29 Dec 3, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 0, 3 Jan 3, 4 Jan 4. Effectively full for the group; only 25 Dec, 29 Dec, 3 Jan and 4 Jan have 3+ sites.",
+      "checked_at": "2026-11-29",
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+    },
+    "site_types": [
+      "Non-powered/tent sites (15; Kaka zone is grassy, tents only)",
+      "Powered sites (10)"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Flush toilets",
+      "Hot showers (token)",
+      "Water from tap",
+      "Cooking shelter with electric cookers",
+      "Washing machine and dryer",
+      "Dump station",
+      "Wheelchair accessible toilet/shower",
+      "Boat ramp nearby"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Lake-edge camp 500 m from the village shop, short flat walks, swimming and water-taxi trips; DOC calls the Lake Rotoiti area great for families."
+    },
+    "attractions": [
+      {
+        "name": "St Arnaud village",
+        "distance_km": 0.9,
+        "note": "Shop 500 m from camp"
+      },
+      {
+        "name": "West Bay, Lake Rotoiti",
+        "distance_km": 3.4,
+        "note": ""
+      },
+      {
+        "name": "Mount Robert car park",
+        "distance_km": 7.4,
+        "note": "Trackhead"
+      },
+      {
+        "name": "Lake Rotoroa",
+        "distance_km": 26.2,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Lake Rotoiti/Kerr Bay walks",
+        "distance_km_from_camp": 0,
+        "length": "Various, up to 1 hr 30 min",
+        "difficulty": "Easy (some wheelchair accessible)",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoiti-kerr-bay-walks/"
+      },
+      {
+        "name": "Whisky Falls",
+        "distance_km_from_camp": 0,
+        "length": "3 hr return, 10.8 km",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/whisky-falls/"
+      },
+      {
+        "name": "Mount Robert Circuit",
+        "distance_km_from_camp": 7.4,
+        "length": "5 hr, 9 km loop",
+        "difficulty": "Advanced tramping track",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/mount-robert-circuit/"
+      },
+      {
+        "name": "St Arnaud Range Track",
+        "distance_km_from_camp": null,
+        "length": "5 hr return, 10 km",
+        "difficulty": "Advanced tramping track",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/st-arnaud-range-track/"
+      },
+      {
+        "name": "Lake Rotoiti Circuit",
+        "distance_km_from_camp": 0,
+        "length": "7–10 hr, 23–31 km loop (option: water taxi one way)",
+        "difficulty": "Intermediate",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoiti-circuit/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Water taxi",
+        "where": "Kerr Bay jetty, Lake Rotoiti",
+        "details": "Rotoiti Water Taxis – trips to Lakehead/Coldwater huts and lake tours",
+        "url": "https://www.rotoitiwatertaxis.co.nz/"
+      },
+      {
+        "activity": "Swimming",
+        "where": "Kerr Bay",
+        "details": "Lake swimming at Kerr Bay (cold mountain lake)",
+        "url": null
+      },
+      {
+        "activity": "Kayaking / boating",
+        "where": "Lake Rotoiti",
+        "details": "Boat ramp next to camp; bring your own",
+        "url": null
+      },
+      {
+        "activity": "Fishing",
+        "where": "Lake Rotoiti",
+        "details": "Trout; licence needed",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/View_of_Lake_Rotoiti_from_Kerr_Bay_in_St_Arnaud_%284671453699%29.jpg/1280px-View_of_Lake_Rotoiti_from_Kerr_Bay_in_St_Arnaud_%284671453699%29.jpg",
+        "credit": "edwin.11 / Wikimedia Commons (CC BY 2.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:View_of_Lake_Rotoiti_from_Kerr_Bay_in_St_Arnaud_(4671453699).jpg"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lake_Rotoiti%2C_New_Zealand_%281%29.JPG/1280px-Lake_Rotoiti%2C_New_Zealand_%281%29.JPG",
+        "credit": "Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lake_Rotoiti,_New_Zealand_(1).JPG"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Lake-edge setting in beech forest",
+        "Hot showers and kitchen shelter",
+        "Many walks from camp"
+      ],
+      "cons": [
+        "Small (15 tent sites) and almost fully booked over New Year",
+        "Shower tokens needed"
+      ],
+      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Sandflies at the lake edge. No fires at any time. Book early; no spaces for walk-ins."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/campsites/kerr-bay-campsite/",
+      "https://bookings.doc.govt.nz/Web/Default.aspx#!park/733/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoiti-kerr-bay-walks/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/whisky-falls/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/mount-robert-circuit/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/st-arnaud-range-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/nelson-lakes-national-park/things-to-do/tracks/lake-rotoiti-circuit/",
+      "https://www.rotoitiwatertaxis.co.nz/"
+    ],
+    "tags": [
+      "lake",
+      "swimming",
+      "bush",
+      "walks",
+      "doc"
+    ]
+  },
+  {
+    "id": "totaranui-doc-campground",
+    "name": "Tōtaranui Campground (DOC), Abel Tasman",
+    "region": "Abel Tasman",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -40.820489,
+    "lng": 173.002568,
+    "drive_from_christchurch": {
+      "km": 497,
+      "minutes": 408,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/Web/Default.aspx#!park/773/",
+      "method": "Online booking",
+      "phone": null,
+      "email": null
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/campsites/totaranui-campground/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "9 Feb – 25 Dec: adult (18+) $18, child (5–17) $9. 26 Dec – 8 Feb: adult $20, child $10, infant (0–4) free; minimum $40 per site per night.",
+      "estimated_total_for_trip": 1853,
+      "estimate_basis": "25 Dec: 7×$18 + 3×$9 = $153. 26 Dec – 4 Jan: 7×$20 + 3×$10 = $170 × 10 = $1,700. Total $1,853 on 2 sites (each above the $40 minimum).",
+      "notes": "Each booking is one site, max 6 people with names and ages. Max stay 14 nights from 26 Dec. No refunds. Campfires only in fireplaces, not in fire bans."
+    },
+    "availability": {
+      "status": "partial",
+      "detail": "Free sites per night (of 310 units): 25 Dec 40, 26 Dec 43, 27 Dec 0, 28 Dec 5, 29 Dec 3, 30 Dec 7, 31 Dec 10, 1 Jan 9, 2 Jan 13, 3 Jan 0, 4 Jan 5. Full on 27 Dec and 3 Jan; 2–3 sites free on all other nights, but not as one unbroken stay.",
+      "checked_at": "2026-11-29",
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+    },
+    "site_types": [
+      "Non-powered/tent sites (269) in 23 zones"
+    ],
+    "max_people_per_site": 6,
+    "amenities": [
+      "Flush toilets",
+      "Cold showers",
+      "Water from tap",
+      "Dump station",
+      "Fireplaces (outside fire bans)",
+      "Camp office (8 am–4 pm, 1 Dec–31 Mar) selling ice, repellent, snacks",
+      "Boat launching"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Golden-sand swimming beach, estuary, short easy walks from camp and staff on site; but no hot showers and no shop beyond the camp office."
+    },
+    "attractions": [
+      {
+        "name": "Wainui Falls",
+        "distance_km": 11.4,
+        "note": ""
+      },
+      {
+        "name": "Tākaka",
+        "distance_km": 31.0,
+        "note": "Nearest town for supplies"
+      },
+      {
+        "name": "Te Waikoropupū Springs",
+        "distance_km": 37.0,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Pukatea Walk",
+        "distance_km_from_camp": 0,
+        "length": "30 min return, 0.8 km",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/pukatea-walk/"
+      },
+      {
+        "name": "Headlands Track",
+        "distance_km_from_camp": 0,
+        "length": "1 hr loop, 1.6 km",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/headlands-track/"
+      },
+      {
+        "name": "Anapai Bay (Coast Track north)",
+        "distance_km_from_camp": 0,
+        "length": "2 hr return, 4.2 km",
+        "difficulty": "Intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/anapai-bay/"
+      },
+      {
+        "name": "Tōtaranui to Awaroa Bay",
+        "distance_km_from_camp": 0,
+        "length": "2 hr one way, 7 km (tidal crossing)",
+        "difficulty": "Intermediate",
+        "kid_friendly": false,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/totaranui-to-awaroa-bay/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Tōtaranui beach",
+        "details": "Golden-sand beach with clear water, across the camp road",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/campsites/totaranui-campground/"
+      },
+      {
+        "activity": "Water taxi",
+        "where": "Tōtaranui beach",
+        "details": "Abel Tasman Aqua Taxi runs Marahau/Kaiteriteri ↔ Tōtaranui",
+        "url": "https://www.aquataxi.co.nz/"
+      },
+      {
+        "activity": "Kayaking",
+        "where": "Tōtaranui beach and estuary",
+        "details": "Bring your own or hire from operators at Marahau/Kaiteriteri",
+        "url": null
+      },
+      {
+        "activity": "Fishing / boating",
+        "where": "Tōtaranui",
+        "details": "Boat launching at camp",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Totaranui_Beach_01.jpg/1280px-Totaranui_Beach_01.jpg",
+        "credit": "Krzysztof Golik / Wikimedia Commons (CC BY-SA 4.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Totaranui_Beach_01.jpg"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Totaranui_Beach_late_afternoon.jpg/1280px-Totaranui_Beach_late_afternoon.jpg",
+        "credit": "Pseudopanax / Wikimedia Commons (public domain)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Totaranui_Beach_late_afternoon.jpg"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Famous Abel Tasman beach",
+        "Huge campground (up to 850 people)",
+        "Coast Track walks from camp"
+      ],
+      "cons": [
+        "Cold showers only",
+        "No rubbish facilities (take it all out)",
+        "Remote: long winding road"
+      ],
+      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. Road from Tākaka over Pigeon Saddle is narrow and winding, partly gravel; Takaka Hill on SH60 first. Camp rules ban fireworks, staff may search vehicles for alcohol/drugs and evict for excessive drinking or noise. Sandflies at dusk."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/campsites/totaranui-campground/",
+      "https://bookings.doc.govt.nz/Web/Default.aspx#!park/773/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/pukatea-walk/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/headlands-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/anapai-bay/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/totaranui-to-awaroa-bay/",
+      "https://www.aquataxi.co.nz/"
+    ],
+    "tags": [
+      "beach",
+      "swimming",
+      "kayaking",
+      "walks",
+      "doc",
+      "large-groups"
+    ]
+  },
+  {
+    "id": "momorangi-bay-campground",
+    "name": "Momorangi Bay Campground (DOC), Queen Charlotte Sound",
+    "region": "Marlborough",
+    "operator": "DOC",
+    "type": "DOC campsite",
+    "lat": -41.270255,
+    "lng": 173.940843,
+    "drive_from_christchurch": {
+      "km": 351,
+      "minutes": 306,
+      "source": "OSRM (router.project-osrm.org), from Christchurch CBD -43.5321,172.6362"
+    },
+    "booking": {
+      "url": "https://bookings.doc.govt.nz/Web/Default.aspx#!park/740/",
+      "method": "Online booking",
+      "phone": null,
+      "email": null
+    },
+    "website": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/campsites/momorangi-campsite/",
+    "cost": {
+      "currency": "NZD",
+      "tent_site_per_night": "Off-peak (to 25 Dec) non-powered: adult $25, child (5–17) $12.50. Peak (26 Dec – 8 Feb) non-powered: adult $27, child $13.50, infant free. Powered peak: adult $30, child $15.",
+      "estimated_total_for_trip": 2508,
+      "estimate_basis": "25 Dec: 7×$25 + 3×$12.50 = $212.50. 26 Dec – 4 Jan: 7×$27 + 3×$13.50 = $229.50 × 10 = $2,295. Total $2,507.50.",
+      "notes": "26 Dec – 11 Jan: minimum fee per site is 2 adults. Showers $1 per 5 min; laundry coin-operated. No cash out; nearest ATM 25 min away."
+    },
+    "availability": {
+      "status": "partial",
+      "detail": "Free non-powered sites per night (inland unpowered + smaller non-powered; foreshore sites 0 every night): 25 Dec 14, 26 Dec 13, 27 Dec 5, 28 Dec 2, 29 Dec 3, 30 Dec 0, 31 Dec 0, 1 Jan 0, 2 Jan 0, 3 Jan 0, 4 Jan 0. Inland powered sites also free 25–29 Dec only. Workable for 25–29 Dec; full 30 Dec – 4 Jan.",
+      "checked_at": "2026-11-29",
+      "how_checked": "Queried the DOC booking system (bookings.doc.govt.nz, Tyler RDR search/place + search/grid API from the booking page in agent-browser) for 25 Dec 2026 → 5 Jan 2027, counted free sites per night. No booking made. Method in data/notes/availability-further-afield.md"
+    },
+    "site_types": [
+      "Non-powered/tent sites (36)",
+      "Powered sites (100)",
+      "2-person cabins"
+    ],
+    "max_people_per_site": null,
+    "amenities": [
+      "Flush toilets",
+      "Hot showers ($1 coin)",
+      "Communal kitchen (jug, toaster, microwave, electric hob, fridge, freezer)",
+      "Laundry (coin)",
+      "Water from tap (UV treated)",
+      "Wheelchair accessible showers/toilets",
+      "Boat wash",
+      "Jetty",
+      "Paid Wi-Fi",
+      "Phone"
+    ],
+    "dogs_allowed": false,
+    "kid_friendly": {
+      "rating": "great",
+      "why": "Sheltered bay for swimming and small boats, short forest loop walk, full kitchen and hot showers."
+    },
+    "attractions": [
+      {
+        "name": "Ngākuta Bay",
+        "distance_km": 3.3,
+        "note": "Nearest boat ramp"
+      },
+      {
+        "name": "Anakiwa",
+        "distance_km": 8.1,
+        "note": "End of the Queen Charlotte Track"
+      },
+      {
+        "name": "Picton",
+        "distance_km": 14.0,
+        "note": "Ferries, shops"
+      },
+      {
+        "name": "Havelock",
+        "distance_km": 20.7,
+        "note": ""
+      }
+    ],
+    "hikes": [
+      {
+        "name": "Momorangi Forest Experience Walk",
+        "distance_km_from_camp": 0,
+        "length": "20 min return",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/momorangi-forest-experience-walk/"
+      },
+      {
+        "name": "Governors Bay Track",
+        "distance_km_from_camp": null,
+        "length": "10 min one way to a swimming beach",
+        "difficulty": "Easy",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/governors-bay-track/"
+      },
+      {
+        "name": "Queen Charlotte Track (Anakiwa end)",
+        "distance_km_from_camp": 8.1,
+        "length": "73.5 km total; walk any section as a day trip",
+        "difficulty": "Easy to intermediate",
+        "kid_friendly": true,
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/queen-charlotte-track/"
+      }
+    ],
+    "water_activities": [
+      {
+        "activity": "Swimming",
+        "where": "Momorangi Bay",
+        "details": "Sheltered bay in front of camp",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/campsites/momorangi-campsite/"
+      },
+      {
+        "activity": "Small boats / kayaks",
+        "where": "Momorangi Bay",
+        "details": "Launch small craft from the beach; nearest ramp 4 km at Ngākuta Bay",
+        "url": null
+      },
+      {
+        "activity": "Fishing",
+        "where": "Queen Charlotte Sound",
+        "details": "From boats or the jetty",
+        "url": null
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Momorangi_Bay_Camp.JPG/1280px-Momorangi_Bay_Camp.JPG",
+        "credit": "Mattinbgn / Wikimedia Commons (CC BY 3.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Momorangi_Bay_Camp.JPG"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Momorangi_Bay_Store.JPG/1280px-Momorangi_Bay_Store.JPG",
+        "credit": "Mattinbgn / Wikimedia Commons (CC BY 3.0)",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Momorangi_Bay_Store.JPG"
+      }
+    ],
+    "review_summary": {
+      "rating": null,
+      "pros": [
+        "Sheltered Sounds bay",
+        "Hot showers and good kitchen",
+        "Close to Picton"
+      ],
+      "cons": [
+        "Foreshore sites all booked",
+        "Full from 30 Dec",
+        "Coin-operated showers"
+      ],
+      "considerations": "No review score could be read: review sites (Google, TripAdvisor, CamperMate, Rankers) did not return data to a plain page fetch, and web search was not available in this session. Pros/cons below come from the official page, not from reviews. No fires at any time. Queen Charlotte Drive is winding. Check Marlborough road closures before you travel."
+    },
+    "sources": [
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/campsites/momorangi-campsite/",
+      "https://bookings.doc.govt.nz/Web/Default.aspx#!park/740/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/momorangi-forest-experience-walk/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/governors-bay-track/",
+      "https://www.doc.govt.nz/parks-and-recreation/places-to-go/marlborough/places/queen-charlotte-sound-totaranui-area/things-to-do/tracks/queen-charlotte-track/"
+    ],
+    "tags": [
+      "coast",
+      "swimming",
+      "boating",
+      "sounds",
+      "doc"
+    ]
+  }
+]
