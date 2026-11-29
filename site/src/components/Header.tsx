@@ -28,11 +28,11 @@ export function Header({ campsites, dark, onToggleDark, onStatusClick }: Props) 
               <Flex gap="3" mt="2" wrap="wrap" className="trip-facts">
                 <Flex align="center" gap="1">
                   <CalendarIcon />
-                  <Text size="2">25 Dec 2026 – 5 Jan 2027 · 11 nights</Text>
+                  <Text size="2">2 nights, any time 25 Dec 2026 – 5 Jan 2027</Text>
                 </Flex>
                 <Flex align="center" gap="1">
                   <PersonIcon />
-                  <Text size="2">10 people (7 adults, 3 children)</Text>
+                  <Text size="2">11 people (8 adults, 3 children)</Text>
                 </Flex>
                 <Flex align="center" gap="1">
                   <span aria-hidden>⛺</span>
