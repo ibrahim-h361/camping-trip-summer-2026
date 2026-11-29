@@ -21,7 +21,7 @@ import type { ExplorerState } from './lib/urlState'
 import { Header } from './components/Header'
 import { FiltersPanel, type FilterBounds } from './components/FiltersPanel'
 import { CampCard } from './components/CampCard'
-import { MapView } from './components/MapView'
+import { MapView } from './components/LazyMaps'
 import { CompareTable } from './components/CompareTable'
 
 function useMediaQuery(q: string) {
@@ -193,7 +193,7 @@ export function Explorer({
       </Flex>
     ) : (
       <div className="card-grid">
-        {results.map((c) => (
+        {results.map((c, i) => (
           <CampCard
             key={c.id}
             ref={(el) => {
@@ -204,6 +204,7 @@ export function Explorer({
             selected={c.id === selectedId}
             onSelect={selectFromList}
             onOpenPhoto={onOpenPhoto}
+            priority={i === 0}
           />
         ))}
       </div>
@@ -239,8 +240,8 @@ export function Explorer({
         <Flex className="page-width" px={{ initial: '4', md: '5' }} py="3" gap="3" align="center" wrap="wrap">
           <Box className="toolbar__search">
             <TextField.Root
-              size="2"
-              placeholder="Search name, region, attractions, hikes, tags…"
+              size={{ initial: '3', md: '2' }}
+              placeholder="Search name, region, hikes, tags…"
               value={filters.q}
               onChange={(e) => setFilters((f) => ({ ...f, q: e.target.value }))}
               aria-label="Search campsites"
@@ -259,7 +260,7 @@ export function Explorer({
           </Box>
 
           {!hasSidebar && (
-            <Button variant="soft" color="gray" onClick={() => setFiltersOpen(true)}>
+            <Button variant="soft" color="gray" size={{ initial: '3', md: '2' }} className="toolbar__filters" onClick={() => setFiltersOpen(true)}>
               <MixerHorizontalIcon /> Filters
               {nActive > 0 && (
                 <Badge variant="solid" radius="full" size="1">
@@ -270,11 +271,11 @@ export function Explorer({
           )}
 
           {view === 'explore' && (
-            <Flex align="center" gap="2">
+            <Flex align="center" gap="2" className="toolbar__sort">
               <Text size="2" color="gray" className="hide-xs">
                 Sort
               </Text>
-              <Select.Root value={sort} onValueChange={(v) => setSort(v as SortKey)}>
+              <Select.Root value={sort} onValueChange={(v) => setSort(v as SortKey)} size={{ initial: '3', md: '2' }}>
                 <Select.Trigger aria-label="Sort by" />
                 <Select.Content>
                   {SORTS.map((s) => (
@@ -287,7 +288,7 @@ export function Explorer({
             </Flex>
           )}
 
-          <SegmentedControl.Root value={viewValue} onValueChange={onViewChange} aria-label="View">
+          <SegmentedControl.Root value={viewValue} onValueChange={onViewChange} aria-label="View" className="toolbar__view" size={{ initial: '3', md: '2' }}>
             {isSplit ? (
               <SegmentedControl.Item value="explore">Map + list</SegmentedControl.Item>
             ) : (
@@ -343,9 +344,9 @@ export function Explorer({
         <Text as="p" size="2" color="gray">
           {checkedNote(campsites)}; confirm on the booking site before booking.
         </Text>
-        <Text as="p" size="1" color="gray" mt="1">
+        <Text as="p" size={{ initial: '2', md: '1' }} color="gray" mt="1">
           Map data &copy;{' '}
-          <Link href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" size="1">
+          <Link href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" size={{ initial: '2', md: '1' }}>
             OpenStreetMap
           </Link>{' '}
           contributors. Costs are estimates for 7 adults + 3 children, 11 nights, tent sites.
@@ -353,21 +354,24 @@ export function Explorer({
       </footer>
 
       <Dialog.Root open={filtersOpen && !hasSidebar} onOpenChange={setFiltersOpen}>
-        <Dialog.Content maxWidth="420px" aria-describedby={undefined}>
-          <Flex justify="between" align="center" mb="2">
+        <Dialog.Content className="filter-sheet" maxWidth="440px" aria-describedby={undefined}>
+          <Flex justify="between" align="center" className="sheet__head">
             <Dialog.Title size="4" mb="0">
               Filter campsites
             </Dialog.Title>
             <Dialog.Close>
-              <IconButton variant="ghost" color="gray" aria-label="Close filters">
-                <Cross2Icon />
+              <IconButton variant="soft" color="gray" size="3" aria-label="Close filters">
+                <Cross2Icon width="20" height="20" />
               </IconButton>
             </Dialog.Close>
           </Flex>
-          {filtersPanel(false)}
-          <Flex justify="end" mt="4">
+          <div className="sheet__body">{filtersPanel(false)}</div>
+          <Flex justify="between" align="center" gap="3" className="sheet__foot">
+            <Button variant="soft" color="gray" size="3" onClick={clear} disabled={nActive === 0}>
+              Clear all{nActive ? ` (${nActive})` : ''}
+            </Button>
             <Dialog.Close>
-              <Button>Show {results.length} results</Button>
+              <Button size="3">Show {results.length} result{results.length === 1 ? '' : 's'}</Button>
             </Dialog.Close>
           </Flex>
         </Dialog.Content>

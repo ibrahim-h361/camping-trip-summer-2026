@@ -12,10 +12,12 @@ interface Props {
   selected: boolean
   onSelect: (c: Campsite) => void
   onOpenPhoto: (c: Campsite, index: number) => void
+  /** The first card's photo is the page's largest paint on phones: load it at once. */
+  priority?: boolean
 }
 
 export const CampCard = forwardRef<HTMLDivElement, Props>(function CampCard(
-  { c, selected, onSelect, onOpenPhoto },
+  { c, selected, onSelect, onOpenPhoto, priority = false },
   ref,
 ) {
   const drive = formatDrive(c)
@@ -49,7 +51,14 @@ export const CampCard = forwardRef<HTMLDivElement, Props>(function CampCard(
             if (photo) onOpenPhoto(c, 0)
           }}
         >
-          <SafeImage src={photo?.url} alt={c.name} className="camp-card__img" />
+          <SafeImage
+            src={photo?.url}
+            alt={c.name}
+            className="camp-card__img"
+            sizes="(max-width: 639px) 100vw, 400px"
+            loading={priority ? 'eager' : 'lazy'}
+            fetchPriority={priority ? 'high' : undefined}
+          />
           {c.photos.length > 1 && (
             <span className="camp-card__photo-count">
               <ImageIcon /> {c.photos.length}
@@ -64,7 +73,7 @@ export const CampCard = forwardRef<HTMLDivElement, Props>(function CampCard(
             <Heading as="h3" size="3" className="clamp-2">
               {c.name}
             </Heading>
-            <Text as="p" size="1" color="gray">
+            <Text as="p" size={{ initial: '2', md: '1' }} color="gray">
               {[c.region, c.type].filter(Boolean).join(' · ') || 'Region not listed'}
             </Text>
           </Box>
@@ -73,7 +82,7 @@ export const CampCard = forwardRef<HTMLDivElement, Props>(function CampCard(
 
         <Flex justify="between" align="end" gap="3" wrap="wrap">
           <Flex direction="column" gap="1">
-            <Text size="1" color="gray">
+            <Text size={{ initial: '2', md: '1' }} color="gray">
               Drive from Christchurch
             </Text>
             <Flex align="center" gap="1">
@@ -84,7 +93,7 @@ export const CampCard = forwardRef<HTMLDivElement, Props>(function CampCard(
             </Flex>
           </Flex>
           <Flex direction="column" gap="1" align="end">
-            <Text size="1" color="gray">
+            <Text size={{ initial: '2', md: '1' }} color="gray">
               Est. trip cost
             </Text>
             <Text size="4" weight="bold" className="tabular">

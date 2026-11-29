@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { MapContainer, TileLayer, CircleMarker, Popup, Marker, Tooltip as LTooltip, useMap } from 'react-leaflet'
 import L from 'leaflet'
+import 'leaflet/dist/leaflet.css'
+import './map.css'
 import { Box, Button, Flex, Text } from '@radix-ui/themes'
 import type { Campsite } from '../types'
 import { STATUS_META, STATUS_ORDER, formatCost, formatDrive } from '../lib/format'
@@ -132,7 +134,7 @@ export function MapView({ campsites, selectedId, flyToken, dark, onSelect }: Pro
                   <Text size="2" weight="bold">
                     {c.name}
                   </Text>
-                  <Text size="1" color="gray">
+                  <Text size={{ initial: '2', md: '1' }} color="gray">
                     {[c.region, formatDrive(c)].filter(Boolean).join(' · ')}
                   </Text>
                   <Flex gap="2" align="center">
@@ -154,15 +156,15 @@ export function MapView({ campsites, selectedId, flyToken, dark, onSelect }: Pro
         {STATUS_ORDER.map((s) => (
           <Flex key={s} align="center" gap="1">
             <span className={`legend-dot pin--${s}`} aria-hidden />
-            <Text size="1">{STATUS_META[s].label}</Text>
+            <Text size={{ initial: '2', md: '1' }}>{STATUS_META[s].label}</Text>
           </Flex>
         ))}
         <Flex align="center" gap="1">
           <span className="legend-start" aria-hidden />
-          <Text size="1">Christchurch</Text>
+          <Text size={{ initial: '2', md: '1' }}>Christchurch</Text>
         </Flex>
         {missing > 0 && (
-          <Text size="1" color="gray">
+          <Text size={{ initial: '2', md: '1' }} color="gray">
             {missing} without map location
           </Text>
         )}

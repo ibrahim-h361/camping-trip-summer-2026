@@ -1,0 +1,57 @@
+/*
+ * Leaflet chrome themed with Radix tokens. Imported by the lazily loaded map chunk
+ * right after leaflet.css, so these rules win over Leaflet's defaults.
+ */
+.leaflet-container {
+  font-family: var(--default-font-family);
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip,
+.leaflet-tooltip {
+  background: var(--color-panel-solid);
+  color: var(--gray-12);
+  box-shadow: var(--shadow-4);
+}
+.leaflet-popup-content-wrapper {
+  border-radius: var(--radius-4);
+}
+.leaflet-popup-content {
+  margin: var(--space-3) var(--space-4);
+  min-width: 200px;
+}
+.leaflet-tooltip {
+  border: 1px solid var(--gray-a5);
+  border-radius: var(--radius-2);
+}
+.leaflet-container a.leaflet-popup-close-button {
+  color: var(--gray-11);
+}
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  background: var(--color-panel-solid);
+  color: var(--gray-12);
+  border-bottom-color: var(--gray-a5);
+}
+.leaflet-control-attribution {
+  background: var(--color-panel-translucent) !important;
+  color: var(--gray-11);
+}
+.leaflet-control-attribution a {
+  color: var(--accent-11);
+}
+
+
+/* Touch: Leaflet's zoom buttons are 30px; make them 44px tap targets. */
+@media (pointer: coarse) {
+  .leaflet-touch .leaflet-bar a {
+    width: var(--tap-target);
+    height: var(--tap-target);
+    line-height: var(--tap-target);
+  }
+  .leaflet-container a.leaflet-popup-close-button {
+    width: var(--tap-target);
+    height: var(--tap-target);
+    font-size: var(--font-size-6);
+    line-height: var(--tap-target);
+  }
+}

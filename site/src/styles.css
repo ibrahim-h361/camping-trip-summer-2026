@@ -12,6 +12,8 @@
   --detail-max-w: 1600px; /* detail page reading width */
   --aside-min-w: 340px; /* detail page side column */
   --minimap-h: 280px;
+  --tap-target: 44px; /* minimum touch target (Apple HIG / WCAG 2.5.5) */
+  --compare-name-w: 140px; /* sticky campsite column in the Compare table on phones */
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -174,8 +176,7 @@ body {
 }
 .map-pane--mobile {
   position: static;
-  height: calc(100dvh - var(--toolbar-h) - var(--space-8));
-  min-height: 360px;
+  min-height: 360px; /* height: see the phone section below */
 }
 
 .card-grid {
@@ -347,45 +348,6 @@ div.img-placeholder {
   height: var(--space-3);
   border-width: 2px;
   box-shadow: 0 0 0 1px var(--accent-11);
-}
-
-/* Leaflet chrome themed with Radix tokens */
-.leaflet-container {
-  font-family: var(--default-font-family);
-}
-.leaflet-popup-content-wrapper,
-.leaflet-popup-tip,
-.leaflet-tooltip {
-  background: var(--color-panel-solid);
-  color: var(--gray-12);
-  box-shadow: var(--shadow-4);
-}
-.leaflet-popup-content-wrapper {
-  border-radius: var(--radius-4);
-}
-.leaflet-popup-content {
-  margin: var(--space-3) var(--space-4);
-  min-width: 200px;
-}
-.leaflet-tooltip {
-  border: 1px solid var(--gray-a5);
-  border-radius: var(--radius-2);
-}
-.leaflet-container a.leaflet-popup-close-button {
-  color: var(--gray-11);
-}
-.leaflet-bar a,
-.leaflet-bar a:hover {
-  background: var(--color-panel-solid);
-  color: var(--gray-12);
-  border-bottom-color: var(--gray-a5);
-}
-.leaflet-control-attribution {
-  background: var(--color-panel-translucent) !important;
-  color: var(--gray-11);
-}
-.leaflet-control-attribution a {
-  color: var(--accent-11);
 }
 
 /* ---------- comparison table ---------- */
@@ -626,4 +588,220 @@ div.img-placeholder {
 .topbar-inner {
   max-width: var(--detail-max-w);
   margin: 0 auto;
+}
+
+
+/* =====================================================================
+   Phones and touch (primary audience). Breakpoints follow Radix: sm 768, md 1024.
+   ===================================================================== */
+
+/* Notched phones in landscape: keep content out of the safe-area insets. */
+.app {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Header status counts: one row that scrolls sideways instead of wrapping to two. */
+.count-strip {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.count-strip::-webkit-scrollbar {
+  display: none;
+}
+.count-badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Toolbar below md: row 1 = search + Filters, row 2 = view switcher, row 3 = sort + count. */
+@media (max-width: 1023px) {
+  .toolbar__search {
+    flex: 1 1 160px;
+    max-width: none;
+  }
+  .toolbar__filters {
+    flex: 0 0 auto;
+  }
+  .toolbar__view {
+    order: 3;
+    flex: 1 1 100%;
+  }
+  .toolbar__sort {
+    order: 4;
+  }
+  .toolbar__count {
+    order: 5;
+    margin-left: auto;
+  }
+}
+
+/* Touch screens: every control at least --tap-target high (Radix sizes top out at 40px). */
+@media (pointer: coarse) {
+  .rt-Button,
+  .rt-IconButton,
+  .rt-SelectTrigger,
+  .rt-TextFieldRoot,
+  .rt-SegmentedControlRoot,
+  .count-badge,
+  .sort-btn {
+    min-height: var(--tap-target);
+    min-width: var(--tap-target);
+  }
+  .hike-table th .rt-Link,
+  .compare .link-btn {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap-target);
+  }
+  .rt-IconButton,
+  .prevnext .rt-Button {
+    min-width: var(--tap-target);
+    justify-content: center;
+  }
+  .filters .rt-CheckboxGroupItem,
+  .filters .toggle-row > .rt-Flex {
+    min-height: var(--tap-target);
+    align-items: center;
+  }
+  .hide-touch {
+    display: none;
+  }
+}
+@media (pointer: fine), (pointer: none) {
+  .show-touch {
+    display: none;
+  }
+}
+
+/* Filters sheet: full-screen on phones, sticky header + "Show N results" footer. */
+.filter-sheet.rt-DialogContent {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: calc(100dvh - var(--space-8));
+}
+.sheet__head,
+.sheet__foot {
+  flex-shrink: 0;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-panel-solid);
+}
+.sheet__head {
+  border-bottom: 1px solid var(--gray-a5);
+}
+.sheet__foot {
+  border-top: 1px solid var(--gray-a5);
+  padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+}
+.sheet__foot .rt-Button:last-child {
+  flex: 1;
+}
+.sheet__body {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-4);
+}
+@media (max-width: 767px) {
+  .rt-BaseDialogScrollPadding:has(> .filter-sheet) {
+    padding: 0;
+  }
+  .filter-sheet.rt-DialogContent {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    border-radius: 0;
+  }
+  .sheet__head {
+    padding-top: calc(var(--space-3) + env(safe-area-inset-top));
+  }
+}
+
+/* Compare table: the campsite column stays put while the other columns scroll sideways.
+   Radix clips the inner <table> (overflow: hidden), which would make the table itself the
+   sticky container; let it overflow so the scroll viewport is the container instead. */
+.compare .rt-TableRootTable {
+  overflow: visible;
+}
+.compare th:first-child,
+.compare td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--color-panel-solid);
+  box-shadow: 1px 0 0 var(--gray-a5);
+}
+/* keep the header tint (Radix uses --gray-a2 on header cells) over the solid sticky background */
+.compare thead th:first-child {
+  background: linear-gradient(var(--gray-a2), var(--gray-a2)), var(--color-panel-solid);
+}
+@media (max-width: 767px) {
+  .compare th:first-child,
+  .compare td:first-child {
+    min-width: var(--compare-name-w);
+    max-width: var(--compare-name-w);
+  }
+}
+
+/* Hikes as stacked blocks on phones */
+.hike-list {
+  display: flex;
+  flex-direction: column;
+}
+.hike-item {
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--gray-a5);
+}
+.hike-item:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* Lightbox: horizontal swipes are ours, vertical scroll and pinch zoom stay with the browser. */
+.lightbox__stage {
+  touch-action: pan-y pinch-zoom;
+}
+
+/* Phone map view: leave a strip of page above/below so a finger can still scroll the page. */
+.map-pane--mobile {
+  height: 70dvh;
+}
+.map-loading {
+  background: var(--gray-a3);
+}
+
+/* Detail page: sticky booking bar on phones */
+.booking-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000; /* above Leaflet panes */
+  padding: var(--space-3) var(--space-4);
+  padding-bottom: calc(var(--space-3) + env(safe-area-inset-bottom));
+  padding-left: calc(var(--space-4) + env(safe-area-inset-left));
+  padding-right: calc(var(--space-4) + env(safe-area-inset-right));
+  background: var(--color-panel-solid);
+  border-top: 1px solid var(--gray-a5);
+  box-shadow: var(--shadow-5);
+}
+.booking-bar__buttons > * {
+  flex: 1;
+}
+@media (max-width: 767px) {
+  .detail-page--with-bar {
+    padding-bottom: calc(var(--space-9) + var(--space-7) + env(safe-area-inset-bottom));
+  }
+}
+
+/* Phones in landscape: the header would fill the whole first screen, so drop the trip facts. */
+@media (max-height: 500px) and (orientation: landscape) {
+  .site-header .trip-facts,
+  .site-header .eyebrow {
+    display: none;
+  }
 }

@@ -24,14 +24,14 @@ interface Props {
   bounds: FilterBounds
   onChange: (f: Filters) => void
   onClear: () => void
-  /** false inside the filters dialog, which has its own title */
+  /** false inside the filters sheet, which has its own title and clear button */
   showTitle?: boolean
 }
 
 function Group({ label, children }: { label: string; children: ReactNode }) {
   return (
     <Flex direction="column" gap="2">
-      <Text as="div" size="1" weight="bold" color="gray" className="filter-label">
+      <Text as="div" size={{ initial: '2', md: '1' }} weight="bold" color="gray" className="filter-label">
         {label}
       </Text>
       {children}
@@ -41,10 +41,10 @@ function Group({ label, children }: { label: string; children: ReactNode }) {
 
 function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (v: boolean) => void }) {
   return (
-    <Text as="label" size="2">
+    <Text as="label" size="2" className="toggle-row">
       <Flex gap="2" align="center" justify="between">
         {label}
-        <Switch size="1" checked={checked} onCheckedChange={onChange} />
+        <Switch size={{ initial: "3", md: "1" }} checked={checked} onCheckedChange={onChange} />
       </Flex>
     </Text>
   )
@@ -65,16 +65,17 @@ export function FiltersPanel({ filters: f, bounds, onChange, onClear, showTitle 
 
   return (
     <Flex direction="column" gap="4" className="filters">
-      <Flex justify={showTitle ? 'between' : 'end'} align="center">
-        {showTitle && (
+      {/* In the phone sheet the title and "Clear all" live in the sheet's own header / footer. */}
+      {showTitle && (
+        <Flex justify="between" align="center">
           <Text size="3" weight="bold">
             Filters
           </Text>
-        )}
-        <Button size="1" variant="ghost" onClick={onClear} disabled={n === 0}>
-          Clear all{n ? ` (${n})` : ''}
-        </Button>
-      </Flex>
+          <Button size="1" variant="ghost" onClick={onClear} disabled={n === 0}>
+            Clear all{n ? ` (${n})` : ''}
+          </Button>
+        </Flex>
+      )}
 
       <Group label="Availability">
         <CheckboxGroup.Root
@@ -98,6 +99,7 @@ export function FiltersPanel({ filters: f, bounds, onChange, onClear, showTitle 
 
       <Group label={`Max drive time: ${f.maxDrive == null ? 'Any' : formatMinutes(f.maxDrive)}`}>
         <Slider
+          size={{ initial: '3', md: '2' }}
           aria-label="Maximum drive time"
           min={driveStep * 2}
           max={bounds.maxDrive}
@@ -109,6 +111,7 @@ export function FiltersPanel({ filters: f, bounds, onChange, onClear, showTitle 
 
       <Group label={`Max est. trip cost: ${f.maxCost == null ? 'Any' : formatCost(f.maxCost)}`}>
         <Slider
+          size={{ initial: '3', md: '2' }}
           aria-label="Maximum estimated trip cost"
           min={0}
           max={bounds.maxCost}
@@ -116,7 +119,7 @@ export function FiltersPanel({ filters: f, bounds, onChange, onClear, showTitle 
           value={[f.maxCost ?? bounds.maxCost]}
           onValueChange={([v]) => set('maxCost', v >= bounds.maxCost ? null : v)}
         />
-        <Text size="1" color="gray">
+        <Text size={{ initial: '2', md: '1' }} color="gray">
           Unknown values are hidden when a limit is set.
         </Text>
       </Group>
@@ -125,6 +128,7 @@ export function FiltersPanel({ filters: f, bounds, onChange, onClear, showTitle 
 
       <Group label="Kid-friendly">
         <Select.Root
+          size={{ initial: '3', md: '2' }}
           value={f.minKid == null ? 'any' : String(f.minKid)}
           onValueChange={(v) => set('minKid', v === 'any' ? null : Number(v))}
         >
@@ -143,7 +147,7 @@ export function FiltersPanel({ filters: f, bounds, onChange, onClear, showTitle 
           {bounds.regions.map((r) => (
             <CheckboxGroup.Item key={r.name} value={r.name}>
               {r.name}{' '}
-              <Text color="gray" size="1">
+              <Text color="gray" size={{ initial: '2', md: '1' }}>
                 ({r.count})
               </Text>
             </CheckboxGroup.Item>

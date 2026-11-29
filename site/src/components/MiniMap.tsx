@@ -21,6 +21,8 @@ function Fit({ lat, lng }: { lat: number; lng: number }) {
   return null
 }
 
+const isTouch = () => window.matchMedia('(pointer: coarse)').matches
+
 /** Small map of one campsite with a straight line to the Christchurch start point. */
 export function MiniMap({ c, dark }: { c: Campsite; dark: boolean }) {
   if (c.lat == null || c.lng == null) {
@@ -36,7 +38,9 @@ export function MiniMap({ c, dark }: { c: Campsite; dark: boolean }) {
   return (
     // MapContainer ignores className changes after mount, so the theme class sits on the wrapper.
     <Box className={`minimap map-wrap${dark ? ' map--dark' : ''}`}>
-      <MapContainer center={point} zoom={8} className="map" scrollWheelZoom={false}>
+      {/* Touch: no one-finger drag, so a finger on the map scrolls the page instead of
+          getting trapped. Pinch zoom and the +/- buttons still work. */}
+      <MapContainer center={point} zoom={8} className="map" scrollWheelZoom={false} dragging={!isTouch()}>
         <TileLayer url={TILE_URL} attribution={ATTRIBUTION} maxZoom={19} />
         <Fit lat={c.lat} lng={c.lng} />
         <Polyline positions={[CHRISTCHURCH, point]} className="route-line" />

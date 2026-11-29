@@ -2,22 +2,25 @@ import { Badge, Flex, Text, Tooltip } from '@radix-ui/themes'
 import type { AvailabilityStatus, Campsite } from '../types'
 import { AMENITIES, KID_META, STATUS_META, hasAmenity, hasBoatHire } from '../lib/format'
 
-export function StatusBadge({ status, size = '1' }: { status: AvailabilityStatus; size?: '1' | '2' | '3' }) {
+// Phones: badges carry content (status, amenities), so they use 14px text (Radix size 3) below md.
+export const BADGE_SIZE = { initial: '3', md: '1' } as const
+
+export function StatusBadge({ status, size }: { status: AvailabilityStatus; size?: '1' | '2' | '3' }) {
   const m = STATUS_META[status]
   return (
-    <Badge color={m.color} variant="soft" size={size} radius="full">
+    <Badge color={m.color} variant="soft" size={size ?? BADGE_SIZE} radius="full">
       <span className={`status-dot pin--${status}`} aria-hidden />
       {m.label}
     </Badge>
   )
 }
 
-export function KidBadge({ c, short = false }: { c: Campsite; short?: boolean }) {
+export function KidBadge({ c, short = false, size }: { c: Campsite; short?: boolean; size?: '1' | '2' | '3' }) {
   const r = c.kid_friendly?.rating
   if (!r) return null
   const m = KID_META[r]
   const badge = (
-    <Badge color={m.color} variant="outline" radius="full">
+    <Badge color={m.color} variant="outline" radius="full" size={size ?? BADGE_SIZE}>
       {short ? `Kids: ${m.short}` : m.label}
     </Badge>
   )
@@ -33,7 +36,7 @@ export function AmenityChips({ c, max = 6 }: { c: Campsite; max?: number }) {
   if (c.dogs_allowed === true) chips.push('Dogs OK')
   if (chips.length === 0) {
     return (
-      <Text size="1" color="gray">
+      <Text size={{ initial: '2', md: '1' }} color="gray">
         Facilities not listed
       </Text>
     )
@@ -43,13 +46,13 @@ export function AmenityChips({ c, max = 6 }: { c: Campsite; max?: number }) {
   return (
     <Flex gap="1" wrap="wrap">
       {shown.map((label) => (
-        <Badge key={label} color="gray" variant="surface" size="1">
+        <Badge key={label} color="gray" variant="surface" size={BADGE_SIZE}>
           {label}
         </Badge>
       ))}
       {rest > 0 && (
         <Tooltip content={chips.slice(max).join(', ')}>
-          <Badge color="gray" variant="surface" size="1">
+          <Badge color="gray" variant="surface" size={BADGE_SIZE}>
             +{rest}
           </Badge>
         </Tooltip>

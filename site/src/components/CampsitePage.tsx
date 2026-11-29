@@ -6,7 +6,7 @@ import type { Campsite } from '../types'
 import { formatCost, formatDate, formatDrive } from '../lib/format'
 import { campHref } from '../lib/urlState'
 import { KidBadge, StatusBadge } from './Badges'
-import { MiniMap } from './MiniMap'
+import { MiniMap } from './LazyMaps'
 import {
   AmenitiesSection,
   AttractionsSection,
@@ -103,7 +103,7 @@ export function CampsitePage({ c, order, dark, onToggleDark, backHref, onBack, o
                 <ChevronLeftIcon /> <span className="hide-xs">Previous</span>
               </Button>
             )}
-            <Text size="1" color="gray" className="nowrap">
+            <Text size={{ initial: '2', md: '1' }} color="gray" className="nowrap">
               {idx + 1} / {order.length}
             </Text>
             {next ? (
@@ -121,7 +121,7 @@ export function CampsitePage({ c, order, dark, onToggleDark, backHref, onBack, o
         )}
       </TopBar>
 
-      <main className="detail-page">
+      <main className="detail-page detail-page--with-bar">
         <Gallery c={c} onOpenPhoto={onOpenPhoto} />
 
         <Flex justify="between" align={{ initial: 'start', md: 'end' }} gap="4" mt="5" wrap="wrap">
@@ -133,13 +133,15 @@ export function CampsitePage({ c, order, dark, onToggleDark, backHref, onBack, o
               {[...new Set([c.region, c.type, c.operator].filter(Boolean))].join(' · ') || 'Region not listed'}
             </Text>
             <Flex gap="2" mt="3" wrap="wrap">
-              <StatusBadge status={c.availability.status} size="2" />
-              <KidBadge c={c} />
-              {c.dogs_allowed === true && <Badge color="gray" size="2">Dogs allowed</Badge>}
-              {c.dogs_allowed === false && <Badge color="gray" size="2">No dogs</Badge>}
+              <StatusBadge status={c.availability.status} size="3" />
+              <KidBadge c={c} size="3" />
+              {c.dogs_allowed === true && <Badge color="gray" size="3">Dogs allowed</Badge>}
+              {c.dogs_allowed === false && <Badge color="gray" size="3">No dogs</Badge>}
             </Flex>
           </Box>
-          <BookingButtons c={c} />
+          <Box display={{ initial: 'none', sm: 'block' }}>
+            <BookingButtons c={c} />
+          </Box>
         </Flex>
 
         <div className="detail-layout">
@@ -175,7 +177,7 @@ export function CampsitePage({ c, order, dark, onToggleDark, backHref, onBack, o
                 <MiniMap c={c} dark={dark} />
                 <Flex justify="between" gap="3" wrap="wrap">
                   <Box>
-                    <Text as="div" size="1" color="gray">
+                    <Text as="div" size={{ initial: '2', md: '1' }} color="gray">
                       Drive from Christchurch
                     </Text>
                     <Text as="div" size="3" weight="medium">
@@ -183,7 +185,7 @@ export function CampsitePage({ c, order, dark, onToggleDark, backHref, onBack, o
                     </Text>
                   </Box>
                   <Box className="text-end">
-                    <Text as="div" size="1" color="gray">
+                    <Text as="div" size={{ initial: '2', md: '1' }} color="gray">
                       Est. trip cost
                     </Text>
                     <Text as="div" size="5" weight="bold" className="tabular">
@@ -208,6 +210,11 @@ export function CampsitePage({ c, order, dark, onToggleDark, backHref, onBack, o
           ; confirm on the booking site before booking.
         </Text>
       </main>
+
+      {/* Phones: booking actions stay within thumb reach at the bottom of the screen. */}
+      <Box display={{ initial: 'block', sm: 'none' }} className="booking-bar">
+        <BookingButtons c={c} bar />
+      </Box>
     </>
   )
 }

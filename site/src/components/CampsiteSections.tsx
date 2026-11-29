@@ -4,7 +4,7 @@ import { CheckCircledIcon, CrossCircledIcon, ExternalLinkIcon, InfoCircledIcon }
 import type { Campsite } from '../types'
 import { formatCost, formatDate, formatDrive, isSafeUrl } from '../lib/format'
 import { SafeImage } from './SafeImage'
-import { StatusBadge } from './Badges'
+import { BADGE_SIZE, StatusBadge } from './Badges'
 
 // Building blocks of the campsite detail page. Each one tolerates null / empty data.
 
@@ -64,20 +64,27 @@ export function Gallery({ c, onOpenPhoto }: { c: Campsite; onOpenPhoto: (c: Camp
           onClick={() => onOpenPhoto(c, i)}
           aria-label={`Open photo ${i + 1} of ${c.photos.length}`}
         >
-          <SafeImage src={p.url} alt={`${c.name}, photo ${i + 1}`} className="gallery__img" loading={i === 0 ? 'eager' : 'lazy'} />
+          <SafeImage
+            src={p.url}
+            alt={`${c.name}, photo ${i + 1}`}
+            className="gallery__img"
+            loading={i === 0 ? 'eager' : 'lazy'}
+            fetchPriority={i === 0 ? 'high' : undefined}
+            sizes={i === 0 ? '(max-width: 767px) 100vw, 800px' : '(max-width: 767px) 33vw, 400px'}
+          />
         </button>
       ))}
     </Box>
   )
 }
 
-export function BookingButtons({ c, size = '3' }: { c: Campsite; size?: '2' | '3' }) {
+export function BookingButtons({ c, size = '3', bar = false }: { c: Campsite; size?: '2' | '3'; bar?: boolean }) {
   return (
-    <Flex gap="3" wrap="wrap" align="center">
+    <Flex gap={bar ? '2' : '3'} wrap={bar ? 'nowrap' : 'wrap'} align="center" className={bar ? 'booking-bar__buttons' : undefined}>
       {isSafeUrl(c.booking?.url) ? (
         <Button asChild size={size}>
           <a href={c.booking!.url!} target="_blank" rel="noopener noreferrer">
-            Book / check availability <ExternalLinkIcon />
+            {bar ? 'Check & book' : 'Book / check availability'} <ExternalLinkIcon />
           </a>
         </Button>
       ) : (
@@ -166,7 +173,7 @@ export function SitesSection({ c }: { c: Campsite }) {
           <DataList.Value>
             {formatDrive(c) ?? <Missing />}
             {c.drive_from_christchurch?.source && (
-              <Text color="gray" size="1">
+              <Text color="gray" size="2">
                 &nbsp;({c.drive_from_christchurch.source})
               </Text>
             )}
@@ -203,7 +210,7 @@ export function AmenitiesSection({ c }: { c: Campsite }) {
       {c.amenities.length ? (
         <Flex gap="2" wrap="wrap">
           {c.amenities.map((a) => (
-            <Badge key={a} color="gray" variant="surface" size="2">
+            <Badge key={a} color="gray" variant="surface" size="3">
               {a}
             </Badge>
           ))}
@@ -214,7 +221,7 @@ export function AmenitiesSection({ c }: { c: Campsite }) {
       {c.tags.length > 0 && (
         <Flex gap="2" wrap="wrap" mt="3">
           {c.tags.map((t) => (
-            <Badge key={t} variant="soft" radius="full">
+            <Badge key={t} variant="soft" radius="full" size="3">
               #{t}
             </Badge>
           ))}
@@ -228,7 +235,33 @@ export function HikesSection({ c }: { c: Campsite }) {
   return (
     <Section title="Hikes & walks" id="sec-hikes">
       {c.hikes.length ? (
-        <Table.Root variant="surface" size="2">
+        <>
+        {/* Phones: one stacked block per hike (a 5-column table does not fit). */}
+        <Box display={{ initial: 'block', sm: 'none' }} asChild>
+          <ul className="plain-list hike-list">
+            {c.hikes.map((h, i) => (
+              <li key={h.name + i} className="hike-item">
+                <Flex justify="between" align="start" gap="3">
+                  <Text size="3" weight="medium">
+                    <ExtLink href={h.url}>{h.name}</ExtLink>
+                  </Text>
+                  {h.kid_friendly === true ? (
+                    <Badge color="grass" size="3">Kids OK</Badge>
+                  ) : h.kid_friendly === false ? (
+                    <Badge color="orange" size="3">Not for kids</Badge>
+                  ) : null}
+                </Flex>
+                <Text as="p" size="2" color="gray" mt="1">
+                  {[h.length, h.difficulty, h.distance_km_from_camp != null ? `${h.distance_km_from_camp} km from camp` : null]
+                    .filter(Boolean)
+                    .join(' · ') || 'No details'}
+                </Text>
+              </li>
+            ))}
+          </ul>
+        </Box>
+        <Box display={{ initial: 'none', sm: 'block' }}>
+        <Table.Root variant="surface" size="2" className="hike-table">
           <Table.Header>
             <Table.Row>
               <Table.ColumnHeaderCell>Track</Table.ColumnHeaderCell>
@@ -249,9 +282,9 @@ export function HikesSection({ c }: { c: Campsite }) {
                 <Table.Cell>{h.difficulty ?? '—'}</Table.Cell>
                 <Table.Cell>
                   {h.kid_friendly === true ? (
-                    <Badge color="grass">Yes</Badge>
+                    <Badge color="grass" size={BADGE_SIZE}>Yes</Badge>
                   ) : h.kid_friendly === false ? (
-                    <Badge color="orange">No</Badge>
+                    <Badge color="orange" size={BADGE_SIZE}>No</Badge>
                   ) : (
                     '—'
                   )}
@@ -260,6 +293,8 @@ export function HikesSection({ c }: { c: Campsite }) {
             ))}
           </Table.Body>
         </Table.Root>
+        </Box>
+        </>
       ) : (
         <Missing>No hikes listed</Missing>
       )}

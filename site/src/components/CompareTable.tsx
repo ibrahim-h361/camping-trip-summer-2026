@@ -100,7 +100,7 @@ export function CompareTable({ campsites }: Props) {
             </Table.Cell>
             <Table.Cell>
               {c.kid_friendly?.rating ? (
-                <Badge color={KID_META[c.kid_friendly.rating].color} variant="outline">
+                <Badge color={KID_META[c.kid_friendly.rating].color} variant="outline" size={{ initial: "3", md: "1" }}>
                   {KID_META[c.kid_friendly.rating].short}
                 </Badge>
               ) : (
@@ -119,7 +119,7 @@ export function CompareTable({ campsites }: Props) {
                 </Link>
               ) : (
                 <Flex>
-                  <Text color="gray" size="1">
+                  <Text color="gray" size={{ initial: '2', md: '1' }}>
                     {c.booking?.method ?? '—'}
                   </Text>
                 </Flex>
